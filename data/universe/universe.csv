@@ -98,6 +98,7 @@ AKASH,Unknown,Akash Infra-Projects Limited
 AKCAPIT,Unknown,AK Capital Services Limited
 AKG,Unknown,Akg Exim Limited
 AKSHAR,Unknown,Akshar Spintex Limited
+AKSHARCHEM,Unknown,AksharChem India Limited
 AKUMS,Healthcare,Akums Drugs and Pharmaceuticals Limited
 ALANKIT,Unknown,Alankit Limited
 ALBERTDAVD,Unknown,Albert David Limited
@@ -495,6 +496,7 @@ CRYSTALCP,Unknown,Crystal Crop Protection Limited
 CSBBANK,Financial Services,CSB Bank Limited
 CSLFINANCE,Unknown,CSL Finance Limited
 CSM,Unknown,CSM Technologies Limited
+CTE,Unknown,Cambridge Technology Enterprises Limited
 CUB,Financial Services,City Union Bank Limited
 CUMMINSIND,Capital Goods,Cummins India Limited
 CUPID,Fast Moving Consumer Goods,Cupid Limited
@@ -1171,6 +1173,7 @@ KOKUYOCMLN,Unknown,Kokuyo Camlin Limited
 KOLTEPATIL,Unknown,Kolte - Patil Developers Limited
 KOPRAN,Unknown,Kopran Limited
 KOTAKBANK,Financial Services,Kotak Mahindra Bank Limited
+KOTARISUG,Unknown,Kothari Sugars And Chemicals Limited
 KOTHARIPET,Unknown,Kothari Petrochemicals Limited
 KOTHARIPRO,Unknown,Kothari Products Limited
 KOTIC,Unknown,Kothari Industrial Corporation Limited
@@ -1192,6 +1195,7 @@ KRITI,Unknown,Kriti Industries (India) Limited
 KRITIKA,Unknown,Kritika Wires Limited
 KRITINUT,Unknown,Kriti Nutrients Limited
 KRN,Capital Goods,KRN Heat Exchanger and Refrigeration Limited
+KRONOX,Unknown,Kronox Lab Sciences Limited
 KROSS,Unknown,Kross Limited
 KRSNAA,Unknown,Krsnaa Diagnostics Limited
 KRYSTAL,Unknown,Krystal Integrated Services Limited
@@ -1360,6 +1364,7 @@ MICEL,Unknown,MIC Electronics Limited
 MIDHANI,Capital Goods,Mishra Dhatu Nigam Limited
 MIIL,Unknown,Meghna Infracon Infrastructure Limited
 MILKYMIST,Unknown,Milky Mist Dairy Food Limited
+MINALIND,Unknown,Minal Industries Limited
 MINDACORP,Automobile and Auto Components,Minda Corporation Limited
 MINDTECK,Unknown,Mindteck (India) Limited
 MIRZAINT,Unknown,Mirza International Limited
@@ -1396,6 +1401,7 @@ MOTHERSON,Automobile and Auto Components,Samvardhana Motherson International Lim
 MOTILALOFS,Financial Services,Motilal Oswal Financial Services Limited
 MOTISONS,Unknown,Motisons Jewellers Limited
 MOTOGENFIN,Unknown,The Motor & General Finance Limited
+MPDL,Unknown,MPDL Limited
 MPHASIS,Information Technology,MphasiS Limited
 MPIMANIPAL,Unknown,Manipal Payment and Identity Solutions Limited
 MPSLTD,Unknown,MPS Limited
@@ -1422,6 +1428,7 @@ MUTHOOTMF,Unknown,Muthoot Microfin Limited
 MVELECTRO,Unknown,MV Electrosystems Limited
 MVGJL,Unknown,Manoj Vaibhav Gems N Jewellers Limited
 MWL,Unknown,Mangalam Worldwide Limited
+MYSORPETRO,Unknown,Mysore Petro Chemicals Limited
 NACLIND,Unknown,NACL Industries Limited
 NAGREEKCAP,Unknown,Nagreeka Capital & Infrastructure Limited
 NAGREEKEXP,Unknown,Nagreeka Exports Limited
@@ -1434,7 +1441,6 @@ NARMADA,Unknown,Narmada Agrobase Limited
 NATCOPHARM,Healthcare,Natco Pharma Limited
 NATHBIOGEN,Unknown,Nath Bio-Genes (India) Limited
 NATIONALUM,Metals & Mining,National Aluminium Company Limited
-NATIONSTD,Unknown,National Standard (India) Limited
 NAUKRI,Consumer Services,Info Edge (India) Limited
 NAVA,Power,NAVA LIMITED
 NAVINFLUOR,Chemicals,Navin Fluorine International Limited
@@ -1952,7 +1958,9 @@ SICALLOG,Unknown,Sical Logistics Limited
 SIEL,Unknown,Superior Industrial Enterprises Limited
 SIEMENS,Capital Goods,Siemens Limited
 SIGACHI,Unknown,Sigachi Industries Limited
+SIGIND,Unknown,Signet Industries Limited
 SIGMA,Unknown,Sigma Solve Limited
+SIGMAADV,Capital Goods,SIGMA ADVANCED SYSTEMS LIMITED
 SIGNATURE,Realty,Signatureglobal (India) Limited
 SIGNPOST,Unknown,Signpost India Limited
 SIKA,Unknown,Sika Interplant Systems Limited
@@ -2007,6 +2015,7 @@ SPARC,Healthcare,Sun Pharma Advanced Research Company Limited
 SPCENET,Unknown,Spacenet Enterprises India Limited
 SPECIALITY,Unknown,Speciality Restaurants Limited
 SPECTRUM,Unknown,Spectrum Electrical Industries Limited
+SPECTSTM,Unknown,Spectrum Talent Management Limited
 SPELS,Unknown,SPEL Semiconductor Limited
 SPENCERS,Unknown,Spencer's Retail Limited
 SPIC,Unknown,Southern Petrochemicals Industries Corporation  Limited
@@ -2079,6 +2088,7 @@ SUPREME,Unknown,Supreme Holdings & Hospitality (India) Limited
 SUPREMEIND,Capital Goods,Supreme Industries Limited
 SUPREMEINF,Unknown,Supreme Infrastructure India Limited
 SUPRIYA,Healthcare,Supriya Lifescience Limited
+SUPTANERY,Unknown,Super Tannery Limited
 SURAJEST,Unknown,Suraj Estate Developers Limited
 SURAJLTD,Unknown,Suraj Limited
 SURAKSHA,Unknown,Suraksha Diagnostic Limited
@@ -2097,6 +2107,7 @@ SVGLOBAL,Unknown,S V Global Mill Limited
 SVLL,Unknown,Shree Vasu Logistics Limited
 SVPGLOB,Unknown,SVP GLOBAL TEXTILES LIMITED
 SWANCORP,Chemicals,SWAN CORP LIMITED
+SWARAJ,Unknown,Swaraj Suiting Limited
 SWARAJENG,Unknown,Swaraj Engines Limited
 SWASTIKAIN,Unknown,Swastika Infra Limited
 SWELECTES,Unknown,Swelect Energy Systems Limited
@@ -2154,7 +2165,6 @@ TEMBO,Unknown,Tembo Global Industries Limited
 TEMPSENS,Unknown,Tempsens Instruments (India) Limited
 TENNIND,Automobile and Auto Components,Tenneco Clean Air India Limited
 TERAI,Unknown,Terai Tea Company Limited
-TERASOFT,Unknown,Tera Software Limited
 TEXINFRA,Unknown,Texmaco Infrastructure & Holdings Limited
 TEXMOPIPES,Unknown,Texmo Pipes and Products Limited
 TEXRAIL,Capital Goods,Texmaco Rail & Engineering Limited
@@ -2294,6 +2304,7 @@ VEDPOWER,Power,Vedanta Power Limited
 VEEDOL,Unknown,Veedol Corporation Limited
 VEEFIN,Unknown,Veefin Solutions Limited
 VEEGALAND,Unknown,Veegaland Developers Limited
+VELJAN,Unknown,Veljan Denison Limited
 VENKEYS,Unknown,Venky's (India) Limited
 VENTIVE,Unknown,Ventive Hospitality Limited
 VENUSPIPES,Unknown,Venus Pipes & Tubes Limited

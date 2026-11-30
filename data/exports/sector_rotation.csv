@@ -1,27 +1,26 @@
 sector,recent_avg_final_score,prior_avg_final_score,change,change_pct
-Real Estate,24.55,15.98,8.57,53.65
-Consumer Defensive,26.37,18.39,7.98,43.38
-Healthcare,37.67,29.82,7.85,26.34
-Consumer Cyclical,29.32,21.47,7.85,36.58
-Financial Services,27.44,19.76,7.68,38.88
-Communication Services,25.13,17.75,7.37,41.54
-Industrials,27.18,20.14,7.04,34.96
-Basic Materials,25.42,20.52,4.91,23.92
-Utilities,20.2,15.34,4.86,31.66
-Energy,33.56,28.97,4.59,15.85
-Technology,26.66,22.52,4.14,18.4
-Textiles,6.0,4.38,1.62,36.99
-Construction Materials,2.81,1.22,1.59,131.06
-Chemicals,2.56,3.01,-0.45,-14.89
-Consumer Durables,3.11,4.27,-1.16,-27.15
-Oil Gas & Consumable Fuels,3.12,5.17,-2.06,-39.78
-Automobile and Auto Components,4.89,7.08,-2.2,-31.02
-Construction,1.39,3.86,-2.47,-64.07
-Fast Moving Consumer Goods,4.61,8.29,-3.67,-44.34
-Capital Goods,1.0,4.83,-3.84,-79.36
-Unknown,3.42,7.45,-4.04,-54.14
-Power,1.72,5.92,-4.19,-70.85
-Metals & Mining,2.86,7.5,-4.64,-61.87
-Consumer Services,3.05,7.76,-4.71,-60.75
-Information Technology,0.14,20.65,-20.51,-99.31
-Realty,4.77,42.58,-37.81,-88.8
+Real Estate,25.31,16.86,8.46,50.16
+Consumer Defensive,27.35,19.19,8.17,42.57
+Consumer Cyclical,30.21,22.31,7.9,35.39
+Communication Services,26.14,18.34,7.8,42.52
+Industrials,27.97,20.95,7.02,33.52
+Healthcare,37.96,31.13,6.83,21.92
+Financial Services,27.58,20.82,6.76,32.45
+Basic Materials,26.07,21.23,4.83,22.76
+Energy,34.25,29.58,4.67,15.81
+Utilities,20.74,16.28,4.45,27.34
+Technology,27.24,23.09,4.14,17.94
+Construction Materials,3.05,0.28,2.77,1003.76
+Textiles,6.56,4.42,2.13,48.16
+Chemicals,2.57,3.36,-0.78,-23.33
+Consumer Durables,2.88,4.44,-1.56,-35.24
+Construction,1.17,4.09,-2.91,-71.32
+Capital Goods,1.33,4.55,-3.22,-70.73
+Oil Gas & Consumable Fuels,3.76,7.02,-3.26,-46.43
+Fast Moving Consumer Goods,4.36,8.38,-4.02,-47.92
+Automobile and Auto Components,4.48,8.55,-4.07,-47.59
+Unknown,3.2,7.94,-4.74,-59.67
+Consumer Services,3.26,8.74,-5.48,-62.7
+Metals & Mining,2.51,8.23,-5.72,-69.46
+Information Technology,0.68,20.65,-19.97,-96.71
+Realty,5.01,42.58,-37.57,-88.24
