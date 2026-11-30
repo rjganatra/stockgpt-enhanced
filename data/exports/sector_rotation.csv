@@ -1,26 +1,26 @@
 sector,recent_avg_final_score,prior_avg_final_score,change,change_pct
-Real Estate,25.31,16.86,8.46,50.16
-Consumer Defensive,27.35,19.19,8.17,42.57
-Consumer Cyclical,30.21,22.31,7.9,35.39
-Communication Services,26.14,18.34,7.8,42.52
-Industrials,27.97,20.95,7.02,33.52
-Healthcare,37.96,31.13,6.83,21.92
-Financial Services,27.58,20.82,6.76,32.45
-Basic Materials,26.07,21.23,4.83,22.76
-Energy,34.25,29.58,4.67,15.81
-Utilities,20.74,16.28,4.45,27.34
-Technology,27.24,23.09,4.14,17.94
-Construction Materials,3.05,0.28,2.77,1003.76
-Textiles,6.56,4.42,2.13,48.16
-Chemicals,2.57,3.36,-0.78,-23.33
-Consumer Durables,2.88,4.44,-1.56,-35.24
-Construction,1.17,4.09,-2.91,-71.32
-Capital Goods,1.33,4.55,-3.22,-70.73
-Oil Gas & Consumable Fuels,3.76,7.02,-3.26,-46.43
-Fast Moving Consumer Goods,4.36,8.38,-4.02,-47.92
-Automobile and Auto Components,4.48,8.55,-4.07,-47.59
-Unknown,3.2,7.94,-4.74,-59.67
-Consumer Services,3.26,8.74,-5.48,-62.7
-Metals & Mining,2.51,8.23,-5.72,-69.46
-Information Technology,0.68,20.65,-19.97,-96.71
-Realty,5.01,42.58,-37.57,-88.24
+Real Estate,26.35,17.52,8.84,50.44
+Communication Services,27.45,18.91,8.54,45.18
+Consumer Defensive,28.36,19.95,8.4,42.1
+Consumer Cyclical,31.13,22.95,8.18,35.62
+Industrials,28.91,21.57,7.34,34.01
+Healthcare,38.28,32.07,6.2,19.34
+Financial Services,27.81,21.65,6.16,28.47
+Basic Materials,26.78,21.72,5.06,23.31
+Energy,34.98,29.95,5.03,16.8
+Utilities,21.39,16.9,4.49,26.57
+Technology,27.89,23.52,4.37,18.57
+Construction Materials,2.98,0.34,2.64,764.8
+Textiles,6.51,4.57,1.94,42.39
+Chemicals,2.27,3.59,-1.32,-36.81
+Consumer Durables,2.73,4.59,-1.86,-40.59
+Construction,1.09,4.22,-3.12,-74.04
+Capital Goods,1.53,5.03,-3.5,-69.63
+Oil Gas & Consumable Fuels,3.3,6.81,-3.51,-51.55
+Fast Moving Consumer Goods,4.19,8.48,-4.29,-50.59
+Automobile and Auto Components,3.87,8.79,-4.92,-55.94
+Metals & Mining,2.05,7.47,-5.43,-72.62
+Consumer Services,2.97,8.73,-5.75,-65.95
+Unknown,2.81,8.82,-6.01,-68.15
+Information Technology,0.7,20.65,-19.95,-96.62
+Realty,4.63,42.58,-37.95,-89.14

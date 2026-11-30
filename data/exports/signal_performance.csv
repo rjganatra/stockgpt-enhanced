@@ -1,45 +1,45 @@
 strategy_name,horizon_label,total_signals,closed_trades,open_trades,win_rate_pct,avg_return_pct,median_return_pct,best_return_pct,worst_return_pct,avg_holding_days,low_sample_warning,direction
-High Conviction,15D,10125,9857,268,52.19,1.87,0.53,99.55,-83.28,15.0,False,Bullish
-High Conviction,30D,10120,9715,405,52.65,2.93,1.03,130.54,-86.7,30.0,False,Bullish
-High Conviction,60D,10117,9460,657,52.22,4.04,0.93,160.63,-87.13,60.0,False,Bullish
-High Conviction,7D,10129,9993,136,50.5,0.87,0.08,65.73,-81.41,7.0,False,Bullish
-52W Low Opportunity,15D,11806,10786,1020,48.05,1.11,-0.29,834.56,-90.76,15.0,False,Bullish
-52W Low Opportunity,30D,11806,10147,1659,47.49,1.16,-0.72,731.74,-91.03,30.0,False,Bullish
-52W Low Opportunity,60D,11806,9005,2801,49.38,2.22,-0.23,168.82,-85.86,60.0,False,Bullish
-52W Low Opportunity,7D,11806,11393,413,47.47,0.69,-0.27,776.86,-91.17,7.0,False,Bullish
-Swing Candidate,15D,30036,28583,1453,47.4,0.92,-0.44,834.56,-90.59,15.0,False,Bullish
-Swing Candidate,30D,30035,26616,3419,46.5,0.91,-1.0,765.27,-91.03,30.0,False,Bullish
-Swing Candidate,60D,30024,23004,7020,48.29,2.08,-0.68,665.34,-85.86,60.0,False,Bullish
-Swing Candidate,7D,30038,29304,734,46.91,0.44,-0.34,776.86,-91.17,7.0,False,Bullish
-Near 52W High Momentum,15D,27545,26736,809,48.31,1.25,-0.38,119.14,-83.28,15.0,False,Bullish
-Near 52W High Momentum,30D,27533,26065,1468,49.19,2.34,-0.27,217.32,-91.71,30.0,False,Bullish
-Near 52W High Momentum,60D,27514,24842,2672,49.34,4.0,-0.32,387.31,-91.4,60.0,False,Bullish
-Near 52W High Momentum,7D,27554,27188,366,47.98,0.71,-0.29,90.65,-81.41,7.0,False,Bullish
+High Conviction,15D,10140,9869,271,52.19,1.87,0.53,99.55,-83.28,15.0,False,Bullish
+High Conviction,30D,10135,9718,417,52.65,2.93,1.03,130.54,-86.7,30.0,False,Bullish
+High Conviction,60D,10132,9471,661,52.2,4.03,0.93,160.63,-87.13,60.0,False,Bullish
+High Conviction,7D,10144,10015,129,50.48,0.87,0.08,65.73,-81.41,7.0,False,Bullish
+52W Low Opportunity,15D,11867,10828,1039,47.99,1.09,-0.3,834.56,-90.76,15.0,False,Bullish
+52W Low Opportunity,30D,11867,10214,1653,47.53,1.16,-0.69,731.74,-91.03,30.0,False,Bullish
+52W Low Opportunity,60D,11867,9023,2844,49.34,2.2,-0.24,168.82,-85.86,60.0,False,Bullish
+52W Low Opportunity,7D,11867,11519,348,47.59,0.7,-0.25,776.86,-91.17,7.0,False,Bullish
+Swing Candidate,15D,30132,28617,1515,47.37,0.92,-0.45,834.56,-90.59,15.0,False,Bullish
+Swing Candidate,30D,30131,26774,3357,46.57,0.92,-0.97,765.27,-91.03,30.0,False,Bullish
+Swing Candidate,60D,30120,23094,7026,48.2,2.05,-0.71,665.34,-85.86,60.0,False,Bullish
+Swing Candidate,7D,30134,29417,717,46.96,0.44,-0.33,776.86,-91.17,7.0,False,Bullish
+Near 52W High Momentum,15D,27577,26788,789,48.29,1.24,-0.39,119.14,-83.28,15.0,False,Bullish
+Near 52W High Momentum,30D,27565,26072,1493,49.19,2.34,-0.27,217.32,-91.71,30.0,False,Bullish
+Near 52W High Momentum,60D,27546,24871,2675,49.32,3.99,-0.34,387.31,-91.4,60.0,False,Bullish
+Near 52W High Momentum,7D,27586,27229,357,47.97,0.71,-0.29,90.65,-81.41,7.0,False,Bullish
 Strong Fundamentals,15D,2432,2104,328,72.1,6.91,5.13,99.55,-52.18,15.0,False,Bullish
 Strong Fundamentals,30D,2428,1678,750,79.2,11.35,9.09,130.58,-30.75,30.0,False,Bullish
 Strong Fundamentals,60D,2427,1633,794,79.67,17.95,13.69,159.6,-53.27,60.0,False,Bullish
-Strong Fundamentals,7D,2435,2247,188,65.91,3.64,2.73,59.96,-48.67,7.0,False,Bullish
-Relative Strength Leader,15D,30691,30212,479,45.54,0.8,-0.96,147.36,-83.28,15.0,False,Bullish
-Relative Strength Leader,30D,30677,29655,1022,45.82,1.53,-1.38,682.97,-85.27,30.0,False,Bullish
-Relative Strength Leader,60D,30666,28418,2248,45.41,2.37,-2.17,683.83,-91.41,60.0,False,Bullish
-Relative Strength Leader,7D,30699,30501,198,45.77,0.38,-0.63,108.43,-81.41,7.0,False,Bullish
-Low Risk Quality,15D,14989,14396,593,50.45,1.55,0.12,124.17,-82.97,15.0,False,Bullish
-Low Risk Quality,30D,14985,14061,924,51.07,2.73,0.31,682.97,-86.03,30.0,False,Bullish
-Low Risk Quality,60D,14983,13792,1191,49.66,3.92,-0.15,613.08,-91.48,60.0,False,Bullish
-Low Risk Quality,7D,14994,14702,292,49.82,0.82,-0.01,66.67,-81.52,7.0,False,Bullish
-Range Accumulation Zone,15D,57737,56399,1338,48.03,1.11,-0.37,750.73,-90.76,15.0,False,Bullish
-Range Accumulation Zone,30D,57723,54358,3365,47.53,1.51,-0.72,765.27,-91.03,30.0,False,Bullish
-Range Accumulation Zone,60D,57685,51218,6467,49.3,3.19,-0.28,693.82,-85.83,60.0,False,Bullish
-Range Accumulation Zone,7D,57749,57150,599,48.47,0.67,-0.18,674.3,-91.17,7.0,False,Bullish
-Range Profit Booking Zone,15D,58459,57391,1068,45.67,0.78,-0.92,162.19,-80.86,15.0,False,Bearish
-Range Profit Booking Zone,30D,58434,56370,2064,45.64,1.35,-1.44,682.97,-91.71,30.0,False,Bearish
-Range Profit Booking Zone,60D,58396,54409,3987,45.22,2.04,-2.17,613.08,-91.65,60.0,False,Bearish
-Range Profit Booking Zone,7D,58476,58005,471,45.25,0.3,-0.7,112.64,-77.47,7.0,False,Bearish
-Range Breakdown Risk,15D,26513,25972,541,53.29,2.25,0.87,128.05,-77.24,15.0,False,Bearish
-Range Breakdown Risk,30D,26511,24726,1785,52.71,2.76,0.96,191.28,-80.54,30.0,False,Bearish
-Range Breakdown Risk,60D,26496,23148,3348,56.46,5.89,3.11,421.4,-85.96,60.0,False,Bearish
-Range Breakdown Risk,7D,26516,26240,276,51.84,1.22,0.31,99.42,-54.37,7.0,False,Bearish
-Avoid / Risky,15D,47087,45805,1282,46.81,0.86,-0.6,635.93,-81.14,15.0,False,Bearish
-Avoid / Risky,30D,47071,44845,2226,47.08,1.58,-0.86,724.41,-90.8,30.0,False,Bearish
-Avoid / Risky,60D,47060,42636,4424,46.32,2.29,-1.57,688.35,-91.43,60.0,False,Bearish
-Avoid / Risky,7D,47097,46646,451,46.78,0.33,-0.41,118.53,-91.87,7.0,False,Bearish
+Strong Fundamentals,7D,2435,2421,14,65.3,3.43,2.35,59.96,-48.67,7.0,False,Bullish
+Relative Strength Leader,15D,30725,30254,471,45.53,0.79,-0.96,147.36,-83.28,15.0,False,Bullish
+Relative Strength Leader,30D,30711,29677,1034,45.83,1.53,-1.38,682.97,-85.27,30.0,False,Bullish
+Relative Strength Leader,60D,30700,28463,2237,45.4,2.36,-2.17,683.83,-91.41,60.0,False,Bullish
+Relative Strength Leader,7D,30733,30539,194,45.77,0.37,-0.63,108.43,-81.41,7.0,False,Bullish
+Low Risk Quality,15D,15016,14428,588,50.41,1.54,0.1,124.17,-82.97,15.0,False,Bullish
+Low Risk Quality,30D,15012,14066,946,51.07,2.73,0.3,682.97,-86.03,30.0,False,Bullish
+Low Risk Quality,60D,15010,13798,1212,49.67,3.92,-0.15,613.08,-91.48,60.0,False,Bullish
+Low Risk Quality,7D,15021,14751,270,49.81,0.82,-0.02,66.67,-81.52,7.0,False,Bullish
+Range Accumulation Zone,15D,57867,56468,1399,48.02,1.11,-0.37,750.73,-90.76,15.0,False,Bullish
+Range Accumulation Zone,30D,57853,54542,3311,47.57,1.51,-0.71,765.27,-91.03,30.0,False,Bullish
+Range Accumulation Zone,60D,57815,51294,6521,49.26,3.17,-0.3,693.82,-85.83,60.0,False,Bullish
+Range Accumulation Zone,7D,57879,57300,579,48.47,0.67,-0.18,674.3,-91.17,7.0,False,Bullish
+Range Profit Booking Zone,15D,58541,57474,1067,45.64,0.77,-0.92,162.19,-80.86,15.0,False,Bearish
+Range Profit Booking Zone,30D,58516,56406,2110,45.64,1.35,-1.44,682.97,-91.71,30.0,False,Bearish
+Range Profit Booking Zone,60D,58478,54470,4008,45.2,2.03,-2.19,613.08,-91.65,60.0,False,Bearish
+Range Profit Booking Zone,7D,58558,58075,483,45.25,0.3,-0.7,112.64,-77.47,7.0,False,Bearish
+Range Breakdown Risk,15D,26541,25978,563,53.29,2.25,0.87,128.05,-77.24,15.0,False,Bearish
+Range Breakdown Risk,30D,26539,24826,1713,52.74,2.76,0.96,191.28,-80.54,30.0,False,Bearish
+Range Breakdown Risk,60D,26524,23187,3337,56.39,5.86,3.06,421.4,-85.96,60.0,False,Bearish
+Range Breakdown Risk,7D,26544,26282,262,51.86,1.22,0.31,99.42,-54.37,7.0,False,Bearish
+Avoid / Risky,15D,47195,45883,1312,46.78,0.85,-0.61,635.93,-81.14,15.0,False,Bearish
+Avoid / Risky,30D,47179,44909,2270,47.11,1.58,-0.85,724.41,-90.8,30.0,False,Bearish
+Avoid / Risky,60D,47168,42701,4467,46.29,2.28,-1.58,688.35,-91.43,60.0,False,Bearish
+Avoid / Risky,7D,47205,46772,433,46.82,0.33,-0.41,118.53,-91.87,7.0,False,Bearish
