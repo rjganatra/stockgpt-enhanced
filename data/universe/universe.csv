@@ -7,7 +7,6 @@ symbol,sector,company_name
 3PLAND,Unknown,3P Land Holdings Limited
 5PAISA,Unknown,5Paisa Capital Limited
 63MOONS,Unknown,63 moons technologies limited
-A2ZINFRA,Unknown,A2Z Infra Engineering Limited
 AAATECH,Unknown,AAA Technologies Limited
 AADHARHFC,Financial Services,Aadhar Housing Finance Limited
 AAKASH,Unknown,Aakash Exploration Services Limited
@@ -159,7 +158,6 @@ APOLSINHOT,Unknown,Apollo Sindoori Hotels Limited
 APOORVA,Unknown,Apoorva Leasing Finance and Investment Company Limited
 APTECHT,Unknown,Aptech Limited
 APTUS,Financial Services,Aptus Value Housing Finance India Limited
-AQYLON,Unknown,Aqylon Nexus Limited
 ARCHIDPLY,Unknown,Archidply Industries Limited
 ARCHIES,Unknown,Archies Limited
 ARCIL,Unknown,Asset Reconstruction Company (India) Limited
@@ -487,7 +485,6 @@ CRAVATEX,Unknown,Cravatex Limited
 CREATIVEYE,Unknown,Creative Eye Limited
 CREDITACC,Financial Services,CREDITACCESS GRAMEEN LIMITED
 CREST,Unknown,Crest Ventures Limited
-CRESTO,Unknown,CRESTO TECHNO LIMITED
 CRISIL,Financial Services,Crisil Limited
 CRIZAC,Unknown,Crizac Limited
 CROMPTON,Consumer Durables,Crompton Greaves Consumer Electricals Limited
@@ -578,7 +575,6 @@ DNAMEDIA,Unknown,Diligent Media Corporation Limited
 DODLA,Unknown,Dodla Dairy Limited
 DOLATALGO,Unknown,Dolat Algotech Limited
 DOLLAR,Unknown,Dollar Industries Limited
-DOLLEX,Unknown,Dollex Agrotech Limited
 DOLPHIN,Unknown,Dolphin Offshore Enterprises (India) Limited
 DOMS,Fast Moving Consumer Goods,DOMS Industries Limited
 DONEAR,Unknown,Donear Industries Limited
@@ -640,6 +636,7 @@ EMPIND,Unknown,Empire Industries Limited
 EMPOWER,Unknown,Empower India Limited
 EMSLIMITED,Unknown,EMS Limited
 EMUDHRA,Unknown,eMudhra Limited
+ENCUBE,Unknown,Encube Ethicals Limited
 ENDURANCE,Automobile and Auto Components,Endurance Technologies Limited
 ENERGYDEV,Unknown,Energy Development Company Limited
 ENGINERSIN,Construction,Engineers India Limited
@@ -843,7 +840,6 @@ GVPTECH,Unknown,GVP Infotech Limited
 GVT&D,Capital Goods,GE Vernova T&D India Limited
 GYFTR,Unknown,Gyftr Limited
 HAL,Capital Goods,Hindustan Aeronautics Limited
-HALDER,Unknown,Halder Venture Limited
 HALDYNGL,Unknown,Haldyn Glass Limited
 HAPPSTMNDS,Information Technology,Happiest Minds Technologies Limited
 HAPPYFORGE,Capital Goods,Happy Forgings Limited
@@ -1167,7 +1163,6 @@ KKCL,Unknown,Kewal Kiran Clothing Limited
 KLBRENG-B,Unknown,Kilburn Engineering Limited
 KMCSHIL,Unknown,K M C Speciality Hospitals (India) Limited
 KMEW,Services,Knowledge Marine & Engineering Works Limited
-KMSUGAR,Unknown,K.M.Sugar Mills Limited
 KNACK,Unknown,Knack Packaging Limited
 KNAGRI,Unknown,KN Agri Resources Limited
 KNRCON,Construction,KNR Constructions Limited
@@ -1561,7 +1556,6 @@ ORIENTTECH,Unknown,Orient Technologies Limited
 ORIRAIL,Unknown,Oriental Rail Infrastructure Limited
 ORISSAMINE,Unknown,The Orissa Minerals Development Company Limited
 ORKLAINDIA,Unknown,Orkla India Limited
-ORTINGLOBE,Unknown,ORTIN GLOBAL LIMITED
 OSWALAGRO,Unknown,Oswal Agro Mills Limited
 OSWALGREEN,Unknown,Oswal Greentech Limited
 OSWALPUMPS,Capital Goods,Oswal Pumps Limited
@@ -1984,6 +1978,7 @@ SIS,Unknown,SIS LIMITED
 SIYSIL,Unknown,Siyaram Silk Mills Limited
 SJS,Automobile and Auto Components,S.J.S. Enterprises Limited
 SJVN,Power,SJVN Limited
+SKCIL,Unknown,Shri Keshav Cements and Infra Limited
 SKFINDIA,Unknown,SKF India Limited
 SKFINDUS,Unknown,SKF India (Industrial) Limited
 SKIPPER,Capital Goods,Skipper Limited
@@ -2207,7 +2202,6 @@ TMCV,Capital Goods,Tata Motors Limited
 TMPV,Automobile and Auto Components,Tata Motors Passenger Vehicles Limited
 TNPETRO,Unknown,Tamilnadu PetroProducts Limited
 TNPL,Unknown,Tamil Nadu Newsprint & Papers Limited
-TOKYOPLAST,Unknown,Tokyo Plast International Limited
 TOLINS,Unknown,Tolins Tyres Limited
 TONBO,Unknown,Tonbo Imaging India Limited
 TORNTPHARM,Healthcare,Torrent Pharmaceuticals Limited
@@ -2232,7 +2226,6 @@ TRITONV,Unknown,Triton Valves Limited
 TRITURBINE,Capital Goods,Triveni Turbine Limited
 TRIVENI,Unknown,Triveni Engineering & Industries Limited
 TRIVENIPT,Unknown,Triveni Power Transmission Limited
-TRU,Unknown,TruCap Finance Limited
 TRUALT,Unknown,TruAlt Bioenergy Limited
 TSFINV,Unknown,TSF INVESTMENTS LIMITED
 TTKHLTCARE,Unknown,TTK Healthcare Limited
