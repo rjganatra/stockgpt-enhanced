@@ -1,32 +1,2429 @@
 symbol,sector,company_name
-RELIANCE,Energy,RELIANCE
-TCS,IT,TCS
-INFY,IT,INFY
-HDFCBANK,Financial Services,HDFCBANK
-ICICIBANK,Financial Services,ICICIBANK
-SBIN,Financial Services,SBIN
-LT,Capital Goods,LT
-ITC,FMCG,ITC
-KOTAKBANK,Financial Services,KOTAKBANK
-AXISBANK,Financial Services,AXISBANK
-BHARTIARTL,Telecommunication,BHARTIARTL
-HINDUNILVR,FMCG,HINDUNILVR
-ASIANPAINT,Consumer Durables,ASIANPAINT
-BAJFINANCE,Financial Services,BAJFINANCE
-MARUTI,Automobile,MARUTI
-TITAN,Consumer Durables,TITAN
-SUNPHARMA,Healthcare,SUNPHARMA
-ULTRACEMCO,Cement,ULTRACEMCO
-NESTLEIND,FMCG,NESTLEIND
-WIPRO,IT,WIPRO
-ONGC,Energy,ONGC
-NTPC,Power,NTPC
-POWERGRID,Power,POWERGRID
-BEL,Capital Goods,BEL
-HAL,Capital Goods,HAL
-TRENT,Retail,TRENT
-DMART,Retail,DMART
-PIDILITIND,Chemicals,PIDILITIND
-ADANIPORTS,Services,ADANIPORTS
-COALINDIA,Mining,COALINDIA
-TATASTEEL,Metals,TATASTEEL
+20MICRONS,Unknown,20 Microns Limited
+360ONE,Financial Services,360 ONE WAM LIMITED
+3BBLACKBIO,Unknown,3B Blackbio Dx Limited
+3IINFOLTD,Unknown,3i Infotech Limited
+3MINDIA,Unknown,3M India Limited
+3PLAND,Unknown,3P Land Holdings Limited
+5PAISA,Unknown,5Paisa Capital Limited
+63MOONS,Unknown,63 moons technologies limited
+AAATECH,Unknown,AAA Technologies Limited
+AADHARHFC,Financial Services,Aadhar Housing Finance Limited
+AAKASH,Unknown,Aakash Exploration Services Limited
+AAREYDRUGS,Unknown,Aarey Drugs & Pharmaceuticals Limited
+AARNAV,Unknown,Aarnav Fashions Limited
+AARON,Unknown,Aaron Industries Limited
+AARTECH,Unknown,Aartech Solonics Limited
+AARTIDRUGS,Unknown,Aarti Drugs Limited
+AARTIIND,Chemicals,Aarti Industries Limited
+AARTIPHARM,Healthcare,Aarti Pharmalabs Limited
+AARTISURF,Unknown,Aarti Surfactants Limited
+AARVI,Unknown,Aarvi Encon Limited
+AASTHA,Unknown,Aastha Spintex Limited
+AAVAS,Financial Services,Aavas Financiers Limited
+ABANSENT,Unknown,Abans Enterprises Limited
+ABB,Capital Goods,ABB India Limited
+ABBOTINDIA,Healthcare,Abbott India Limited
+ABCAPITAL,Financial Services,Aditya Birla Capital Limited
+ABCIND,Unknown,ABC Industries India Limited
+ABDL,Fast Moving Consumer Goods,Allied Blenders and Distillers Limited
+ABFRL,Consumer Services,Aditya Birla Fashion and Retail Limited
+ABINFRA,Unknown,A B Infrabuild Limited
+ABLBL,Consumer Services,Aditya Birla Lifestyle Brands Limited
+ABMKNO,Unknown,ABM Knowledgeware Limited
+ABREL,Realty,Aditya Birla Real Estate Limited
+ABSLAMC,Financial Services,Aditya Birla Sun Life AMC Limited
+ACC,Construction Materials,ACC Limited
+ACCELYA,Unknown,Accelya Solutions India Limited
+ACCURACY,Unknown,Accuracy Shipping Limited
+ACE,Capital Goods,Action Construction Equipment Limited
+ACEINTEG,Unknown,Ace Integrated Solutions Limited
+ACEVECTOR,Unknown,AceVector Limited
+ACGL,Unknown,Automobile Corporation of Goa Limited
+ACI,Chemicals,Archean Chemical Industries Limited
+ACL,Unknown,Andhra Cements Limited
+ACMESOLAR,Power,Acme Solar Holdings Limited
+ACUTAAS,Healthcare,Acutaas Chemicals Limited
+ADANIENSOL,Power,Adani Energy Solutions Limited
+ADANIENT,Metals & Mining,Adani Enterprises Limited
+ADANIGREEN,Power,Adani Green Energy Limited
+ADANIPORTS,Services,Adani Ports and Special Economic Zone Limited
+ADANIPOWER,Power,Adani Power Limited
+ADDIND,Unknown,Addi Industries Limited
+ADFFOODS,Unknown,ADF Foods Limited
+ADL,Unknown,Archidply Decor Limited
+ADOR,Unknown,Ador Welding Limited
+ADROITIND,Unknown,Adroit Industries (India) Limited
+ADSL,Unknown,Allied Digital Services Limited
+ADVAIT,Unknown,Advait Energy Transitions Limited
+ADVANCE,Unknown,Advance Agrolife Limited
+ADVANIHOTR,Unknown,Advani Hotels & Resorts (India) Limited
+ADVENTHTL,Unknown,Advent Hotels International Limited
+ADVENZYMES,Healthcare,Advanced Enzyme Technologies Limited
+ADVIKCA,Unknown,Advik Capital Limited
+AEGISLOG,Oil Gas & Consumable Fuels,Aegis Logistics Limited
+AEGISVOPAK,Oil Gas & Consumable Fuels,Aegis Vopak Terminals Limited
+AEPL,Unknown,Artemis Electricals and Projects Limited
+AEQUS,Capital Goods,Aequs Limited
+AEROENTER,Unknown,Aeroflex Enterprises Limited
+AEROFLEX,Capital Goods,Aeroflex Industries Limited
+AERONEU,Unknown,Aeroflex Neu Limited
+AEROPLANE,Unknown,Amir Chand Jagdish Kumar (Exports) Limited
+AETHER,Chemicals,Aether Industries Limited
+AFCONS,Construction,Afcons Infrastructure Limited
+AFFLE,Information Technology,Affle 3i Limited
+AFIL,Unknown,Akme Fintrade (India) Limited
+AFSL,Unknown,Abans Financial Services Limited
+AGARIND,Unknown,Agarwal Industrial Corporation Limited
+AGARWALEYE,Unknown,Dr. Agarwal's Health Care Limited
+AGI,Unknown,AGI Greenpac Limited
+AGIIL,Unknown,Agi Infra Limited
+AGL,Unknown,Allcargo Global Limited
+AGRITECH,Unknown,Agri-Tech (India) Limited
+AGROPHOS,Unknown,Agro Phos India Limited
+AHCL,Unknown,Anlon Healthcare Limited
+AHLADA,Unknown,Ahlada Engineers Limited
+AHLEAST,Unknown,Asian Hotels (East) Limited
+AHLUCONT,Unknown,Ahluwalia Contracts (India) Limited
+AIAENG,Capital Goods,AIA Engineering Limited
+AIIL,Financial Services,Authum Investment & Infrastructure Limited
+AIRAN,Unknown,Airan Limited
+AIROLAM,Unknown,Airo Lam limited
+AJANTPHARM,Healthcare,Ajanta Pharma Limited
+AJAXENGG,Unknown,Ajax Engineering Limited
+AJMERA,Unknown,Ajmera Realty & Infra India Limited
+AJOONI,Unknown,Ajooni Biotech Limited
+AKASH,Unknown,Akash Infra-Projects Limited
+AKCAPIT,Unknown,AK Capital Services Limited
+AKG,Unknown,Akg Exim Limited
+AKSHAR,Unknown,Akshar Spintex Limited
+AKSHARCHEM,Unknown,AksharChem India Limited
+AKUMS,Healthcare,Akums Drugs and Pharmaceuticals Limited
+ALANKIT,Unknown,Alankit Limited
+ALBERTDAVD,Unknown,Albert David Limited
+ALEMBICLTD,Unknown,Alembic Limited
+ALFREDHE,Unknown,Alfred Herbert India Limited
+ALGOQUANT,Unknown,Algoquant Fintech Limited
+ALICON,Unknown,Alicon Castalloy Limited
+ALIVUS,Unknown,Alivus Life Sciences Limited
+ALKEM,Healthcare,Alkem Laboratories Limited
+ALKYLAMINE,Chemicals,Alkyl Amines Chemicals Limited
+ALLCARGO,Unknown,Allcargo Logistics Limited
+ALLDIGI,Unknown,Alldigi Tech Limited
+ALLTIME,Unknown,All Time Plastics Limited
+ALOKINDS,Unknown,Alok Industries Limited
+ALPA,Unknown,Alpa Laboratories Limited
+ALPHAGEO,Unknown,Alphageo (India) Limited
+ALPINETEX,Unknown,Alpine Texworld Limited
+AMAGI,Information Technology,Amagi Media Labs Limited
+AMAL,Unknown,Amal Limited
+AMANTA,Unknown,Amanta Healthcare Limited
+AMARJOTHI,Unknown,Amarjothi Spinning Mills Limited
+AMBALALSA,Unknown,Ambalal Sarabhai Enterprises Limited
+AMBER,Consumer Durables,Amber Enterprises India Limited
+AMBICAAGAR,Unknown,Ambica Agarbathies & Aroma industries Limited
+AMBIKCO,Unknown,Ambika Cotton Mills Limited
+AMBUJACEM,Construction Materials,Ambuja Cements Limited
+AMJLAND,Unknown,Amj Land Holdings Limited
+AMNPLST,Unknown,Amines & Plasticizers Limited
+AMRUTANJAN,Unknown,Amrutanjan Health Care Limited
+ANANDRATHI,Financial Services,Anand Rathi Wealth Limited
+ANANTRAJ,Realty,Anant Raj Limited
+ANDHRAPAP,Unknown,ANDHRA PAPER LIMITED
+ANDHRSUGAR,Unknown,The Andhra Sugars Limited
+ANDREWYU,Unknown,Andrew Yule & Company Limited
+ANGELONE,Financial Services,Angel One Limited
+ANIKINDS,Unknown,Anik Industries Limited
+ANNAPURNA,Unknown,Annapurna Swadisht Limited
+ANNU,Unknown,Annu Projects Limited
+ANSALBU,Unknown,Ansal Buildwell Limited
+ANTELOPUS,Unknown,Antelopus Selan Energy Limited
+ANTGRAPHIC,Unknown,Antarctica Limited
+ANTHEM,Healthcare,Anthem Biosciences Limited
+ANUHPHR,Unknown,Anuh Pharma Limited
+ANUP,Unknown,The Anup Engineering Limited
+ANURAS,Chemicals,Anupam Rasayan India Limited
+AONESTEELS,Unknown,A-One Steels India Limited
+APARINDS,Capital Goods,Apar Industries Limited
+APCL,Unknown,Anjani Portland Cement Limited
+APCOTEXIND,Unknown,Apcotex Industries Limited
+APEX,Unknown,Apex Frozen Foods Limited
+APLAPOLLO,Capital Goods,APL Apollo Tubes Limited
+APLLTD,Unknown,Alembic Pharmaceuticals Limited
+APOLLO,Capital Goods,Apollo Micro Systems Limited
+APOLLOHOSP,Healthcare,Apollo Hospitals Enterprise Limited
+APOLLOPIPE,Unknown,Apollo Pipes Limited
+APOLLOTYRE,Automobile and Auto Components,Apollo Tyres Limited
+APOLSINHOT,Unknown,Apollo Sindoori Hotels Limited
+APOORVA,Unknown,Apoorva Leasing Finance and Investment Company Limited
+APTECHT,Unknown,Aptech Limited
+APTUS,Financial Services,Aptus Value Housing Finance India Limited
+ARCHIDPLY,Unknown,Archidply Industries Limited
+ARCHIES,Unknown,Archies Limited
+ARCIL,Unknown,Asset Reconstruction Company (India) Limited
+ARCL,Unknown,ARCL Organics Limited
+ARDEE,Unknown,Ardee Industries Limited
+ARE&M,Automobile and Auto Components,Amara Raja Energy & Mobility Limited
+ARFIN,Unknown,Arfin India Limited
+ARHAM,Unknown,Arham Technologies Limited
+ARIHANT,Unknown,Arihant Foundations & Housing Limited
+ARIHANTCAP,Unknown,Arihant Capital Markets Limited
+ARIHANTSUP,Unknown,Arihant Superstructures Limited
+ARIS,Unknown,Arisinfra Solutions Limited
+ARKADE,Unknown,Arkade Developers Limited
+ARMANFIN,Unknown,Arman Financial Services Limited
+ARMEE,Unknown,ArMee Infotech Limited
+AROGRANITE,Unknown,Aro Granite Industries Limited
+ARROWGREEN,Unknown,Arrow Greentech Limited
+ARSSBL,Unknown,Anand Rathi Share and Stock Brokers Limited
+ARTEMISMED,Unknown,Artemis Medicare Services Limited
+ARTNIRMAN,Unknown,Art Nirman Limited
+ARVIND,Textiles,Arvind Limited
+ARVINDFASN,Consumer Services,Arvind Fashions Limited
+ARVSMART,Unknown,Arvind SmartSpaces Limited
+ARYAMAN,Unknown,Aryaman Financial Services Limited
+ASAHIINDIA,Automobile and Auto Components,Asahi India Glass Limited
+ASAHISONG,Unknown,Asahi Songwon Colors Limited
+ASAL,Unknown,Automotive Stampings and Assemblies Limited
+ASALCBR,Unknown,Associated Alcohols & Breweries Ltd.
+ASHAPURMIN,Metals & Mining,Ashapura Minechem Limited
+ASHIANA,Unknown,Ashiana Housing Limited
+ASHIKAG,Unknown,Ashika Global Securities Limited
+ASHIMASYN,Unknown,Ashima Limited
+ASHOKA,Construction,Ashoka Buildcon Limited
+ASHOKAMET,Unknown,Ashoka Metcast Limited
+ASHOKLEY,Capital Goods,Ashok Leyland Limited
+ASIANENE,Unknown,Asian Energy Services Limited
+ASIANHOTNR,Unknown,Asian Hotels (North) Limited
+ASIANPAINT,Consumer Durables,Asian Paints Limited
+ASIANTILES,Unknown,Asian Granito India Limited
+ASIANTNE,Unknown,Asian Tea & Exports Limited
+ASKAUTOLTD,Unknown,ASK Automotive Limited
+ASMS,Unknown,Avio Smart Market Stack Limited
+ASPINWALL,Unknown,Aspinwall and Company Limited
+ASSAMENT,Unknown,Assam Entrade Limited
+ASTAR,Unknown,Asian Star Company Limited
+ASTEC,Unknown,Astec LifeSciences Limited
+ASTERDM,Healthcare,Aster DM Quality Care Limited
+ASTRAL,Capital Goods,Astral Limited
+ASTRAMICRO,Capital Goods,Astra Microwave Products Limited
+ASTRAZEN,Unknown,AstraZeneca Pharma India Limited
+ATALREAL,Unknown,Atal Realtech Limited
+ATAM,Unknown,Atam Valves Limited
+ATGL,Oil Gas & Consumable Fuels,Adani Total Gas Limited
+ATHERENERG,Automobile and Auto Components,Ather Energy Limited
+ATL,Unknown,Allcargo Terminals Limited
+ATLANTAELE,Capital Goods,Atlanta Electricals Limited
+ATLASCYCLE,Unknown,Atlas Cycles (Haryana) Limited
+ATUL,Chemicals,Atul Limited
+ATULAUTO,Unknown,Atul Auto Limited
+AUBANK,Financial Services,AU Small Finance Bank Limited
+AUGMONT,Unknown,Augmont Enterprises Limited
+AURIONPRO,Information Technology,Aurionpro Solutions Limited
+AUROPHARMA,Healthcare,Aurobindo Pharma Limited
+AURUM,Unknown,Aurum PropTech Limited
+AURUS,Unknown,AURUS GEM CORPORATION LIMITED
+AUSOMENT,Unknown,Ausom Enterprise Limited
+AUSTENG,Unknown,Austin Engineering Company  Limited
+AUTOAXLES,Unknown,Automotive Axles Limited
+AUTOIND,Unknown,Autoline Industries Limited
+AVADHSUGAR,Unknown,Avadh Sugar & Energy Limited
+AVALON,Capital Goods,Avalon Technologies Limited
+AVANCE,Unknown,Avance Technologies Limited
+AVANTEL,Unknown,Avantel Limited
+AVANTIFEED,Fast Moving Consumer Goods,Avanti Feeds Limited
+AVG,Unknown,AVG Logistics Limited
+AVL,Consumer Services,Aditya Vision Limited
+AVONMORE,Unknown,Avonmore Capital & Management Services Limited
+AVROIND,Unknown,AVRO INDIA LIMITED
+AVTNPL,Unknown,AVT Natural Products Limited
+AWFIS,Unknown,Awfis Space Solutions Limited
+AWHCL,Unknown,Antony Waste Handling Cell Limited
+AWL,Fast Moving Consumer Goods,AWL Agri Business Limited
+AXISBANK,Financial Services,Axis Bank Limited
+AXISCADES,Capital Goods,AXISCADES Technologies Limited
+AXITA,Unknown,Axita Cotton Limited
+AXTEL,Unknown,Axtel Industries Limited
+AYE,Unknown,Aye Finance Limited
+AYMSYNTEX,Unknown,AYM Syntex Limited
+AZAD,Capital Goods,Azad Engineering Limited
+AZADIND,Unknown,Azad India Mobility Limited
+BAGFILMS,Unknown,B.A.G Films and Media Limited
+BAHETI,Unknown,Baheti Recycling Industries Limited
+BAIDFIN,Unknown,Baid Finserv Limited
+BAJAJ-AUTO,Automobile and Auto Components,Bajaj Auto Limited
+BAJAJCON,Fast Moving Consumer Goods,Bajaj Consumer Care Limited
+BAJAJELEC,Unknown,Bajaj Electricals Limited
+BAJAJFINSV,Financial Services,Bajaj Finserv Limited
+BAJAJHCARE,Unknown,Bajaj Healthcare Limited
+BAJAJHFL,Financial Services,Bajaj Housing Finance Limited
+BAJAJHIND,Unknown,Bajaj Hindusthan Sugar Limited
+BAJAJHLDNG,Financial Services,Bajaj Holdings & Investment Limited
+BAJAJINDEF,Unknown,Indef Manufacturing Limited
+BAJAJNIV,Unknown,Bajaj Nivesh Limited
+BAJAJST,Unknown,Bajaj Steel Industries Limited
+BAJEL,Unknown,Bajel Projects Limited
+BAJFINANCE,Financial Services,Bajaj Finance Limited
+BALAJEE,Unknown,Shree Tirupati Balajee Agro Trading Company Limited
+BALAJITELE,Unknown,Balaji Telefilms Limited
+BALAMINES,Chemicals,Balaji Amines Limited
+BALKRISIND,Automobile and Auto Components,Balkrishna Industries Limited
+BALMLAWRIE,Unknown,Balmer Lawrie & Company Limited
+BALRAMCHIN,Fast Moving Consumer Goods,Balrampur Chini Mills Limited
+BALUFORGE,Capital Goods,Balu Forge Industries Limited
+BANARBEADS,Unknown,Banaras Beads Limited
+BANARISUG,Unknown,Bannari Amman Sugars Limited
+BANCOINDIA,Automobile and Auto Components,Banco Products (I) Limited
+BANDHANBNK,Financial Services,Bandhan Bank Limited
+BANG,Unknown,Bang Overseas Limited
+BANKBARODA,Financial Services,Bank of Baroda
+BANKINDIA,Financial Services,Bank of India
+BANSALWIRE,Unknown,Bansal Wire Industries Limited
+BANSWRAS,Unknown,Banswara Syntex Limited
+BASF,Unknown,BASF India Limited
+BASML,Unknown,Bannari Amman Spinning Mills Limited
+BATAINDIA,Consumer Durables,Bata India Limited
+BATLIBOI,Unknown,Batliboi Limited
+BAYERCROP,Unknown,Bayer Cropscience Limited
+BBL,Unknown,Bharat Bijlee Limited
+BBOX,Information Technology,Black Box Limited
+BBTC,Unknown,The Bombay Burmah Trading Corporation Limited
+BBTCL,Unknown,B&B Triplewall Containers Limited
+BCG,Unknown,Brightcom Group Limited
+BCLIND,Unknown,Bcl Industries Limited
+BCONCEPTS,Unknown,Brand Concepts Limited
+BCPL,Unknown,BCPL Railway Infrastructure Limited
+BCSSL,Unknown,Bombay Coated and Special Steels Limited
+BDL,Capital Goods,Bharat Dynamics Limited
+BEARDSELL,Unknown,Beardsell Limited
+BECTORFOOD,Fast Moving Consumer Goods,Mrs. Bectors Food Specialities Limited
+BEDMUTHA,Unknown,Bedmutha Industries Limited
+BEEKAY,Unknown,Beekay Steel Industries Limited
+BEL,Capital Goods,Bharat Electronics Limited
+BELDING,Unknown,Belding India Limited
+BELLACASA,Unknown,Bella Casa Fashion & Retail Limited
+BELRISE,Automobile and Auto Components,Belrise Industries Limited
+BEML,Capital Goods,BEML Limited
+BENARAS,Unknown,Benares Hotels Limited
+BENGALASM,Unknown,Bengal & Assam Company Limited
+BEPL,Unknown,Bhansali Engineering Polymers Limited
+BERGEPAINT,Consumer Durables,Berger Paints (I) Limited
+BESTAGRO,Unknown,Best Agrolife Limited
+BETA,Unknown,Beta Drugs Limited
+BFINVEST,Unknown,BF Investment Limited
+BFUTILITIE,Unknown,BF Utilities Limited
+BHAGCHEM,Unknown,Bhagiradha Chemicals & Industries Limited
+BHAGERIA,Unknown,Bhageria Industries Limited
+BHANDARI,Unknown,Bhandari Hosiery Exports Limited
+BHARATCOAL,Oil Gas & Consumable Fuels,Bharat Coking Coal Limited
+BHARATFORG,Automobile and Auto Components,Bharat Forge Limited
+BHARATGEAR,Unknown,Bharat Gears Limited
+BHARATRAS,Unknown,Bharat Rasayan Limited
+BHARATSE,Unknown,Bharat Seats Limited
+BHARATWIRE,Unknown,Bharat Wire Ropes Limited
+BHARTIARTL,Telecommunication,Bharti Airtel Limited
+BHARTIHEXA,Telecommunication,Bharti Hexacom Limited
+BHEL,Capital Goods,Bharat Heavy Electricals Limited
+BI,Unknown,Bilcare Limited
+BIGBLOC,Unknown,Bigbloc Construction Limited
+BIKAJI,Unknown,Bikaji Foods International Limited
+BIL,Unknown,Bhartiya International Limited
+BIMETAL,Unknown,Bimetal Bearings Limited
+BIOCON,Healthcare,Biocon Limited
+BIOFILCHEM,Unknown,Biofil Chemicals & Pharmaceuticals Limited
+BIRLACABLE,Unknown,Birla Cable Limited
+BIRLACORPN,Construction Materials,Birla Corporation Limited
+BIRLAMONEY,Unknown,Aditya Birla Money Limited
+BIRLANU,Unknown,BirlaNu Limited
+BLACKBUCK,Services,BLACKBUCK LIMITED
+BLACKROSE,Unknown,Black Rose Inds. Limited
+BLAL,Unknown,BEML Land Assets Limited
+BLBLIMITED,Unknown,BLB Limited
+BLEL,Unknown,Behari Lal Engineering Limited
+BLIL,Unknown,Balmer Lawrie Investments Limited
+BLKASHYAP,Unknown,B. L. Kashyap and Sons Limited
+BLS,Consumer Services,BLS International Services Limited
+BLSE,Unknown,BLS E-Services Limited
+BLSPOLY,Unknown,BLS Polymers Limited
+BLUECLOUDS,Unknown,Blue Cloud Softech Solutions Limited
+BLUECOAST,Unknown,Blue Coast Hotels Limited
+BLUEDART,Unknown,Blue Dart Express Limited
+BLUEJET,Healthcare,Blue Jet Healthcare Limited
+BLUESTARCO,Consumer Durables,Blue Star Limited
+BLUESTONE,Consumer Durables,BlueStone Jewellery and Lifestyle Limited
+BLUSPRING,Unknown,Bluspring Enterprises Limited
+BMWVENTLTD,Unknown,BMW Ventures Limited
+BNAGROCHEM,Unknown,BN Agrochem Limited
+BOHRAIND,Unknown,Bohra Industries Limited
+BOMDYEING,Unknown,Bombay Dyeing & Mfg Company Limited
+BONDADA,Unknown,Bondada Engineering Limited
+BONFIG,Unknown,Bonfiglioli Transmissions Limited
+BONLON,Unknown,Bonlon Industries Limited
+BORANA,Unknown,Borana Weaves Limited
+BOROLTD,Unknown,Borosil Limited
+BORORENEW,Capital Goods,BOROSIL RENEWABLES LIMITED
+BOROSCI,Unknown,Borosil Scientific Limited
+BOSCH-HCIL,Unknown,BOSCH HOME COMFORT INDIA LIMITED
+BOSCHLTD,Automobile and Auto Components,Bosch Limited
+BPCL,Oil Gas & Consumable Fuels,Bharat Petroleum Corporation Limited
+BPL,Unknown,BPL Limited
+BPLPHARMA,Unknown,Bharat Parenterals Limited
+BRAHMINFRA,Unknown,Brahmaputra Infrastructure Limited
+BRIGADE,Realty,Brigade Enterprises Limited
+BRIGHOTEL,Unknown,Brigade Hotel Ventures Limited
+BRIGHTBR,Unknown,Bright Brothers Limited
+BRIGHTOUTD,Unknown,Bright Outdoor Media Limited
+BRITANNIA,Fast Moving Consumer Goods,Britannia Industries Limited
+BRNL,Unknown,Bharat Road Network Limited
+BROOKS,Unknown,Brooks Laboratories Limited
+BSE,Financial Services,BSE Limited
+BSHSL,Unknown,Bombay Super Hybrid Seeds Limited
+BSL,Unknown,BSL Limited
+BSOFT,Information Technology,BIRLASOFT LIMITED
+BTML,Unknown,Bodhi Tree Multimedia Limited
+BTTL,Unknown,Bhilwara Technical Textiles Limited
+BUILDPRO,Unknown,Shankara Buildpro Limited
+BUTTERFLY,Unknown,Butterfly Gandhimathi Appliances Limited
+BVCL,Unknown,Barak Valley Cements Limited
+BYKE,Unknown,The Byke Hospitality Ltd
+CALSOFT,Unknown,California Software Company Limited
+CAMLINFINE,Unknown,Camlin Fine Sciences Limited
+CAMPUS,Consumer Durables,Campus Activewear Limited
+CAMS,Financial Services,Computer Age Management Services Limited
+CANBK,Financial Services,Canara Bank
+CANFINHOME,Financial Services,Can Fin Homes Limited
+CANHLIFE,Financial Services,Canara HSBC Life Insurance Company Limited
+CANTABIL,Unknown,Cantabil Retail India Limited
+CAPACITE,Unknown,Capacit'e Infraprojects Limited
+CAPILLARY,Information Technology,Capillary Technologies India Limited
+CAPITALSFB,Unknown,Capital Small Finance Bank Limited
+CAPLIPOINT,Healthcare,Caplin Point Laboratories Limited
+CARBORUNIV,Capital Goods,Carborundum Universal Limited
+CARERATING,Unknown,CARE Ratings Limited
+CARRARO,Unknown,Carraro India Limited
+CARTRADE,Consumer Services,Cartrade Tech Limited
+CARYSIL,Unknown,CARYSIL LIMITED
+CASTROLIND,Oil Gas & Consumable Fuels,Castrol India Limited
+CCAVENUE,Unknown,AvenuesAI Limited
+CCCL,Unknown,Consolidated Construction Consortium Limited
+CCHHL,Unknown,Country Club Hospitality & Holidays Limited
+CCL,Fast Moving Consumer Goods,CCL Products (India) Limited
+CDSL,Financial Services,Central Depository Services (India) Limited
+CEATLTD,Automobile and Auto Components,CEAT Limited
+CEIGALL,Construction,Ceigall India Limited
+CEINSYS,Unknown,Ceinsys Tech Limited
+CELEBRITY,Unknown,Celebrity Fashions Limited
+CELLO,Consumer Durables,Cello World Limited
+CEMPRO,Construction,Cemindia Projects Limited
+CENTENKA,Unknown,Century Enka Limited
+CENTEXT,Unknown,Century Extrusions Limited
+CENTRALBK,Financial Services,Central Bank of India
+CENTRUM,Unknown,Centrum Capital Limited
+CENTUM,Capital Goods,Centum Electronics Limited
+CENTURYPLY,Unknown,Century Plyboards (India) Limited
+CERA,Consumer Durables,Cera Sanitaryware Limited
+CESC,Power,CESC Limited
+CEWATER,Unknown,Concord Enviro Systems Limited
+CGCL,Financial Services,Capri Global Capital Limited
+CGPOWER,Capital Goods,CG Power and Industrial Solutions Limited
+CGVAK,Unknown,CG Vak Software & Exports Limited
+CHALET,Consumer Services,Chalet Hotels Limited
+CHAMBLFERT,Chemicals,Chambal Fertilizers & Chemicals Limited
+CHEMBOND,Unknown,Chembond Material Technologies Limited
+CHEMBONDCH,Unknown,Chembond Chemicals Limited
+CHEMCON,Unknown,Chemcon Speciality Chemicals Limited
+CHEMCRUX,Unknown,Chemcrux Enterprises Limited
+CHEMFAB,Unknown,Chemfab Alkalis Limited
+CHEMPLASTS,Unknown,Chemplast Sanmar Limited
+CHENNPETRO,Oil Gas & Consumable Fuels,Chennai Petroleum Corporation Limited
+CHEVIOT,Unknown,Cheviot Company Limited
+CHOICEIN,Financial Services,Choice International Limited
+CHOLAFIN,Financial Services,Cholamandalam Investment and Finance Company Limited
+CHOLAHLDNG,Financial Services,Cholamandalam Financial Holdings Limited
+CIEINDIA,Automobile and Auto Components,CIE Automotive India Limited
+CIFL,Unknown,Capital India Finance Limited
+CINELINE,Unknown,Cineline India Limited
+CINEVISTA,Unknown,Cinevista Limited
+CIPLA,Healthcare,Cipla Limited
+CLEAN,Chemicals,Clean Science and Technology Limited
+CLEANMAX,Power,Clean Max Enviro Energy Solutions Limited
+CLEDUCATE,Unknown,CL Educate Limited
+CLSEL,Unknown,Chaman Lal Setia Exports Limited
+CMLL,Unknown,Caliber Mining and Logistics Limited
+CMPDI,Services,Central Mine Planning & Design Institute Limited
+CMRGREEN,Capital Goods,CMR Green Technologies Limited
+CMSINFO,Services,CMS Info Systems Limited
+CNL,Unknown,Creative Newtech Limited
+COALINDIA,Oil Gas & Consumable Fuels,Coal India Limited
+COASTCORP,Unknown,Coastal Corporation Limited
+COCHINSHIP,Capital Goods,Cochin Shipyard Limited
+COCKERILL,Unknown,John Cockerill India Limited
+COFFEEDAY,Unknown,Coffee Day Enterprises Limited
+COFORGE,Information Technology,Coforge Limited
+COHANCE,Healthcare,Cohance Lifesciences Limited
+COLPAL,Fast Moving Consumer Goods,Colgate Palmolive (India) Limited
+COMPEAU,Unknown,Competent Automobiles Company Limited
+COMPUSOFT,Unknown,Compucom Software Limited
+COMSYN,Unknown,Commercial Syn Bags Limited
+CONCOR,Services,Container Corporation of India Limited
+CONCORDBIO,Healthcare,Concord Biotech Limited
+CONFIPET,Unknown,Confidence Petroleum India Limited
+CONSOFINVT,Unknown,Consolidated Finvest & Holdings Limited
+CONTROLPR,Unknown,Control Print Limited
+CORALFINAC,Unknown,Coral India Finance & Housing Limited
+CORDELIA,Unknown,Waterways Leisure Tourism Limited
+COROMANDEL,Chemicals,Coromandel International Limited
+CORONA,Unknown,CORONA Remedies Limited
+COSMOFIRST,Unknown,COSMO FIRST LIMITED
+COUNCODOS,Unknown,Country Condo's Limited
+CPEDU,Unknown,Career Point Edutech Limited
+CPL,Unknown,Captain Polyplast Limited
+CPPLUS,Capital Goods,Aditya Infotech Limited
+CRAFTSMAN,Automobile and Auto Components,Craftsman Automation Limited
+CRAMC,Financial Services,Canara Robeco Asset Management Company Limited
+CRAVATEX,Unknown,Cravatex Limited
+CREATIVEYE,Unknown,Creative Eye Limited
+CREDITACC,Financial Services,CREDITACCESS GRAMEEN LIMITED
+CREST,Unknown,Crest Ventures Limited
+CRISIL,Financial Services,Crisil Limited
+CRIZAC,Unknown,Crizac Limited
+CROMPTON,Consumer Durables,Crompton Greaves Consumer Electricals Limited
+CROWN,Unknown,Crown Lifters Limited
+CRYSTALCP,Unknown,Crystal Crop Protection Limited
+CSBBANK,Financial Services,CSB Bank Limited
+CSLFINANCE,Unknown,CSL Finance Limited
+CSM,Unknown,CSM Technologies Limited
+CTE,Unknown,Cambridge Technology Enterprises Limited
+CUB,Financial Services,City Union Bank Limited
+CUMMINSIND,Capital Goods,Cummins India Limited
+CUPID,Fast Moving Consumer Goods,Cupid Limited
+CURAA,Unknown,Cura Technologies Limited
+CYBERTECH,Unknown,Cybertech Systems And Software Limited
+CYIENT,Information Technology,Cyient Limited
+CYIENTDLM,Unknown,Cyient DLM Limited
+DABUR,Fast Moving Consumer Goods,Dabur India Limited
+DAICHI,Unknown,Dai-Ichi Karkaria Limited
+DALBHARAT,Construction Materials,Dalmia Bharat Limited
+DALMIASUG,Unknown,Dalmia Bharat Sugar and Industries Limited
+DAMCAPITAL,Unknown,Dam Capital Advisors Limited
+DAMODARIND,Unknown,Damodar Industries Limited
+DANGEE,Unknown,Dangee Dums Limited
+DATAMATICS,Information Technology,Datamatics Global Services Limited
+DATAPATTNS,Capital Goods,Data Patterns (India) Limited
+DAVANGERE,Unknown,Davangere Sugar Company Limited
+DBCORP,Unknown,D.B.Corp Limited
+DBEIL,Unknown,Deepak Builders & Engineers India Limited
+DBL,Construction,Dilip Buildcon Limited
+DBOL,Unknown,Dhampur Bio Organics Limited
+DBREALTY,Realty,Valor Estate Limited
+DBSTOCKBRO,Unknown,DB (International) Stock Brokers Limited
+DCAL,Unknown,Dishman Carbogen Amcis Limited
+DCBBANK,Financial Services,DCB Bank Limited
+DCM,Unknown,DCM  Limited
+DCMFINSERV,Unknown,DCM Financial Services Limited
+DCMSHRIRAM,Unknown,DCM Shriram Limited
+DCMSIL,Unknown,DCM Shriram International Limited
+DCW,Unknown,DCW Limited
+DCXINDIA,Unknown,DCX Systems Limited
+DDEVPLSTIK,Unknown,Ddev Plastiks Industries Limited
+DECCANCE,Unknown,Deccan Cements Limited
+DECNGOLD,Unknown,Deccan Gold Mines Limited
+DEEDEV,Unknown,DEE Development Engineers Limited
+DEEPA,Unknown,Deepa Jewellers Limited
+DEEPAKFERT,Chemicals,Deepak Fertilizers and Petrochemicals Corporation Limited
+DEEPAKNTR,Chemicals,Deepak Nitrite Limited
+DEEPINDS,Unknown,Deep Industries Limited
+DELHIVERY,Services,Delhivery Limited
+DELPHIFX,Unknown,DELPHI WORLD MONEY LIMITED
+DELTACORP,Unknown,Delta Corp Limited
+DELTAMAGNT,Unknown,Delta Manufacturing Limited
+DEN,Unknown,Den Networks Limited
+DENORA,Unknown,De Nora India Limited
+DENTA,Unknown,Denta Water and Infra Solutions Limited
+DEVIT,Unknown,Dev Information Technology Limited
+DEVX,Unknown,Dev Accelerator Limited
+DEVYANI,Consumer Services,Devyani International Limited
+DGCONTENT,Unknown,Digicontent Limited
+DHABRIYA,Unknown,Dhabriya Polywood Limited
+DHAMPURSUG,Unknown,Dhampur Sugar Mills Limited
+DHANBANK,Unknown,Dhanlaxmi Bank Limited
+DHANUKA,Unknown,Dhanuka Agritech Limited
+DHARMAJ,Unknown,Dharmaj Crop Guard Limited
+DHATRE,Unknown,Dhatre Udyog Limited
+DHOOTTRANS,Unknown,Dhoot Transmission Limited
+DHRUV,Unknown,Dhruv Consultancy Services Limited
+DHUNINV,Unknown,Dhunseri Investments Limited
+DIACABS,Capital Goods,Diamond Power Infrastructure Limited
+DIAMINESQ,Unknown,Diamines & Chemicals Limited
+DIAMONDYD,Unknown,Prataap Snacks Limited
+DICIND,Unknown,DIC India Limited
+DIFFNKG,Unknown,Diffusion Engineers Limited
+DIGIDRIVE,Unknown,Digidrive Distributors Limited
+DIGISPICE,Unknown,DiGiSPICE Technologies Limited
+DIGITIDE,Unknown,Digitide Solutions Limited
+DISAQ,Unknown,Disa India Limited
+DISHTV,Unknown,Dish TV India Limited
+DIVGIITTS,Unknown,Divgi Torqtransfer Systems Limited
+DIVISLAB,Healthcare,Divi's Laboratories Limited
+DIXON,Consumer Durables,Dixon Technologies (India) Limited
+DJML,Unknown,DJ Mediaprint & Logistics Limited
+DLF,Realty,DLF Limited
+DLINKINDIA,Unknown,D-Link (India) Limited
+DMART,Consumer Services,Avenue Supermarts Limited
+DMCC,Unknown,DMCC SPECIALITY CHEMICALS LIMITED
+DNAMEDIA,Unknown,Diligent Media Corporation Limited
+DODLA,Unknown,Dodla Dairy Limited
+DOLATALGO,Unknown,Dolat Algotech Limited
+DOLLAR,Unknown,Dollar Industries Limited
+DOLPHIN,Unknown,Dolphin Offshore Enterprises (India) Limited
+DOMS,Fast Moving Consumer Goods,DOMS Industries Limited
+DONEAR,Unknown,Donear Industries Limited
+DPWIRES,Unknown,D P Wires Limited
+DRCSYSTEMS,Unknown,DRC Systems India Limited
+DREAMFOLKS,Unknown,Dreamfolks Services Limited
+DREDGECORP,Unknown,Dredging Corporation of India Limited
+DRREDDY,Healthcare,Dr. Reddy's Laboratories Limited
+DSFCL,Unknown,DCM Shriram Fine Chemicals Limited
+DSSL,Unknown,Dynacons Systems & Solutions Limited
+DTIL,Unknown,Dhunseri Tea & Industries Limited
+DUCON,Unknown,Ducon Infratechnologies Limited
+DVL,Unknown,Dhunseri Ventures Limited
+DWARKESH,Unknown,Dwarikesh Sugar Industries Limited
+DYCL,Unknown,Dynamic Cables Limited
+DYNAMATECH,Capital Goods,Dynamatic Technologies Limited
+DYNPRO,Unknown,Dynemic Products Limited
+E2E,Information Technology,E2E Networks Limited
+EASEMYTRIP,Unknown,Easy Trip Planners Limited
+EASTWEST,Unknown,East West Freight Carriers Limited
+EBGNG,Information Technology,GNG Electronics Limited
+EBIX,Unknown,EBIX Limited
+ECLERX,Services,eClerx Services Limited
+ECORECO,Unknown,Eco Recycling Limited
+ECOSMOBLTY,Unknown,Ecos (India) Mobility & Hospitality Limited
+EDELALTS,Unknown,EAAA India Alternatives Limited
+EDELWEISS,Financial Services,Edelweiss Financial Services Limited
+EFCIL,Unknown,EFC (I) Limited
+EICHERMOT,Automobile and Auto Components,Eicher Motors Limited
+EIDPARRY,Fast Moving Consumer Goods,EID Parry India Limited
+EIEL,Utilities,Enviro Infra Engineers Limited
+EIFFL,Unknown,Euro India Fresh Foods Limited
+EIHAHOTELS,Unknown,EIH Associated Hotels Limited
+EIHOTEL,Consumer Services,EIH Limited
+EIMCOELECO,Unknown,Eimco Elecon (India) Limited
+EKC,Unknown,Everest Kanto Cylinder Limited
+EKI,Unknown,EKI Energy Services Limited
+ELANTAS,Unknown,Elantas Beck India Limited
+ELDEHSG,Unknown,Eldeco Housing And Industries Limited
+ELECON,Capital Goods,Elecon Engineering Company Limited
+ELECTCAST,Capital Goods,Electrosteel Castings Limited
+ELECTHERM,Unknown,Electrotherm (India) Limited
+ELEVATE,Unknown,Elevate Campuses Limited
+ELGIEQUIP,Capital Goods,Elgi Equipments Limited
+ELGIRUBCO,Unknown,Elgi Rubber Company Limited
+ELIN,Unknown,Elin Electronics Limited
+ELITECON,Unknown,Elitecon International Limited
+ELLEN,Chemicals,Ellenbarrie Industrial Gases Limited
+EMAMILTD,Fast Moving Consumer Goods,Emami Limited
+EMAMIPAP,Unknown,Emami Paper Mills Limited
+EMAMIREAL,Unknown,Emami Realty Limited
+EMBDL,Realty,Embassy Developments Limited
+EMCURE,Healthcare,Emcure Pharmaceuticals Limited
+EMIL,Consumer Services,Electronics Mart India Limited
+EMKAY,Unknown,Emkay Global Financial Services Limited
+EMMBI,Unknown,Emmbi Industries Limited
+EMMVEE,Capital Goods,Emmvee Photovoltaic Power Limited
+EMPIND,Unknown,Empire Industries Limited
+EMPOWER,Unknown,Empower India Limited
+EMSLIMITED,Unknown,EMS Limited
+EMUDHRA,Unknown,eMudhra Limited
+ENCUBE,Unknown,Encube Ethicals Limited
+ENDURANCE,Automobile and Auto Components,Endurance Technologies Limited
+ENERGYDEV,Unknown,Energy Development Company Limited
+ENGINERSIN,Construction,Engineers India Limited
+ENIL,Unknown,Entertainment Network (India) Limited
+ENKEIWHEL,Unknown,Enkei Wheels (India) Limited
+ENNATURE,Unknown,Ennature Bio Pharma Limited
+ENRIN,Capital Goods,Siemens Energy India Limited
+ENTERO,Consumer Services,Entero Healthcare Solutions Limited
+EPACK,Unknown,EPACK Durable Limited
+EPACKPEB,Unknown,EPack Prefab Technologies Limited
+EPIGRAL,Unknown,Epigral Limited
+EPL,Capital Goods,EPL Limited
+EQUITASBNK,Financial Services,Equitas Small Finance Bank Limited
+ERIS,Healthcare,Eris Lifesciences Limited
+ESABINDIA,Unknown,Esab India Limited
+ESAFSFB,Unknown,ESAF Small Finance Bank Limited
+ESCORTS,Capital Goods,Escorts Kubota Limited
+ESDS,Unknown,ESDS Software Solution Limited
+ESFL,Unknown,Essen Speciality Films Limited
+ESSARSHPNG,Unknown,Essar Shipping Limited
+ESSENTIA,Unknown,Integra Essentia Limited
+ESTER,Unknown,Ester Industries Limited
+ETERNAL,Consumer Services,ETERNAL LIMITED
+ETHOSLTD,Unknown,Ethos Limited
+EUREKAFORB,Unknown,Eureka Forbes Limited
+EUROBOND,Unknown,Euro Panel Products Limited
+EUROPRATIK,Unknown,Euro Pratik Sales Limited
+EVEREADY,Unknown,Eveready Industries India Limited
+EVERESTIND,Unknown,Everest Industries Limited
+EVONILE,Unknown,Evonile Pharma Limited
+EXCELINDUS,Unknown,Excel Industries Limited
+EXCELSOFT,Unknown,Excelsoft Technologies Limited
+EXICOM,Unknown,Exicom Tele-Systems Limited
+EXIDEIND,Automobile and Auto Components,Exide Industries Limited
+EXPLEOSOL,Unknown,Expleo Solutions Limited
+EXXARO,Unknown,Exxaro Tiles Limited
+FABTECH,Unknown,Fabtech Technologies Limited
+FACT,Chemicals,Fertilizers and Chemicals Travancore Limited
+FAIRCHEMOR,Unknown,Fairchem Organics Limited
+FAZE3Q,Unknown,Faze Three Limited
+FCL,Unknown,Fineotex Chemical Limited
+FCSSOFT,Unknown,FCS Software Solutions Limited
+FDC,Unknown,FDC Limited
+FEDDERSHOL,Unknown,Fedders Holding Limited
+FEDERALBNK,Financial Services,The Federal Bank  Limited
+FEDFINA,Financial Services,Fedbank Financial Services Limited
+FERMENTA,Unknown,Fermenta Biotech Limited
+FIBERWEB,Unknown,Fiberweb (India) Limited
+FIEMIND,Automobile and Auto Components,Fiem Industries Limited
+FILATEX,Unknown,Filatex India Limited
+FILATFASH,Unknown,Filatex Fashions Limited
+FINCABLES,Capital Goods,Finolex Cables Limited
+FINEORG,Unknown,Fine Organic Industries Limited
+FINKURVE,Unknown,Finkurve Financial Services Limited
+FINOPB,Unknown,Fino Payments Bank Limited
+FINPIPE,Capital Goods,Finolex Industries Limited
+FIRSTCRY,Consumer Services,Brainbees Solutions Limited
+FISCHER,Unknown,Fischer Medical Ventures Limited
+FIVESTAR,Financial Services,Five-Star Business Finance Limited
+FLAIR,Unknown,Flair Writing Industries Limited
+FLUOROCHEM,Chemicals,Gujarat Fluorochemicals Limited
+FMGOETZE,Unknown,Federal-Mogul Goetze (India) Limited.
+FMNL,Unknown,Future Market Networks Limited
+FOCUS,Unknown,Focus Lighting and Fixtures Limited
+FOODLINK,Unknown,Foodlink F&B Holdings (India) Limited
+FOODSIN,Unknown,Foods & Inns Limited
+FORCEMOT,Automobile and Auto Components,FORCE MOTORS LTD
+FORTIS,Healthcare,Fortis Healthcare Limited
+FOSECOIND,Unknown,Foseco India Limited
+FRACTAL,Information Technology,Fractal Analytics Limited
+FREDUN,Unknown,Fredun Pharmaceuticals Limited
+FRONTSP,Unknown,Frontier Springs Limited
+FSL,Services,Firstsource Solutions Limited
+FUSION,Unknown,Fusion Finance Limited
+FUSIONCX,Unknown,Fusion CX Limited
+GABRIEL,Automobile and Auto Components,Gabriel India Limited
+GAEL,Fast Moving Consumer Goods,Gujarat Ambuja Exports Limited
+GAIL,Oil Gas & Consumable Fuels,GAIL (India) Limited
+GAJA,Unknown,Gaja Alternative Asset Management Limited
+GALAPREC,Unknown,Gala Precision Engineering Limited
+GALAXYSURF,Unknown,Galaxy Surfactants Limited
+GALLANTT,Capital Goods,Gallantt Ispat Limited
+GANDHAR,Unknown,Gandhar Oil Refinery (India) Limited
+GANDHITUBE,Unknown,Gandhi Special Tubes Limited
+GANECOS,Unknown,Ganesha Ecosphere Limited
+GANESHBE,Unknown,Ganesh Benzoplast Limited
+GANESHCP,Unknown,Ganesh Consumer Products Limited
+GANESHHOU,Unknown,GANESH HOUSING LIMITED
+GANGAFORGE,Unknown,Ganga Forging Limited
+GANGESSECU,Unknown,Ganges Securities Limited
+GARFIBRES,Unknown,Garware Technical Fibres Limited
+GARUDA,Unknown,Garuda Construction and Engineering Limited
+GATECH,Unknown,GACM Technologies Limited
+GATECHDVR,Unknown,GACM Technologies Limited
+GATEWAY,Unknown,Gateway Distriparks Limited
+GAUDIUMIVF,Unknown,Gaudium IVF and Women Health Limited
+GAYAHWS,Unknown,Gayatri Highways Limited
+GAYAPROJ,Unknown,Gayatri Projects Limited
+GCSL,Unknown,Gretex Corporate Services Limited
+GEECEE,Unknown,GeeCee Ventures Limited
+GEEKAYWIRE,Unknown,Geekay Wires Limited
+GEMAROMA,Unknown,Gem Aromatics Limited
+GENCON,Unknown,Generic Engineering Construction and Projects Limited
+GENESYS,Unknown,Genesys International Corporation Limited
+GENUSPAPER,Unknown,Genus Paper & Boards Limited
+GENUSPOWER,Capital Goods,Genus Power Infrastructures Limited
+GEOJITFSL,Unknown,Geojit Financial Services Limited
+GERMAN,Unknown,German Green Steel and Power Limited
+GESHIP,Services,The Great Eastern Shipping Company Limited
+GFLLIMITED,Unknown,GFL Limited
+GHCL,Unknown,GHCL Limited
+GHCLTEXTIL,Unknown,GHCL Textiles Limited
+GICHSGFIN,Unknown,GIC Housing Finance Limited
+GICRE,Financial Services,General Insurance Corporation of India
+GILLANDERS,Unknown,Gillanders Arbuthnot & Company Limited
+GILLETTE,Fast Moving Consumer Goods,Gillette India Limited
+GINNIFILA,Unknown,Ginni Filaments Limited
+GIPCL,Unknown,Gujarat Industries Power Company Limited
+GKB,Unknown,GKB Ophthalmics Limited
+GKENERGY,Unknown,GK Energy Limited
+GKSL,Unknown,Gujarat Kidney And Super Speciality Limited
+GKWLIMITED,Unknown,GKW Limited
+GLAND,Healthcare,Gland Pharma Limited
+GLASSWALL,Unknown,Glass Wall Systems (India) Limited
+GLAXO,Healthcare,GlaxoSmithKline Pharmaceuticals Limited
+GLENMARK,Healthcare,Glenmark Pharmaceuticals Limited
+GLFL,Unknown,Gujarat Lease Financing Limited
+GLOBALE,Unknown,Globale Tessile Limited
+GLOBALVECT,Unknown,Global Vectra Helicorp Limited
+GLOBE,Unknown,GLOBE ENTERPRISES (INDIA) LIMITED
+GLOBECIVIL,Unknown,Globe Civil Projects Limited
+GLOBUSSPR,Unknown,Globus Spirits Limited
+GLOSTERLTD,Unknown,Gloster Limited
+GLOTTIS,Unknown,Glottis Limited
+GMBREW,Unknown,GM Breweries Limited
+GMDCLTD,Metals & Mining,Gujarat Mineral Development Corporation Limited
+GMMPFAUDLR,Unknown,GMM Pfaudler Limited
+GMRAIRPORT,Services,GMR AIRPORTS LIMITED
+GMRP&UI,Power,GMR Power and Urban Infra Limited
+GNA,Unknown,GNA Axles Limited
+GNFC,Chemicals,Gujarat Narmada Valley Fertilizers and Chemicals Limited
+GNRL,Unknown,Gujarat Natural Resources Limited
+GOACARBON,Unknown,Goa Carbon Limited
+GOCLCORP,Unknown,GOCL Corporation Limited
+GOCOLORS,Unknown,Go Fashion (India) Limited
+GODAVARIB,Unknown,Godavari Biorefineries Limited
+GODFRYPHLP,Fast Moving Consumer Goods,Godfrey Phillips India Limited
+GODIGIT,Unknown,Go Digit General Insurance Limited
+GODREJAGRO,Fast Moving Consumer Goods,Godrej Agrovet Limited
+GODREJCP,Fast Moving Consumer Goods,Godrej Consumer Products Limited
+GODREJIND,Diversified,Godrej Industries Limited
+GODREJPROP,Realty,Godrej Properties Limited
+GOKEX,Textiles,Gokaldas Exports Limited
+GOKUL,Unknown,Gokul Refoils and Solvent Limited
+GOKULAGRO,Fast Moving Consumer Goods,Gokul Agro Resources Limited
+GOLDIAM,Consumer Durables,Goldiam International Limited
+GOLDTECH,Unknown,AION-TECH SOLUTIONS LIMITED
+GOODLUCK,Unknown,Goodluck India Limited
+GOODYEAR,Unknown,Goodyear India Limited
+GOPAL,Unknown,Gopal Snacks Limited
+GPIL,Capital Goods,Godawari Power And Ispat limited
+GPPL,Services,Gujarat Pipavav Port Limited
+GPTHEALTH,Unknown,GPT Healthcare Limited
+GPTINFRA,Unknown,GPT Infraprojects Limited
+GRANDOAK,Unknown,Grand Oak Canyons Distillery Limited
+GRANULES,Healthcare,Granules India Limited
+GRAPHITE,Capital Goods,Graphite India Limited
+GRASIM,Construction Materials,Grasim Industries Limited
+GRAUWEIL,Unknown,Grauer & Weil India Limited
+GRAVITA,Metals & Mining,Gravita India Limited
+GREAVESCOT,Capital Goods,Greaves Cotton Limited
+GREENLAM,Unknown,Greenlam Industries Limited
+GREENPANEL,Unknown,Greenpanel Industries Limited
+GREENPLY,Unknown,Greenply Industries Limited
+GREENPOWER,Unknown,Orient Green Power Company Limited
+GRINDWELL,Capital Goods,Grindwell Norton Limited
+GRINFRA,Unknown,G R Infraprojects Limited
+GRMOVER,Unknown,GRM Overseas Limited
+GROBTEA,Unknown,The Grob Tea Company Limited
+GROWW,Financial Services,Billionbrains Garage Ventures Limited
+GRPLTD,Unknown,GRP Limited
+GRSE,Capital Goods,Garden Reach Shipbuilders & Engineers Limited
+GRWRHITECH,Capital Goods,Garware Hi-Tech Films Limited
+GSFC,Chemicals,Gujarat State Fertilizers & Chemicals Limited
+GSPCROP,Unknown,GSP Crop Science Limited
+GSPLTRANS,Unknown,GSPL Transmission Limited
+GSS,Unknown,GSS Infotech Limited
+GTL,Unknown,GTL Limited
+GTLINFRA,Unknown,GTL Infrastructure Limited
+GTPL,Unknown,GTPL Hathway Limited
+GUFICBIO,Unknown,Gufic Biosciences Limited
+GUJALKALI,Chemicals,Gujarat Alkalies and Chemicals Limited
+GUJAPOLLO,Unknown,Gujarat Apollo Industries Limited
+GUJENERGY,Unknown,GUJARAT ENERGY LIMITED
+GUJTHEM,Unknown,Gujarat Themis Biosyn Limited
+GULFOILLUB,Unknown,Gulf Oil Lubricants India Limited
+GULFPETRO,Unknown,GP Petroleums Limited
+GULPOLY,Unknown,Gulshan Polyols Limited
+GVPIL,Unknown,GE Power India Limited
+GVPTECH,Unknown,GVP Infotech Limited
+GVT&D,Capital Goods,GE Vernova T&D India Limited
+GYFTR,Unknown,Gyftr Limited
+HAL,Capital Goods,Hindustan Aeronautics Limited
+HALDYNGL,Unknown,Haldyn Glass Limited
+HAPPSTMNDS,Information Technology,Happiest Minds Technologies Limited
+HAPPYFORGE,Capital Goods,Happy Forgings Limited
+HARIOMPIPE,Unknown,Hariom Pipe Industries Limited
+HARRMALAYA,Unknown,Harrisons  Malayalam Limited
+HARSHA,Unknown,Harsha Engineers International Limited
+HATHWAY,Unknown,Hathway Cable & Datacom Limited
+HATSUN,Unknown,Hatsun Agro Product Limited
+HAVELLS,Consumer Durables,Havells India Limited
+HAVISHA,Unknown,Sri Havisha Hospitality and Infrastructure Limited
+HAWKINCOOK,Unknown,Hawkins Cookers Limited
+HAZOOR,Unknown,Hazoor Multi Projects Limited
+HBESD,Unknown,HB Estate Developers Limited
+HBLENGINE,Capital Goods,HBL Engineering Limited
+HBPOR,Unknown,HB Portfolio Limited
+HBSL,Unknown,HB Stockholdings Limited
+HCC,Construction,Hindustan Construction Company Limited
+HCG,Healthcare,Healthcare Global Enterprises Limited
+HCL-INSYS,Unknown,HCL Infosystems Limited
+HCLTECH,Information Technology,HCL Technologies Limited
+HDBFS,Financial Services,HDB Financial Services Limited
+HDFCAMC,Financial Services,HDFC Asset Management Company Limited
+HDFCBANK,Financial Services,HDFC Bank Limited
+HDFCLIFE,Financial Services,HDFC Life Insurance Company Limited
+HDFIRE,Unknown,HD Fire Protect Limited
+HEADSUP,Unknown,Heads UP Ventures Limited
+HEALTHX,Unknown,Health X Platform Limited
+HECPROJECT,Unknown,HEC Infra Projects Limited
+HEGAM,Capital Goods,HEG Advanced Materials Limited
+HEGRAPHITE,Unknown,HEG Limited
+HEIDELBERG,Unknown,HeidelbergCement India Limited
+HEMIPROP,Unknown,Hemisphere Properties India Limited
+HERANBA,Unknown,Heranba Industries Limited
+HERITGFOOD,Fast Moving Consumer Goods,Heritage Foods Limited
+HEROMOTOCO,Automobile and Auto Components,Hero MotoCorp Limited
+HEROMOTORS,Unknown,Hero Motors Limited
+HESTERBIO,Unknown,Hester Biosciences Limited
+HEXAGON,Unknown,Hexagon Nutrition Limited
+HEXATRADEX,Unknown,Hexa Tradex Limited
+HEXT,Information Technology,Hexaware Technologies Limited
+HFCL,Telecommunication,HFCL Limited
+HGINFRA,Construction,H.G. Infra Engineering Limited
+HGM,Unknown,HandsOn Global Management (HGM) Limited
+HGS,Unknown,Hinduja Global Solutions Limited
+HIKAL,Unknown,Hikal Limited
+HILTON,Unknown,Hilton Metal Forging Limited
+HIMATSEIDE,Unknown,Himatsingka Seide Limited
+HINDADH,Unknown,Hindustan Adhesives Limited
+HINDALCO,Metals & Mining,Hindalco Industries Limited
+HINDALUMI,Unknown,Hind Aluminium Industries Limited
+HINDCOMPOS,Unknown,Hindustan Composites Limited
+HINDCOPPER,Metals & Mining,Hindustan Copper Limited
+HINDOILEXP,Unknown,Hindustan Oil Exploration Company Limited
+HINDPETRO,Oil Gas & Consumable Fuels,Hindustan Petroleum Corporation Limited
+HINDUNILVR,Fast Moving Consumer Goods,Hindustan Unilever Limited
+HINDZINC,Metals & Mining,Hindustan Zinc Limited
+HIRECT,Unknown,Hirect Limited
+HISARMETAL,Unknown,Hisar Metal Industries Limited
+HITECH,Unknown,Hi-Tech Pipes Limited
+HLEGLAS,Unknown,HLE Glascoat Limited
+HLVLTD,Unknown,HLV LIMITED
+HMAAGRO,Unknown,HMA Agro Industries Limited
+HMVL,Unknown,Hindustan Media Ventures Limited
+HNDFDS,Unknown,Hindustan Foods Limited
+HOMEFIRST,Financial Services,Home First Finance Company India Limited
+HONASA,Fast Moving Consumer Goods,Honasa Consumer Limited
+HONAUT,Capital Goods,Honeywell Automation India Limited
+HONDAPOWER,Unknown,Honda India Power Products Limited
+HORIZONIND,Unknown,Horizon Industrial Parks Limited
+HPAL,Unknown,HP Adhesives Limited
+HPIL,Unknown,Hindprakash Industries Limited
+HPL,Unknown,HPL Electric & Power Limited
+HRYNSHP,Unknown,Hariyana Ship Breakers Limited
+HSCL,Chemicals,Himadri Speciality Chemical Limited
+HTEL,Unknown,Hy-Tech Engineers Limited
+HTMEDIA,Unknown,HT Media Limited
+HUBTOWN,Unknown,Hubtown Limited
+HUDCO,Financial Services,Housing & Urban Development Corporation Limited
+HUHTAMAKI,Unknown,Huhtamaki India Limited
+HYBRIDFIN,Unknown,Hybrid Financial Services Limited
+HYUNDAI,Automobile and Auto Components,Hyundai Motor India Limited
+IBULLSLTD,Unknown,Indiabulls Limited
+ICEMAKE,Unknown,Ice Make Refrigeration Limited
+ICICIAMC,Financial Services,ICICI Prudential Asset Management Company Limited
+ICICIBANK,Financial Services,ICICI Bank Limited
+ICICIGI,Financial Services,ICICI Lombard General Insurance Company Limited
+ICICILIFE,Financial Services,ICICI Life Insurance Limited
+ICIL,Textiles,Indo Count Industries Limited
+ICRA,Unknown,ICRA Limited
+IDBI,Financial Services,IDBI Bank Limited
+IDEA,Telecommunication,Vodafone Idea Limited
+IDEAFORGE,Unknown,Ideaforge Technology Limited
+IDFCFIRSTB,Financial Services,IDFC First Bank Limited
+IEX,Financial Services,Indian Energy Exchange Limited
+IFBAGRO,Unknown,IFB Agro Industries Limited
+IFBIND,Consumer Durables,IFB Industries Limited
+IFCI,Financial Services,IFCI Limited
+IFGLEXPOR,Unknown,IFGL Refractories Limited
+IGARASHI,Unknown,Igarashi Motors India Limited
+IGCL,Unknown,Indogulf Cropsciences Limited
+IGIL,Services,International Gemological Institute Limited
+IGL,Oil Gas & Consumable Fuels,Indraprastha Gas Limited
+IGLSPIRITS,Unknown,IGL Spirits Limited
+IGPL,Unknown,IG Petrochemicals Limited
+IIFL,Financial Services,IIFL Finance Limited
+IIFLCAPS,Financial Services,IIFL Capital Services Limited
+IIRM,Unknown,IIRM Holdings India Limited
+IITL,Unknown,Industrial Investment Trust Limited
+IKIO,Unknown,IKIO Technologies Limited
+IKS,Information Technology,Inventurus Knowledge Solutions Limited
+IMAGICAA,Unknown,Imagicaaworld Entertainment Limited
+IMFA,Metals & Mining,Indian Metals & Ferro Alloys Limited
+IMPAL,Unknown,India Motor Parts and Accessories Limited
+INA,Unknown,Insolation Energy Limited
+INCREDIBLE,Unknown,INCREDIBLE INDUSTRIES LIMITED
+INDBANK,Unknown,Indbank Merchant Banking Services Limited
+INDGN,Healthcare,Indegene Limited
+INDHOTEL,Consumer Services,The Indian Hotels Company Limited
+INDIACEM,Construction Materials,The India Cements Limited
+INDIAGLYCO,Fast Moving Consumer Goods,India Glycols Limited
+INDIAMART,Consumer Services,Indiamart Intermesh Limited
+INDIANB,Financial Services,Indian Bank
+INDIANCARD,Unknown,Indian Card Clothing Company Limited
+INDIANHUME,Unknown,Indian Hume Pipe Company Limited
+INDIASHLTR,Unknown,India Shelter Finance Corporation Limited
+INDIGO,Services,InterGlobe Aviation Limited
+INDIGOPNTS,Consumer Durables,Indigo Paints Limited
+INDIQUBE,Unknown,Indiqube Spaces Limited
+INDNIPPON,Unknown,India Nippon Electricals Limited
+INDOAMIN,Unknown,Indo Amines Limited
+INDOBORAX,Unknown,Indo Borax & Chemicals Limited
+INDOCO,Unknown,Indoco Remedies Limited
+INDOFARM,Unknown,Indo Farm Equipment Limited
+INDOKEM,Unknown,Indokem Limited
+INDOMIM,Unknown,INDO-MIM Limited
+INDORAMA,Unknown,Indo Rama Synthetics (India) Limited
+INDOSTAR,Unknown,IndoStar Capital Finance Limited
+INDOTECH,Unknown,Indo Tech Transformers Limited
+INDOTHAI,Unknown,Indo Thai Securities Limited
+INDOUS,Unknown,Indo Us Biotech Limited
+INDOWIND,Unknown,Indowind Energy Limited
+INDPRUD,Unknown,Industrial & Prudential Investment Company Limited
+INDRAMEDCO,Unknown,Indraprastha Medical Corporation Limited
+INDSWFTLAB,Unknown,Ind-Swift Laboratories Limited
+INDTERRAIN,Unknown,Indian Terrain Fashions Limited
+INDTONER,Unknown,Indian Toners & Developers Limited
+INDUSINDBK,Financial Services,IndusInd Bank Limited
+INDUSTOWER,Telecommunication,Indus Towers Limited
+INFOBEAN,Unknown,InfoBeans Technologies Limited
+INFOMEDIA,Unknown,Infomedia Press Limited
+INFY,Information Technology,Infosys Limited
+INGERRAND,Unknown,Ingersoll Rand (India) Limited
+INNOVACAP,Unknown,Innova Captab Limited
+INNOVANA,Unknown,Innovana Thinklabs Limited
+INNOVISION,Unknown,Innovision Limited
+INOXGREEN,Unknown,Inox Green Energy Services Limited
+INOXINDIA,Capital Goods,INOX India Limited
+INOXWIND,Capital Goods,Inox Wind Limited
+INSECTICID,Unknown,Insecticides (India) Limited
+INSPIRISYS,Unknown,Inspirisys Solutions Limited
+INTEGRIS,Unknown,Integris Medtech Limited
+INTELLECT,Information Technology,Intellect Design Arena Limited
+INTENTECH,Unknown,Intense Technologies Limited
+INTERARCH,Unknown,Interarch Building Solutions Limited
+INTLCONV,Unknown,International Conveyors Limited
+INVENTURE,Unknown,Inventure Growth & Securities Limited
+INVPRECQ,Unknown,Investment & Precision Castings Limited
+IOB,Financial Services,Indian Overseas Bank
+IOC,Oil Gas & Consumable Fuels,Indian Oil Corporation Limited
+IOLCP,Unknown,IOL Chemicals and Pharmaceuticals Limited
+IONEXCHANG,Utilities,ION Exchange (India) Limited
+IPCALAB,Healthcare,IPCA Laboratories Limited
+IPL,Unknown,India Pesticides Limited
+IPRINGLTD,Unknown,IP Rings Limited
+IRB,Construction,IRB Infrastructure Developers Limited
+IRCON,Construction,Ircon International Limited
+IRCTC,Consumer Services,Indian Railway Catering And Tourism Corporation Limited
+IREDA,Financial Services,Indian Renewable Energy Development Agency Limited
+IRFC,Financial Services,Indian Railway Finance Corporation Limited
+IRIS,Unknown,IRIS RegTech Solutions Limited
+IRISDOREME,Unknown,Iris Clothings Limited
+IRMENERGY,Unknown,IRM Energy Limited
+ISGEC,Unknown,Isgec Heavy Engineering Limited
+ISHANCH,Unknown,Ishan Dyes and Chemicals Limited
+ISTLTD,Unknown,I S T Limited
+ITC,Fast Moving Consumer Goods,ITC Limited
+ITCHOTELS,Consumer Services,ITC Hotels Limited
+ITDC,Unknown,India Tourism Development Corporation Limited
+ITI,Telecommunication,ITI Limited
+ITL,Unknown,ITL Industries Limited
+IVALUE,Unknown,Ivalue Infosolutions Limited
+IVC,Unknown,IL&FS Investment Managers Limited
+IVP,Unknown,IVP Limited
+IWP,Unknown,The Indian Wood Products Company Limited
+IXIGO,Consumer Services,Le Travenues Technology Limited
+IZMO,Unknown,IZMO Limited
+J&KBANK,Financial Services,The Jammu & Kashmir Bank Limited
+JAGRAN,Unknown,Jagran Prakashan Limited
+JAGSNPHARM,Unknown,Jagsonpal Pharmaceuticals Limited
+JAIBALAJI,Metals & Mining,Jai Balaji Industries Limited
+JAICORPLTD,Unknown,Jai Corp Limited
+JAINREC,Metals & Mining,Jain Resource Recycling Limited
+JAIPURKURT,Unknown,Nandani Creation Limited
+JAMNAAUTO,Automobile and Auto Components,Jamna Auto Industries Limited
+JARO,Unknown,Jaro Institute of Technology Management and Research Limited
+JASH,Unknown,Jash Engineering Limited
+JAYAGROGN,Unknown,Jayant Agro Organics Limited
+JAYBARMARU,Unknown,Jay Bharat Maruti Limited
+JAYKAY,Unknown,Jaykay Enterprises Limited
+JAYNECOIND,Capital Goods,Jayaswal Neco Industries Limited
+JAYSREETEA,Unknown,Jayshree Tea & Industries Limited
+JBMA,Automobile and Auto Components,JBM Auto Limited
+JENBURPH,Unknown,Jenburkt Pharmaceuticals Limited
+JETFREIGHT,Unknown,Jet Freight Logistics Limited
+JGCHEM,Unknown,J.G.Chemicals Limited
+JINDALPHOT,Unknown,Jindal Photo Limited
+JINDALPOLY,Unknown,Jindal Poly Films Limited
+JINDALSAW,Capital Goods,Jindal Saw Limited
+JINDALSTEL,Metals & Mining,JINDAL STEEL LIMITED
+JINDRILL,Unknown,Jindal Drilling And Industries Limited
+JINDWORLD,Unknown,Jindal Worldwide Limited
+JIOFIN,Financial Services,Jio Financial Services Limited
+JISLDVREQS,Unknown,Jain Irrigation Systems Limited
+JISLJALEQS,Unknown,Jain Irrigation Systems Limited
+JITFINFRA,Unknown,JITF Infralogistics Limited
+JKCEMENT,Construction Materials,JK Cement Limited
+JKIL,Unknown,J.Kumar Infraprojects Limited
+JKIPL,Unknown,Jinkushal Industries Limited
+JKLAKSHMI,Unknown,JK Lakshmi Cement Limited
+JKPAPER,Forest Materials,JK Paper Limited
+JKSHAH,Unknown,J.K.Shah Commerce Education Limited
+JKTYRE,Automobile and Auto Components,JK Tyre & Industries Limited
+JLHL,Unknown,Jupiter Life Line Hospitals Limited
+JMA,Unknown,Jullundur Motor Agency (Delhi) Limited
+JMFINANCIL,Financial Services,JM Financial Limited
+JNKINDIA,Unknown,JNK India Limited
+JNPR,Unknown,Juniper Green Energy Limited
+JOCIL,Unknown,Jocil Limited
+JPL,Unknown,Jio Platforms Limited
+JPOLYINVST,Unknown,Jindal Poly Investment and Finance Company Limited
+JPPOWER,Power,Jaiprakash Power Ventures Limited
+JSFB,Financial Services,Jana Small Finance Bank Limited
+JSL,Metals & Mining,Jindal Stainless Limited
+JSLL,Consumer Services,Jeena Sikho Lifecare Limited
+JSWCEMENT,Construction Materials,JSW Cement Limited
+JSWDULUX,Unknown,JSW Dulux Limited
+JSWENERGY,Power,JSW Energy Limited
+JSWHL,Unknown,JSW Holdings Limited
+JSWINFRA,Services,JSW Infrastructure Limited
+JSWSTEEL,Metals & Mining,JSW Steel Limited
+JTEKTINDIA,Unknown,Jtekt India Limited
+JTLIND,Unknown,JTL INDUSTRIES LIMITED
+JUBLCPL,Unknown,Jubilant Agri and Consumer Products Limited
+JUBLFOOD,Consumer Services,Jubilant Foodworks Limited
+JUBLINGREA,Chemicals,Jubilant Ingrevia Limited
+JUBLPHARMA,Healthcare,Jubilant Pharmova Limited
+JUNIPER,Unknown,Juniper Hotels Limited
+JUSTDIAL,Consumer Services,Just Dial Limited
+JWL,Capital Goods,Jupiter Wagons Limited
+JYOTHYLAB,Fast Moving Consumer Goods,Jyothy Labs Limited
+JYOTICNC,Capital Goods,Jyoti CNC Automation Limited
+JYOTIRES,Unknown,Jyoti Resins & Adhesives Limited
+JYOTISTRUC,Unknown,Jyoti Structures Limited
+KAJARIACER,Consumer Durables,Kajaria Ceramics Limited
+KAKATCEM,Unknown,Kakatiya Cement Sugar & Industries Limited
+KALAMANDIR,Unknown,Sai Silks (Kalamandir) Limited
+KALPATARU,Unknown,Kalpataru Limited
+KALYANIFRG,Unknown,Kalyani Forge Limited
+KALYANKJIL,Consumer Durables,Kalyan Jewellers India Limited
+KAMAHOLD,Unknown,Kama Holdings Limited
+KAMANWALA,Unknown,Kamanwala Housing Construction Limited
+KAMATHOTEL,Unknown,Kamat Hotels (I) Limited
+KAMDHENU,Unknown,Kamdhenu Limited
+KAMOPAINTS,Unknown,Kamdhenu Ventures Limited
+KANANIIND,Unknown,Kanani Industries Limited
+KANCHI,Unknown,Kanchi Karpooram Limited
+KANCOTEA,Unknown,Kanco Tea & Industries Limited
+KANOHAR,Unknown,Kanohar Electricals Limited
+KANPRPLA,Unknown,Kanpur Plastipack Limited
+KANSAINER,Consumer Durables,Kansai Nerolac Paints Limited
+KAPSTON,Unknown,Kapston Services Limited
+KARAMTARA,Unknown,Karamtara Engineering Limited
+KARMAENG,Unknown,Karma Energy Limited
+KARURVYSYA,Financial Services,Karur Vysya Bank Limited
+KAUSHALYA,Unknown,Kaushalya Infrastructure Development Corporation Limited
+KAYNES,Capital Goods,Kaynes Technology India Limited
+KCP,Unknown,KCP Limited
+KCPSUGIND,Unknown,KCP Sugar and Industries Corporation Limited
+KDDL,Unknown,KDDL Limited
+KDGREEN,Unknown,KD Green Industries Limited
+KEC,Construction,KEC International Limited
+KECL,Unknown,Kirloskar Electric Company Limited
+KEEPLEARN,Unknown,DSJ Keep Learning Limited
+KEI,Capital Goods,KEI Industries Limited
+KELLTONTEC,Unknown,Kellton Tech Solutions Limited
+KENNAMET,Unknown,Kennametal India Limited
+KERNEX,Unknown,Kernex Microsystems (India) Limited
+KESORAMIND,Unknown,Kesoram Industries Limited
+KEYFINSERV,Unknown,Keynote Financial Services Limited
+KFINTECH,Financial Services,Kfin Technologies Limited
+KHADIM,Unknown,Khadim India Limited
+KHAICHEM,Unknown,Khaitan Chemicals & Fertilizers Limited
+KHAITANLTD,Unknown,Khaitan (India) Limited
+KHANDSE,Unknown,Khandwala Securities Limited
+KHAZANCHI,Unknown,Khazanchi Jewellers Limited
+KICL,Unknown,Kalyani Investment Company Limited
+KILITCH,Unknown,Kilitch Drugs (India) Limited
+KIMS,Healthcare,Krishna Institute of Medical Sciences Limited
+KINGFA,Unknown,Kingfa Science & Technology (India) Limited
+KIOCL,Unknown,KIOCL Limited
+KIRANVYPAR,Unknown,Kiran Vyapar Limited
+KIRIINDUS,Unknown,Kiri Industries Limited
+KIRLFER,Unknown,Kirloskar Ferrous Industries Limited
+KIRLOSBROS,Capital Goods,Kirloskar Brothers Limited
+KIRLOSENG,Capital Goods,Kirloskar Oil Engines Limited
+KIRLOSIND,Unknown,Kirloskar Industries Limited
+KIRLPNU,Capital Goods,Kirloskar Pneumatic Company Limited
+KISSHT,Financial Services,OnEMI Technology Solutions Limited
+KITEX,Textiles,Kitex Garments Limited
+KJMCFIN,Unknown,KJMC Financial Services Limited
+KKCL,Unknown,Kewal Kiran Clothing Limited
+KLBRENG-B,Unknown,Kilburn Engineering Limited
+KMCSHIL,Unknown,K M C Speciality Hospitals (India) Limited
+KMEW,Services,Knowledge Marine & Engineering Works Limited
+KNACK,Unknown,Knack Packaging Limited
+KNAGRI,Unknown,KN Agri Resources Limited
+KNRCON,Construction,KNR Constructions Limited
+KOHINOOR,Unknown,Kohinoor Foods Limited
+KOKUYOCMLN,Unknown,Kokuyo Camlin Limited
+KOLTEPATIL,Unknown,Kolte - Patil Developers Limited
+KOPRAN,Unknown,Kopran Limited
+KOTAKBANK,Financial Services,Kotak Mahindra Bank Limited
+KOTARISUG,Unknown,Kothari Sugars And Chemicals Limited
+KOTHARIPET,Unknown,Kothari Petrochemicals Limited
+KOTHARIPRO,Unknown,Kothari Products Limited
+KOTIC,Unknown,Kothari Industrial Corporation Limited
+KOTYARK,Unknown,Kotyark Industries Limited
+KOVAI,Unknown,Kovai Medical Center & Hospital Limited
+KPEL,Unknown,K.P. Energy Limited
+KPIGREEN,Power,KPI Green Energy Limited
+KPIL,Construction,Kalpataru Projects International Limited
+KPITTECH,Information Technology,KPIT Technologies Limited
+KPL,Unknown,Kwality Pharmaceuticals Limited
+KPRMILL,Textiles,K.P.R. Mill Limited
+KRBL,Fast Moving Consumer Goods,KRBL Limited
+KREBSBIO,Unknown,Krebs Biochemicals and Industries Limited
+KRIDHANINF,Unknown,Kridhan Infra Limited
+KRISHANA,Unknown,Krishana Phoschem Limited
+KRISHIVAL,Unknown,Krishival Foods Limited
+KRISHNADEF,Unknown,Krishna Defence And Allied Industries Limited
+KRITI,Unknown,Kriti Industries (India) Limited
+KRITIKA,Unknown,Kritika Wires Limited
+KRITINUT,Unknown,Kriti Nutrients Limited
+KRN,Capital Goods,KRN Heat Exchanger and Refrigeration Limited
+KRONOX,Unknown,Kronox Lab Sciences Limited
+KROSS,Unknown,Kross Limited
+KRSNAA,Unknown,Krsnaa Diagnostics Limited
+KRYSTAL,Unknown,Krystal Integrated Services Limited
+KSB,Capital Goods,Ksb Limited
+KSCL,Fast Moving Consumer Goods,Kaveri Seed Company Limited
+KSE,Unknown,KSE Limited
+KSHINTL,Unknown,KSH International Limited
+KSL,Unknown,Kalyani Steels Limited
+KSOLVES,Unknown,Ksolves India Limited
+KTKBANK,Financial Services,The Karnataka Bank Limited
+KUANTUM,Unknown,Kuantum Papers Limited
+KUSUMGAR,Unknown,Kusumgar Limited
+KWIL,Fast Moving Consumer Goods,Kwality Wall's (India) Limited
+LAGNAM,Unknown,Lagnam Spintex Limited
+LAHOTIOV,Unknown,Lahoti Overseas Limited
+LAKSHMIMIL,Unknown,Lakshmi Mills Company Limited
+LALITHAA,Unknown,Lalithaa Jewellery Mart Limited
+LALPATHLAB,Healthcare,Dr. Lal Path Labs Ltd.
+LAMBODHARA,Unknown,Lambodhara Textiles Limited
+LANCER,Unknown,Lancer Container Lines Limited
+LANDMARK,Unknown,Landmark Cars Limited
+LAOPALA,Unknown,La Opala RG Limited
+LASERPOWER,Unknown,Laser Power & Infra Limited
+LATENTVIEW,Information Technology,Latent View Analytics Limited
+LATTEYS,Unknown,Latteys Industries Limited
+LAURUSLABS,Healthcare,Laurus Labs Limited
+LAXMICOT,Unknown,Laxmi Cotspin Limited
+LAXMIDENTL,Unknown,Laxmi Dental Limited
+LAXMIINDIA,Unknown,Laxmi India Finance Limited
+LCCINFOTEC,Unknown,LCC Infotech Limited
+LCCPROJECT,Unknown,LCC Projects Limited
+LCL,Unknown,Lohia Corp Limited
+LEAPIND,Unknown,LEAP India Limited
+LEENEE,Unknown,Lee & Nee Softwares Exports Limited
+LEMONTREE,Consumer Services,Lemon Tree Hotels Limited
+LENSKART,Consumer Services,Lenskart Solutions Limited
+LEXUS,Unknown,Lexus Granito (India) Limited
+LFIC,Unknown,Lakshmi Finance & Industrial Corporation Limited
+LGBBROSLTD,Unknown,LG Balakrishnan & Bros Limited
+LGEINDIA,Consumer Durables,LG Electronics India Limited
+LIBAS,Unknown,Libas Consumer Products Limited
+LIBERTSHOE,Unknown,Liberty Shoes Limited
+LICHSGFIN,Financial Services,LIC Housing Finance Limited
+LICI,Financial Services,Life Insurance Corporation Of India
+LIKHITHA,Unknown,Likhitha Infrastructure Limited
+LINC,Unknown,Linc Limited
+LINCOLN,Unknown,Lincoln Pharmaceuticals Limited
+LINDEINDIA,Chemicals,Linde India Limited
+LKPSEC,Unknown,LKP Securities Limited
+LLOYDSENGG,Capital Goods,LLOYDS ENGINEERING WORKS LIMITED
+LLOYDSENT,Metals & Mining,Lloyds Enterprises Limited
+LLOYDSME,Metals & Mining,Lloyds Metals And Energy Limited
+LMW,Unknown,LMW Limited
+LODHA,Realty,Lodha Developers Limited
+LOKESHMACH,Unknown,Lokesh Machines Limited
+LORDSCHLO,Unknown,Lords Chloro Alkali Limited
+LOTUSCHO,Unknown,Lotus Chocolate Company Limited
+LOTUSDEV,Realty,Sri Lotus Developers and Realty Limited
+LOTUSEYE,Unknown,Lotus Eye Hospital and Institute Limited
+LOVABLE,Unknown,Lovable Lingerie Limited
+LOYALTEX,Unknown,Loyal Textile Mills Limited
+LPDC,Unknown,Landmark Property Development Company Limited
+LT,Construction,Larsen & Toubro Limited
+LTF,Financial Services,L&T Finance Limited
+LTFOODS,Fast Moving Consumer Goods,LT Foods Limited
+LTM,Information Technology,LTM Limited
+LTTS,Information Technology,L&T Technology Services Limited
+LUMAXIND,Automobile and Auto Components,Lumax Industries Limited
+LUMAXTECH,Automobile and Auto Components,Lumax Auto Technologies Limited
+LUMINO,Unknown,Lumino Industries Limited
+LUPIN,Healthcare,Lupin Limited
+LUXIND,Unknown,Lux Industries Limited
+LXCHEM,Chemicals,Laxmi Organic Industries Limited
+LYKALABS,Unknown,Lyka Labs Limited
+M&M,Automobile and Auto Components,Mahindra & Mahindra Limited
+M&MFIN,Financial Services,Mahindra & Mahindra Financial Services Limited
+MAANALU,Unknown,Maan Aluminium Limited
+MACPOWER,Unknown,Macpower CNC Machines Limited
+MADHAV,Unknown,Madhav Marbles and Granites Limited
+MADHAVIPL,Unknown,Madhav Infra Projects Limited
+MADHUCON,Unknown,Madhucon Projects Limited
+MADRASFERT,Unknown,Madras Fertilizers Limited
+MAFATIND,Unknown,Mafatlal Industries Limited
+MAGADSUGAR,Unknown,Magadh Sugar & Energy Limited
+MAGNUM,Unknown,Magnum Ventures Limited
+MAHABANK,Financial Services,Bank of Maharashtra
+MAHACOAL,Unknown,Mahanadi Coalfields Limited
+MAHAPEXLTD,Unknown,Maha Rashtra Apex Corporation Limited
+MAHEPC,Unknown,Mahindra EPC Irrigation Limited
+MAHESHWARI,Unknown,Maheshwari Logistics Limited
+MAHLIFE,Unknown,Mahindra Lifespace Developers Limited
+MAHLOG,Unknown,Mahindra Logistics Limited
+MAHSEAMLES,Unknown,Maharashtra Seamless Limited
+MAITHANALL,Unknown,Maithan Alloys Limited
+MAJESAUT,Unknown,Majestic Auto Limited
+MALLCOM,Unknown,Mallcom (India) Limited
+MALUPAPER,Unknown,Malu Paper Mills Limited
+MAMATA,Unknown,Mamata Machinery Limited
+MANAKALUCO,Unknown,Manaksia Aluminium Company Limited
+MANAKCOAT,Unknown,Manaksia Coated Metals & Industries Limited
+MANAKSIA,Unknown,Manaksia Limited
+MANALIPETC,Unknown,Manali Petrochemicals Limited
+MANAPPURAM,Financial Services,Manappuram Finance Limited
+MANBA,Unknown,Manba Finance Limited
+MANCREDIT,Unknown,Mangal Credit and Fincorp Limited
+MANGALAM,Unknown,Mangalam Drugs And Organics Limited
+MANGLMCEM,Unknown,Mangalam Cement Limited
+MANIKA,Unknown,Manika Plastech Limited
+MANINDS,Unknown,Man Industries (India) Limited
+MANINFRA,Unknown,Man Infraconstruction Limited
+MANIPALHOS,Unknown,Manipal Health Enterprises Limited
+MANKIND,Healthcare,Mankind Pharma Limited
+MANOMAY,Unknown,Manomay Tex India Limited
+MANORAMA,Fast Moving Consumer Goods,Manorama Industries Limited
+MANORG,Unknown,Mangalam Organics Limited
+MANYAVAR,Consumer Services,Vedant Fashions Limited
+MAPMYINDIA,Information Technology,C.E. Info Systems Limited
+MARALOVER,Unknown,Maral Overseas Limited
+MARATHON,Unknown,Marathon Nextgen Realty Limited
+MARICO,Fast Moving Consumer Goods,Marico Limited
+MARINE,Unknown,Marine Electricals (India) Limited
+MARKOLINES,Unknown,Markolines Pavement Technologies Limited
+MARKSANS,Healthcare,Marksans Pharma Limited
+MARSONS,Unknown,Marsons Limited
+MARUTI,Automobile and Auto Components,Maruti Suzuki India Limited
+MASFIN,Unknown,MAS Financial Services Limited
+MASKINVEST,Unknown,Mask Investments Limited
+MASTEK,Information Technology,Mastek Limited
+MASTERTR,Unknown,Master Trust Limited
+MATRIMONY,Unknown,Matrimony.Com Limited
+MAXESTATES,Unknown,Max Estates Limited
+MAXHEALTH,Healthcare,Max Healthcare Institute Limited
+MAXIND,Unknown,Max India Limited
+MAYURUNIQ,Unknown,Mayur Uniquoters Ltd
+MAZDA,Unknown,Mazda Limited
+MAZDOCK,Capital Goods,Mazagon Dock Shipbuilders Limited
+MBAPL,Chemicals,Madhya Bharat Agro Products Limited
+MBEL,Unknown,M & B Engineering Limited
+MBLINFRA,Unknown,MBL Infrastructure Limited
+MCCHRLS-B,Unknown,Mac Charles India Limited
+MCL,Unknown,M TEK COPPER LIMITED
+MCLEODRUSS,Unknown,Mcleod Russel India Limited
+MCLOUD,Unknown,Magellanic Cloud Limited
+MCX,Financial Services,Multi Commodity Exchange of India Limited
+MEDANTA,Healthcare,Global Health Limited
+MEDIASSIST,Unknown,Medi Assist Healthcare Services Limited
+MEDICAPQ,Unknown,Medi Caps Limited
+MEDICO,Unknown,Medico Remedies Limited
+MEDPLUS,Consumer Services,Medplus Health Services Limited
+MEESHO,Consumer Services,Meesho Limited
+MEGASTAR,Unknown,Megastar Foods Limited
+MEIL,Unknown,Mangal Electrical Industries Limited
+MENONBE,Unknown,Menon Bearings Limited
+MERCANTILE,Unknown,Mercantile Ventures Limited
+MERCURYEV,Unknown,Mercury Ev-Tech Limited
+METROBRAND,Unknown,Metro Brands Limited
+METROGLOBL,Unknown,Metroglobal Limited
+METROPOLIS,Healthcare,Metropolis Healthcare Limited
+MFML,Unknown,Mahalaxmi Fabric Mills Limited
+MFSL,Financial Services,Max Financial Services Limited
+MGEL,Unknown,Mangalam Global Enterprise Limited
+MGL,Oil Gas & Consumable Fuels,Mahanagar Gas Limited
+MHLXMIRU,Unknown,Mahalaxmi Rubtech Limited
+MHRIL,Unknown,Mahindra Holidays & Resorts India Limited
+MICEL,Unknown,MIC Electronics Limited
+MIDHANI,Capital Goods,Mishra Dhatu Nigam Limited
+MIIL,Unknown,Meghna Infracon Infrastructure Limited
+MILKYMIST,Unknown,Milky Mist Dairy Food Limited
+MINALIND,Unknown,Minal Industries Limited
+MINDACORP,Automobile and Auto Components,Minda Corporation Limited
+MINDTECK,Unknown,Mindteck (India) Limited
+MIRZAINT,Unknown,Mirza International Limited
+MITCON,Unknown,MITCON Consultancy & Engineering Services Limited
+MITSU,Unknown,Mitsu Chem Plast Limited
+MITTAL,Unknown,Mittal Life Style Limited
+MKEXIM,Unknown,M.K. Exim (India) Limited
+MKJEWELS,Unknown,M. K. Sons Fine Jewels Limited
+MKPL,Unknown,M K Proteins Limited
+MMFL,Unknown,MM Forgings Limited
+MMP,Unknown,MMP Industries Limited
+MMTC,Services,MMTC Limited
+MOBIKWIK,Unknown,One Mobikwik Systems Limited
+MODINATUR,Unknown,Modi Naturals Limited
+MODIRUBBER,Unknown,Modi Rubber Limited
+MODIS,Unknown,Modis Navnirman Limited
+MODTHREAD,Unknown,Modern Threads (India) Limited
+MOHITE,Unknown,Mohite Industries Limited
+MOHITIND,Unknown,Mohit Industries Limited
+MOIL,Metals & Mining,MOIL Limited
+MOKSH,Unknown,Moksh Ornaments Limited
+MOL,Unknown,Meghmani Organics Limited
+MOLBIO,Unknown,Molbio Diagnostics Limited
+MOLDTECH,Unknown,Mold-Tek Technologies Limited
+MOLDTKPAC,Unknown,Mold-Tek Packaging Limited
+MOMSBELIEF,Unknown,Rays of Belief Limited
+MONARCH,Unknown,Monarch Networth Capital Limited
+MONEYBOXX,Unknown,Moneyboxx Finance Limited
+MONEYVIEW,Unknown,Moneyview Limited
+MONTECARLO,Unknown,Monte Carlo Fashions Limited
+MOSCHIP,Unknown,Moschip Technologies Limited
+MOTHERSON,Automobile and Auto Components,Samvardhana Motherson International Limited
+MOTILALOFS,Financial Services,Motilal Oswal Financial Services Limited
+MOTISONS,Unknown,Motisons Jewellers Limited
+MOTOGENFIN,Unknown,The Motor & General Finance Limited
+MPDL,Unknown,MPDL Limited
+MPHASIS,Information Technology,MphasiS Limited
+MPIMANIPAL,Unknown,Manipal Payment and Identity Solutions Limited
+MPSLTD,Unknown,MPS Limited
+MRF,Automobile and Auto Components,MRF Limited
+MROTEK,Unknown,MRO-TEK Networks Limited
+MRPL,Oil Gas & Consumable Fuels,Mangalore Refinery and Petrochemicals Limited
+MSL,Unknown,Mangalam Seeds Limited
+MSPL,Unknown,MSP Steel & Power Limited
+MSTCLTD,Services,Mstc Limited
+MSUMI,Automobile and Auto Components,Motherson Sumi Wiring India Limited
+MTARTECH,Capital Goods,Mtar Technologies Limited
+MTNL,Unknown,Mahanagar Telephone Nigam Limited
+MUFIN,Unknown,Mufin Green Finance Limited
+MUFTI,Unknown,Credo Brands Marketing Limited
+MUKANDLTD,Unknown,Mukand Limited
+MUKESHB,Unknown,Mukesh Babu Financial Services Limited
+MUKTAARTS,Unknown,Mukta Arts Limited
+MUNJALAU,Unknown,Munjal Auto Industries Limited
+MUNJALSHOW,Unknown,Munjal Showa Limited
+MURUDCERA,Unknown,Murudeshwar Ceramics Limited
+MUTHOOTCAP,Unknown,Muthoot Capital Services Limited
+MUTHOOTFIN,Financial Services,Muthoot Finance Limited
+MUTHOOTMF,Unknown,Muthoot Microfin Limited
+MVELECTRO,Unknown,MV Electrosystems Limited
+MVGJL,Unknown,Manoj Vaibhav Gems N Jewellers Limited
+MWL,Unknown,Mangalam Worldwide Limited
+MYSORPETRO,Unknown,Mysore Petro Chemicals Limited
+NACLIND,Unknown,NACL Industries Limited
+NAGREEKCAP,Unknown,Nagreeka Capital & Infrastructure Limited
+NAGREEKEXP,Unknown,Nagreeka Exports Limited
+NAHARCAP,Unknown,Nahar Capital and Financial Services Limited
+NAHARINDUS,Unknown,Nahar Industrial Enterprises Limited
+NAHARPOLY,Unknown,Nahar Poly Films Limited
+NAHARSPING,Unknown,Nahar Spinning Mills Limited
+NAM-INDIA,Financial Services,Nippon Life India Asset Management Limited
+NARMADA,Unknown,Narmada Agrobase Limited
+NATCOPHARM,Healthcare,Natco Pharma Limited
+NATHBIOGEN,Unknown,Nath Bio-Genes (India) Limited
+NATIONALUM,Metals & Mining,National Aluminium Company Limited
+NAUKRI,Consumer Services,Info Edge (India) Limited
+NAVA,Power,NAVA LIMITED
+NAVINFLUOR,Chemicals,Navin Fluorine International Limited
+NAVKARCORP,Unknown,Navkar Corporation Limited
+NAVKARURB,Unknown,Navkar Urbanstructure Limited
+NAVNETEDUL,Unknown,Navneet Education Limited
+NAZARA,Media Entertainment & Publication,Nazara Technologies Limited
+NBCC,Construction,NBCC (India) Limited
+NBIFIN,Unknown,N. B. I. Industrial Finance Company Limited
+NCC,Construction,NCC Limited
+NCLIND,Unknown,NCL Industries Limited
+NDGL,Unknown,Naga Dhunseri Group Limited
+NDL,Unknown,Nandan Denim Limited
+NDLVENTURE,Unknown,NDL Ventures Limited
+NDRAUTO,Unknown,Ndr Auto Components Limited
+NDTV,Unknown,New Delhi Television Limited
+NEAGI,Unknown,Neelamalai Agro Industries Limited
+NECLIFE,Unknown,Nectar Lifesciences Limited
+NELCAST,Unknown,Nelcast Limited
+NELCO,Unknown,NELCO Limited
+NEOGEN,Chemicals,Neogen Chemicals Limited
+NEPHROPLUS,Healthcare,Nephrocare Health Services Limited
+NESCO,Unknown,Nesco Limited
+NESTLEIND,Fast Moving Consumer Goods,Nestle India Limited
+NETWEB,Information Technology,Netweb Technologies India Limited
+NETWORK18,Media Entertainment & Publication,Network18 Media & Investments Limited
+NEULANDLAB,Healthcare,Neuland Laboratories Limited
+NEWGEN,Information Technology,Newgen Software Technologies Limited
+NEXTMEDIA,Unknown,Next Mediaworks Limited
+NFL,Chemicals,National Fertilizers Limited
+NGIL,Unknown,Nakoda Group of Industries Limited
+NGLFINE,Unknown,NGL Fine-Chem Limited
+NH,Healthcare,Narayana Hrudayalaya Ltd.
+NHPC,Power,NHPC Limited
+NIACL,Financial Services,The New India Assurance Company Limited
+NIBE,Unknown,NIBE Limited
+NIBL,Unknown,NRB Industrial Bearings Limited
+NICCOPAR,Unknown,Nicco Parks & Resorts Limited
+NIITLTD,Unknown,NIIT Limited
+NIITMTS,Unknown,NIIT Learning Systems Limited
+NILAINFRA,Unknown,Nila Infrastructures Limited
+NILASPACES,Unknown,Nila Spaces Limited
+NILE,Unknown,Nile Limited
+NILKAMAL,Unknown,Nilkamal Limited
+NIMBSPROJ,Unknown,Nimbus Projects Limited
+NIPPOBATRY,Unknown,Indo-National Limited
+NIRAJ,Unknown,Niraj Cement Structurals Limited
+NIRAJISPAT,Unknown,Niraj Ispat Industries Limited
+NIRLON,Unknown,Nirlon Limited
+NITCO,Unknown,Nitco Limited
+NITINSPIN,Unknown,Nitin Spinners Limited
+NITIRAJ,Unknown,Nitiraj Engineers Limited
+NITTAGELA,Unknown,Nitta Gelatin India Limited
+NITYAS,Unknown,Nityas Gems and Jewellery Limited
+NIVABUPA,Financial Services,Niva Bupa Health Insurance Company Limited
+NKIND,Unknown,NK Industries Limited
+NLCINDIA,Power,NLC India Limited
+NMDC,Metals & Mining,NMDC Limited
+NOCIL,Unknown,NOCIL Limited
+NOIDATOLL,Unknown,Noida Toll Bridge Company Limited
+NORBTEAEXP,Unknown,Norben Tea & Exports Limited
+NORTHARC,Financial Services,Northern Arc Capital Limited
+NOVAAGRI,Unknown,Nova Agritech Limited
+NPST,Unknown,Network People Services Technologies Limited
+NRAIL,Unknown,N R Agarwal Industries Limited
+NRBBEARING,Unknown,NRB Bearing Limited
+NRL,Unknown,Nupur Recyclers Limited
+NSIL,Unknown,Nalwa Sons Investments Limited
+NSLNISP,Metals & Mining,NMDC Steel Limited
+NTCIND,Unknown,NTC Industries Limited
+NTPC,Power,NTPC Limited
+NTPCGREEN,Power,NTPC Green Energy Limited
+NUCLEUS,Unknown,Nucleus Software Exports Limited
+NUVAMA,Financial Services,Nuvama Wealth Management Limited
+NUVOCO,Construction Materials,Nuvoco Vistas Corporation Limited
+NYKAA,Consumer Services,FSN E-Commerce Ventures Limited
+OAL,Unknown,Oriental Aromatics Limited
+OBCL,Unknown,OBCL Limited
+OBEROIRLTY,Realty,Oberoi Realty Limited
+OCCLLTD,Unknown,OCCL Limited
+ODIGMA,Unknown,Odigma Consultancy Solutions Limited
+ODYCORP,Unknown,Odyssey Corporation Limited
+OFSS,Information Technology,Oracle Financial Services Software Limited
+OIL,Oil Gas & Consumable Fuels,Oil India Limited
+OILCOUNTUB,Unknown,Oil Country Tubular Limited
+OLAELEC,Automobile and Auto Components,Ola Electric Mobility Limited
+OLECTRA,Automobile and Auto Components,Olectra Greentech Limited
+OMAXAUTO,Unknown,Omax Autos Limited
+OMAXE,Unknown,Omaxe Limited
+OMINFRAL,Unknown,OM INFRA LIMITED
+OMPOWER,Unknown,Om Power Transmission Limited
+ONEGLOBAL,Unknown,One Global Service Provider Limited
+ONEPOINT,Unknown,One Point One Solutions Limited
+ONESOURCE,Healthcare,Onesource Specialty Pharma Limited
+ONGC,Oil Gas & Consumable Fuels,Oil & Natural Gas Corporation Limited
+ONIDA,Unknown,Onida Electronics Limited
+ONIXSOLAR,Unknown,Onix Solar Energy Limited
+ONMOBILE,Unknown,OnMobile Global Limited
+OPTIEMUS,Unknown,Optiemus Infracom Limited
+ORBTEXP,Unknown,Orbit Exports Limited
+ORCHASP,Unknown,Orchasp Limited
+ORCHPHARMA,Unknown,Orchid Pharma Limited
+ORICONENT,Unknown,Oricon Enterprises Limited
+ORIENTALTL,Unknown,Oriental Trimex Limited
+ORIENTBELL,Unknown,Orient Bell Limited
+ORIENTCABL,Unknown,Orient Cables (India) Limited
+ORIENTCEM,Unknown,Orient Cement Limited
+ORIENTCER,Unknown,ORIENT CERATECH LIMITED
+ORIENTELEC,Unknown,Orient Electric Limited
+ORIENTHOT,Unknown,Oriental Hotels Limited
+ORIENTLTD,Unknown,Orient Press Limited
+ORIENTPPR,Unknown,Orient Paper & Industries Limited
+ORIENTTECH,Unknown,Orient Technologies Limited
+ORIRAIL,Unknown,Oriental Rail Infrastructure Limited
+ORISSAMINE,Unknown,The Orissa Minerals Development Company Limited
+ORKLAINDIA,Unknown,Orkla India Limited
+OSWALAGRO,Unknown,Oswal Agro Mills Limited
+OSWALGREEN,Unknown,Oswal Greentech Limited
+OSWALPUMPS,Capital Goods,Oswal Pumps Limited
+OSWALSEEDS,Unknown,ShreeOswal Seeds And Chemicals Limited
+PACEDIGITK,Unknown,Pace Digitek Limited
+PACIFICI,Unknown,Pacific Industries Limited
+PAGEIND,Textiles,Page Industries Limited
+PAISALO,Financial Services,Paisalo Digital Limited
+PAKKA,Unknown,PAKKA LIMITED
+PALASHSECU,Unknown,Palash Securities Limited
+PALREDTEC,Unknown,Palred Technologies Limited
+PANACEABIO,Unknown,Panacea Biotec Limited
+PANAMAPET,Unknown,Panama Petrochem Limited
+PANCHMAHQ,Unknown,Panchmahal Steel Limited
+PANORAMA,Unknown,Panorama Studios International Limited
+PANSARI,Unknown,Pansari Developers Limited
+PAR,Unknown,Par Drugs And Chemicals Limited
+PARACABLES,Unknown,Paramount Communications Limited
+PARADEEP,Chemicals,Paradeep Phosphates Limited
+PARAGMILK,Unknown,Parag Milk Foods Limited
+PARAS,Capital Goods,Paras Defence and Space Technologies Limited
+PARASHLTH,Unknown,Paras Healthcare Limited
+PARASPETRO,Unknown,Paras Petrofils Limited
+PARIN,Unknown,Parin Enterprises Limited
+PARKHOSPS,Healthcare,Park Medi World Limited
+PARKHOTELS,Unknown,Apeejay Surrendra Park Hotels Limited
+PARNAXLAB,Unknown,Parnax Lab Limited
+PASHUPATI,Unknown,Pashupati Cotspin Limited
+PASUPTAC,Unknown,Pasupati Acrylon Limited
+PATANJALI,Fast Moving Consumer Goods,Patanjali Foods Limited
+PATELENG,Unknown,Patel Engineering Limited
+PATELRMART,Unknown,Patel Retail Limited
+PATINTLOG,Unknown,Patel Integrated Logistics Limited
+PAUSHAKLTD,Unknown,Paushak Limited
+PAVNAIND,Unknown,Pavna Industries Limited
+PAYTM,Financial Services,One 97 Communications Limited
+PBMPOLY,Unknown,PBM Polytex Limited
+PCBL,Chemicals,PCBL Chemical Limited
+PCJEWELLER,Consumer Durables,PC Jeweller Limited
+PDMJEPAPER,Unknown,Pudumjee Paper Products Limited
+PDSL,Textiles,PDS Limited
+PEARLPOLY,Unknown,Pearl Polymers Limited
+PENIND,Unknown,Pennar Industries Limited
+PENINLAND,Unknown,Peninsula Land Limited
+PERMAGN,Unknown,Permanent Magnets Limited
+PERNIASPOP,Unknown,Purple Style Labs Limited
+PERSISTENT,Information Technology,Persistent Systems Limited
+PETRONET,Oil Gas & Consumable Fuels,Petronet LNG Limited
+PFC,Financial Services,Power Finance Corporation Limited
+PFIZER,Healthcare,Pfizer Limited
+PFOCUS,Media Entertainment & Publication,Prime Focus Limited
+PFS,Unknown,PTC India Financial Services Limited
+PGEL,Consumer Durables,PG Electroplast Limited
+PGHH,Unknown,Procter & Gamble Hygiene and Health Care Limited
+PGHL,Healthcare,Procter & Gamble Health Limited
+PGIL,Textiles,Pearl Global Industries Limited
+PHOENIXLTD,Realty,The Phoenix Mills Limited
+PHOENXINTL,Unknown,Phoenix International Limited
+PICCADIL,Fast Moving Consumer Goods,Piccadily Agro Industries Limited
+PIDILITIND,Chemicals,Pidilite Industries Limited
+PIGL,Unknown,Power & Instrumentation (Gujarat) Limited
+PIIND,Chemicals,PI Industries Limited
+PILANIINVS,Unknown,Pilani Investment and Industries Corporation Limited
+PILITA,Unknown,PIL ITALICA LIFESTYLE LIMITED
+PINELABS,Financial Services,Pine Labs Limited
+PIONEEREMB,Unknown,Pioneer Embroideries Limited
+PIONRINV,Unknown,Pioneer Investcorp Limited
+PIRAMALFIN,Financial Services,Piramal Finance Limited
+PITTIENG,Unknown,Pitti Engineering Limited
+PIXTRANS,Unknown,Pix Transmissions Limited
+PLASTIBLEN,Unknown,Plastiblends India Limited
+PLATIND,Unknown,Platinum Industries Limited
+PLAZACABLE,Unknown,Plaza Wires Limited
+PML,Unknown,Paul Merchants Limited
+PNB,Financial Services,Punjab National Bank
+PNBGILTS,Unknown,PNB Gilts Limited
+PNBHOUSING,Financial Services,PNB Housing Finance Limited
+PNC,Unknown,PNC Media and Entertainment Limited
+PNCINFRA,Construction,PNC Infratech Limited
+PNGJL,Consumer Durables,P N Gadgil Jewellers Limited
+PNGSREVA,Unknown,PNGS Reva Diamond Jewellery Limited
+POCL,Unknown,Pondy Oxides & Chemicals Limited
+PODDARMENT,Unknown,Poddar Pigments Limited
+POEL,Unknown,POCL Enterprises Limited
+POKARNA,Unknown,Pokarna Limited
+POLICYBZR,Financial Services,PB Fintech Limited
+POLYCAB,Capital Goods,Polycab India Limited
+POLYMED,Healthcare,Poly Medicure Limited
+POLYPLEX,Unknown,Polyplex Corporation Limited
+POLYSPIN,Unknown,Polyspin Exports Limited
+PONNIERODE,Unknown,Ponni Sugars (Erode) Limited
+POONAWALLA,Financial Services,Poonawalla Fincorp Limited
+POWERGRID,Power,Power Grid Corporation of India Limited
+POWERICA,Capital Goods,Powerica Limited
+POWERINDIA,Capital Goods,Hitachi Energy India Limited
+POWERMECH,Construction,Power Mech Projects Limited
+PPAP,Unknown,PPAP Automotive Limited
+PPL,Unknown,Prakash Pipes Limited
+PPLPHARMA,Healthcare,Piramal Pharma Limited
+PRABHA,Unknown,Prabha Energy Limited
+PRADPME,Unknown,Pradeep Metals Limited
+PRAENG,Unknown,Prajay Engineers Syndicate Limited
+PRAJIND,Capital Goods,Praj Industries Limited
+PRAKASH,Unknown,Prakash Industries Limited
+PRAKASHSTL,Unknown,Prakash Steelage Limited
+PRANAV,Unknown,Pranav Constructions Limited
+PRASOLCHEM,Unknown,Prasol Chemicals Limited
+PRAVEG,Unknown,Praveg Limited
+PRAXIS,Unknown,Praxis Home Retail Limited
+PRECAM,Unknown,Precision Camshafts Limited
+PRECOT,Unknown,Precot Limited
+PRECWIRE,Capital Goods,Precision Wires India Limited
+PREMCO,Unknown,Premco Global Limited
+PREMEXPLN,Unknown,Premier Explosives Limited
+PREMIERENE,Capital Goods,Premier Energies Limited
+PREMIERPOL,Unknown,Premier Polyfilm Limited
+PRESTIGE,Realty,Prestige Estates Projects Limited
+PRICOLLTD,Automobile and Auto Components,Pricol Limited
+PRIMESECU,Unknown,Prime Securities Limited
+PRIMO,Unknown,Primo Chemicals Limited
+PRINCEPIPE,Unknown,Prince Pipes And Fittings Limited
+PRITI,Unknown,Priti International Limited
+PRITIKAUTO,Unknown,Pritika Auto Industries Limited
+PRIVISCL,Chemicals,Privi Speciality Chemicals Limited
+PROSTARM,Unknown,Prostarm Info Systems Limited
+PROTEAN,Unknown,Protean eGov Technologies Limited
+PRSMJOHNSN,Unknown,Prism Johnson Limited
+PRUDENT,Unknown,Prudent Corporate Advisory Services Limited
+PRUDMOULI,Unknown,Prudential Sugar Corporation Limited
+PSB,Unknown,Punjab & Sind Bank
+PSPPROJECT,Unknown,PSP Projects Limited
+PTC,Power,PTC India Limited
+PTCIL,Capital Goods,PTC Industries Limited
+PTL,Unknown,PTL Enterprises Limited
+PUNJABCHEM,Unknown,Punjab Chemicals & Crop Protection Limited
+PURVA,Realty,Puravankara Limited
+PVP,Unknown,PVP Ventures Limited
+PVRINOX,Media Entertainment & Publication,PVR INOX Limited
+PVSL,Unknown,Popular Vehicles and Services Limited
+PWL,Consumer Services,Physicswallah Limited
+PYRAMID,Unknown,Pyramid Technoplast Limited
+QMSMEDI,Unknown,QMS Medical Allied Services Limited
+QPOWER,Capital Goods,Quality Power Electrical Equipments Limited
+QUADFUTURE,Unknown,Quadrant Future Tek Limited
+QUESS,Services,Quess Corp Limited
+QUICKHEAL,Unknown,Quick Heal Technologies Limited
+RACE,Unknown,Race Eco Chain Limited
+RACLGEAR,Unknown,RACL Geartech Limited
+RADAAN,Unknown,Radaan Mediaworks India Limited
+RADIANTCMS,Unknown,Radiant Cash Management Services Limited
+RADICO,Fast Moving Consumer Goods,Radico Khaitan Limited
+RADIOCITY,Unknown,Music Broadcast Limited
+RAILTEL,Telecommunication,Railtel Corporation Of India Limited
+RAIN,Chemicals,Rain Industries Limited
+RAINBOW,Healthcare,Rainbow Childrens Medicare Limited
+RAJCC,Unknown,Raj Consumer Care Limited
+RAJMET,Unknown,Rajnandini Metal Limited
+RAJOOENG,Unknown,Rajoo Engineers Limited
+RAJPALAYAM,Unknown,Rajapalayam Mills Limited
+RAJRATAN,Unknown,Rajratan Global Wire Limited
+RAJSREESUG,Unknown,Rajshree Sugars & Chemicals Limited
+RAJTV,Unknown,Raj Television Network Limited
+RALLIS,Chemicals,Rallis India Limited
+RAMANEWS,Unknown,Shree Rama Newsprint Limited
+RAMAPHO,Unknown,Rama Phosphates Limited
+RAMASTEEL,Unknown,Rama Steel Tubes Limited
+RAMCOCEM,Construction Materials,The Ramco Cements Limited
+RAMCOIND,Unknown,Ramco Industries Limited
+RAMCOSYS,Unknown,Ramco Systems Limited
+RAMKY,Unknown,Ramky Infrastructure Limited
+RAMRAT,Unknown,Ram Ratna Wires Limited
+RANASUG,Unknown,Rana Sugars Limited
+RANEHOLDIN,Unknown,Rane Holdings Limited
+RATEGAIN,Information Technology,Rategain Travel Technologies Limited
+RATNAMANI,Capital Goods,Ratnamani Metals & Tubes Limited
+RATNAVEER,Unknown,Ratnaveer Precision Engineering Limited
+RAYMONDLSL,Textiles,Raymond Lifestyle Limited
+RAYMONDREL,Unknown,Raymond Realty Limited
+RBA,Consumer Services,Restaurant Brands Asia Limited
+RBLBANK,Financial Services,RBL Bank Limited
+RCF,Chemicals,Rashtriya Chemicals and Fertilizers Limited
+RECLTD,Financial Services,REC Limited
+REDINGTON,Services,Redington Limited
+REDTAPE,Unknown,Redtape Limited
+REFEX,Utilities,Refex Industries Limited
+REGAAL,Unknown,Regaal Resources Limited
+REGENCERAM,Unknown,Regency Ceramics Limited
+RELAXO,Consumer Durables,Relaxo Footwears Limited
+RELCHEMQ,Unknown,Reliance Chemotex Industries Limited
+RELIABLE,Unknown,Reliable Data Services Limited
+RELIANCE,Oil Gas & Consumable Fuels,Reliance Industries Limited
+RELIGARE,Financial Services,Religare Enterprises Limited
+RELTD,Unknown,Ravindra Energy Limited
+REMSONSIND,Unknown,Remsons Industries Limited
+RENTOMOJO,Unknown,Rentomojo Limited
+RENUKA,Fast Moving Consumer Goods,Shree Renuka Sugars Limited
+REPCOHOME,Unknown,Repco Home Finance Limited
+REPRO,Unknown,Repro India Limited
+RESPONIND,Consumer Durables,Responsive Industries Limited
+RGL,Unknown,Renaissance Global Limited
+RHETAN,Unknown,Rhetan TMT Limited
+RHIM,Capital Goods,RHI MAGNESITA INDIA LIMITED
+RHL,Unknown,Robust Hotels Limited
+RICOAUTO,Unknown,Rico Auto Industries Limited
+RIIL,Unknown,Reliance Industrial Infrastructure Limited
+RIR,Unknown,RIR Power Electronics Limited
+RISHABH,Unknown,Rishabh Instruments Limited
+RITCO,Unknown,Ritco Logistics Limited
+RITES,Construction,RITES Limited
+RKDL,Unknown,Ravi Kumar Distilleries Limited
+RKEC,Unknown,RKEC Projects Limited
+RKFORGE,Automobile and Auto Components,Ramkrishna Forgings Limited
+RKSWAMY,Unknown,R K Swamy Limited
+RMC,Unknown,RMC Switchgears Limited
+RMDRIP,Unknown,R M Drip and Sprinklers Systems Limited
+RML,Unknown,Rane (Madras) Limited
+RNBDENIMS,Unknown,R&B Denims Limited
+ROHLTD,Unknown,Royal Orchid Hotels Limited
+ROLEXRINGS,Unknown,Rolex Rings Limited
+ROSSARI,Unknown,Rossari Biotech Limited
+ROSSELLIND,Unknown,Rossell India Limited
+ROSSTECH,Unknown,Rossell Techsys Limited
+ROTO,Unknown,Roto Pumps Limited
+ROUTE,Telecommunication,ROUTE MOBILE LIMITED
+RPEL,Unknown,Raghav Productivity Enhancers Limited
+RPGLIFE,Unknown,RPG Life Sciences Limited
+RPOWER,Power,Reliance Power Limited
+RPPINFRA,Unknown,R.P.P. Infra Projects Limited
+RPPL,Unknown,Rajshree Polypack Limited
+RPSGVENT,Unknown,RPSG VENTURES LIMITED
+RPTECH,Unknown,Rashi Peripherals Limited
+RRECL,Unknown,RDB Real Estate Constructions Limited
+RRIL,Unknown,RRIL Limited
+RRKABEL,Capital Goods,R R Kabel Limited
+RSDFIN,Unknown,RSD Finance Limited
+RSL,Unknown,Rajputana Stainless Limited
+RSSOFTWARE,Unknown,R. S. Software (India) Limited
+RSWM,Unknown,RSWM Limited
+RSYSTEMS,Unknown,R Systems International Limited
+RTNINDIA,Unknown,RattanIndia Enterprises Limited
+RTNPOWER,Power,RattanIndia Power Limited
+RUBFILA,Unknown,Rubfila International Limited
+RUBICON,Healthcare,Rubicon Research Limited
+RUBYMILLS,Unknown,The Ruby Mills Limited
+RUCHINFRA,Unknown,Ruchi Infrastructure Limited
+RUCHIRA,Unknown,Ruchira Papers Limited
+RUDRA,Unknown,Rudra Global Infra Products Limited
+RUNWALENTR,Unknown,Runwal Enterprises Limited
+RUPA,Unknown,Rupa & Company Limited
+RUSTOMJEE,Unknown,Keystone Realtors Limited
+RVHL,Unknown,Ravinder Heights Limited
+RVNL,Construction,Rail Vikas Nigam Limited
+RVTH,Unknown,Revathi Equipment India Limited
+S&SPOWER,Unknown,S&S Power Switchgears Limited
+SAATVIKGL,Unknown,Saatvik Green Energy Limited
+SAB,Unknown,SAB Industries Limited
+SADBHAV,Unknown,Sadbhav Engineering Limited
+SADBHIN,Unknown,Sadbhav Infrastructure Project Limited
+SADHNANIQ,Unknown,Sadhana Nitrochem Limited
+SAFARI,Consumer Durables,Safari Industries (India) Limited
+SAGARDEEP,Unknown,Sagardeep Alloys Limited
+SAGCEM,Unknown,Sagar Cements Limited
+SAGILITY,Information Technology,SAGILITY LIMITED
+SAHLIBHFI,Unknown,Shalibhadra Finance Limited
+SAHYADRI,Unknown,Sahyadri Industries Limited
+SAICAPI,Unknown,Sai Capital Limited
+SAIL,Metals & Mining,Steel Authority of India Limited
+SAILIFE,Healthcare,Sai Life Sciences Limited
+SAIPARENT,Unknown,Sai Parenterals Limited
+SAKAR,Unknown,Sakar Healthcare Limited
+SAKHTISUG,Unknown,Sakthi Sugars Limited
+SAKSOFT,Unknown,Saksoft Limited
+SAKUMA,Unknown,Sakuma Exports Limited
+SALONA,Unknown,Salona Cotspin Limited
+SALSTEEL,Unknown,S.A.L. Steel Limited
+SALZERELEC,Unknown,Salzer Electronics Limited
+SAMBANDAM,Unknown,Sambandam Spinning Mills Limited
+SAMBHAAV,Unknown,Sambhaav Media Limited
+SAMBHV,Unknown,Sambhv Steel Tubes Limited
+SAMHI,Consumer Services,Samhi Hotels Limited
+SAMMAANCAP,Financial Services,Sammaan Capital Limited
+SAMPANN,Unknown,Sampann Utpadan India Limited
+SANATHAN,Unknown,Sanathan Textiles Limited
+SANDESH,Unknown,The Sandesh Limited
+SANDHAR,Unknown,Sandhar Technologies Limited
+SANDUMA,Metals & Mining,Sandur Manganese & Iron Ores Limited
+SANGAMIND,Unknown,Sangam (India) Limited
+SANGHVIMOV,Unknown,Sanghvi Movers Limited
+SANOFI,Unknown,Sanofi India Limited
+SANOFICONR,Unknown,Sanofi Consumer Healthcare India Limited
+SANSERA,Automobile and Auto Components,Sansera Engineering Limited
+SANSTAR,Unknown,Sanstar Limited
+SAPPHIRE,Consumer Services,Sapphire Foods India Limited
+SAPPL,Unknown,Shree Ajit Pulp & Paper Limited
+SARDAEN,Metals & Mining,Sarda Energy & Minerals Limited
+SAREGAMA,Media Entertainment & Publication,Saregama India Limited
+SARLAPOLY,Unknown,Sarla Performance Fibers Limited
+SARVESHWAR,Unknown,Sarveshwar Foods Limited
+SASKEN,Unknown,Sasken Technologies Limited
+SATIA,Unknown,Satia Industries Limited
+SATIN,Unknown,Satin Creditcare Network Limited
+SAURASHCEM,Unknown,Saurashtra Cement Limited
+SAYAJIHOTL,Unknown,Sayaji Hotels Limited
+SAYAJIIND,Unknown,Sayaji Industries Limited
+SBC,Unknown,SBC Exports Limited
+SBCL,Unknown,Shivalik Bimetal Controls Limited
+SBFC,Financial Services,SBFC Finance Limited
+SBGLP,Unknown,Suratwwala Business Group Limited
+SBICARD,Financial Services,SBI Cards and Payment Services Limited
+SBIFUNDS,Unknown,SBI Funds Management Limited
+SBILIFE,Financial Services,SBI Life Insurance Company Limited
+SBIN,Financial Services,State Bank of India
+SCANSTL,Unknown,Scan Steels Limited
+SCHAEFFLER,Automobile and Auto Components,Schaeffler India Limited
+SCHAND,Unknown,S Chand And Company Limited
+SCHNEIDER,Capital Goods,Schneider Electric Infrastructure Limited
+SCI,Services,Shipping Corporation Of India Limited
+SCILAL,Unknown,Shipping Corporation of India Land and Assets Limited
+SCODATUBES,Unknown,Scoda Tubes Limited
+SCPL,Unknown,Sheetal Cool Products Limited
+SDBL,Unknown,Som Distilleries & Breweries Limited
+SEAMECLTD,Unknown,Seamec Limited
+SECMARK,Unknown,SecMark Consultancy Limited
+SECURKLOUD,Unknown,SECUREKLOUD TECHNOLOGIES LIMITED
+SEDEMAC,Automobile and Auto Components,SEDEMAC Mechatronics Limited
+SEIL,Unknown,Shanti Educational Initiatives Limited
+SEJALLTD,Unknown,Sejal Glass Limited
+SEKURITIND,Unknown,Saint Gobain Sekurit India Limited
+SEMAC,Unknown,Semac Construction Limited
+SENCO,Consumer Durables,Senco Gold Limited
+SENORES,Healthcare,Senores Pharmaceuticals Limited
+SEPC,Unknown,SEPC Limited
+SERVOTECH,Unknown,Servotech Renewable Power System Limited
+SESHAPAPER,Unknown,Seshasayee Paper and Boards Limited
+SETCO,Unknown,Setco Automotive Limited
+SETL,Unknown,Standard Engineering Technology Limited
+SFCTECH,Unknown,SFC Environmental Technologies Limited
+SFL,Consumer Durables,Sheela Foam Limited
+SGFIN,Unknown,SG Finserve Limited
+SGIL,Unknown,Synergy Green Industries Limited
+SGL,Unknown,STL Global Limited
+SGLRES,Unknown,SGL Resources Limited
+SGMART,Metals & Mining,SG Mart Limited
+SGRL,Unknown,Shree Ganesh Remedies Limited
+SHADOWFAX,Services,Shadowfax Technologies Limited
+SHAH,Unknown,Shah Metacorp Limited
+SHAHALLOYS,Unknown,Shah Alloys Limited
+SHAHINVEST,Unknown,Shah Investor's Home Limited
+SHAILY,Consumer Durables,Shaily Engineering Plastics Limited
+SHAKTIPUMP,Capital Goods,Shakti Pumps (India) Limited
+SHALBY,Unknown,Shalby Limited
+SHALPAINTS,Unknown,Shalimar Paints Limited
+SHANKARA,Unknown,Shankara Building Products Limited
+SHANKESH,Unknown,Shankesh Jewellers Limited
+SHANTI,Unknown,Shanti Overseas (India) Limited
+SHANTIGEAR,Unknown,Shanthi Gears Limited
+SHANTIGOLD,Unknown,Shanti Gold International Limited
+SHARDACROP,Chemicals,Sharda Cropchem Limited
+SHARDAMOTR,Unknown,Sharda Motor Industries Limited
+SHARDUL,Unknown,Shardul Securities Limited
+SHAREINDIA,Financial Services,Share India Securities Limited
+SHBAJRG,Unknown,Shri Bajrang Alliance Limited
+SHEMAROO,Unknown,Shemaroo Entertainment Limited
+SHERVANI,Unknown,Shervani Industrial Syndicate Limited
+SHILCTECH,Capital Goods,Shilchar Technologies Limited
+SHILGRAVQ,Unknown,Shilp Gravures Limited
+SHILPAMED,Healthcare,Shilpa Medicare Limited
+SHINDL,Unknown,Sharat Industries Limited
+SHIPROCKET,Unknown,Shiprocket Limited
+SHIVAAGRO,Unknown,Shiva Global Agro Industries Limited
+SHIVACEM,Unknown,Shiva Cement Limited
+SHIVALIK,Unknown,Shivalik Rasayan Limited
+SHIVAMAUTO,Unknown,Shivam Autotech Limited
+SHIVAMILLS,Unknown,Shiva Mills Limited
+SHIVATEX,Unknown,Shiva Texyarn Limited
+SHIVAUM,Unknown,Shiv Aum Steels Limited
+SHK,Unknown,S H Kelkar and Company Limited
+SHOPERSTOP,Unknown,Shoppers Stop Limited
+SHRADDHA,Unknown,Shraddha Prime Projects Limited
+SHRADHA,Unknown,Shradha Realty Limited
+SHREDIGCEM,Unknown,Shree Digvijay Cement Co.Ltd
+SHREECEM,Construction Materials,SHREE CEMENT LIMITED
+SHREEJISPG,Services,Shreeji Shipping Global Limited
+SHREEPUSHK,Unknown,Shree Pushkar Chemicals & Fertilisers Limited
+SHREYANIND,Unknown,Shreyans Industries Limited
+SHRIKRISH,Unknown,Shri Krishna Devcon Limited
+SHRINGARMS,Unknown,Shringar House of Mangalsutra Limited
+SHRIPISTON,Automobile and Auto Components,SPR Auto Technologies Limited
+SHRIRAMFIN,Financial Services,Shriram Finance Limited
+SHRIRAMPPS,Unknown,Shriram Properties Limited
+SHRJAGP,Unknown,Shri Jagdamba Polymers Limited
+SHUKRAMED,Unknown,Shukra Medtech Limited
+SHYAMCENT,Unknown,Shyam Century Ferrous Limited
+SHYAMMETL,Capital Goods,Shyam Metalics and Energy Limited
+SHYAMTEL,Unknown,Shyam Telecom Limited
+SICAGEN,Unknown,Sicagen India Limited
+SICALLOG,Unknown,Sical Logistics Limited
+SIEL,Unknown,Superior Industrial Enterprises Limited
+SIEMENS,Capital Goods,Siemens Limited
+SIGACHI,Unknown,Sigachi Industries Limited
+SIGIND,Unknown,Signet Industries Limited
+SIGMA,Unknown,Sigma Solve Limited
+SIGNATURE,Realty,Signatureglobal (India) Limited
+SIGNPOST,Unknown,Signpost India Limited
+SIKA,Unknown,Sika Interplant Systems Limited
+SIL,Unknown,Standard Industries Limited
+SILGO,Unknown,Silgo Retail Limited
+SILINV,Unknown,SIL Investments Limited
+SILVERTUC,Unknown,Silver Touch Technologies Limited
+SIMPLEXINF,Unknown,Simplex Infrastructures Limited
+SIMPLXREA,Unknown,Simplex Realty Limited
+SINCLAIR,Unknown,Sinclairs Hotels Limited
+SINDHUTRAD,Unknown,Sindhu Trade Links Limited
+SINGERIND,Unknown,Singer India Limited
+SINTERCOM,Unknown,Sintercom India Limited
+SIRCA,Unknown,Sirca Paints India Limited
+SIS,Unknown,SIS LIMITED
+SIYSIL,Unknown,Siyaram Silk Mills Limited
+SJS,Automobile and Auto Components,S.J.S. Enterprises Limited
+SJVN,Power,SJVN Limited
+SKCIL,Unknown,Shri Keshav Cements and Infra Limited
+SKFINDIA,Unknown,SKF India Limited
+SKFINDUS,Unknown,SKF India (Industrial) Limited
+SKIPPER,Capital Goods,Skipper Limited
+SKMEGGPROD,Unknown,SKM Egg Products Export (India) Limited
+SKYGOLD,Consumer Durables,SKY GOLD AND DIAMONDS LIMITED
+SKYWAYS,Unknown,Skyways Air Services Limited
+SMARTLINK,Unknown,Smartlink Holdings Limited
+SMARTWORKS,Unknown,Smartworks Coworking Spaces Limited
+SMCGLOBAL,Unknown,SMC Global Securities Limited
+SMLMAH,Capital Goods,SML Mahindra Limited
+SMSPHARMA,Unknown,SMS Pharmaceuticals Limited
+SMT,Unknown,Sahajanand Medical Technologies Limited
+SNOWMAN,Unknown,Snowman Logistics Limited
+SOBHA,Realty,Sobha Limited
+SOFTTECH,Unknown,Softtech Engineers Limited
+SOLARA,Unknown,Solara Active Pharma Sciences Limited
+SOLARINDS,Chemicals,Solar Industries India Limited
+SOLARWORLD,Unknown,Solarworld Energy Solutions Limited
+SOLEX,Unknown,Solex Energy Limited
+SOMANYCERA,Unknown,Somany Ceramics Limited
+SOMATEX,Unknown,Soma Textiles & Industries Limited
+SOMICONVEY,Unknown,Somi Conveyor Beltings Limited
+SONA,Unknown,Sonaselection India Limited
+SONACOMS,Automobile and Auto Components,Sona BLW Precision Forgings Limited
+SONAL,Unknown,Sonal Mercantile Limited
+SONAMLTD,Unknown,SONAM LIMITED
+SONATSOFTW,Information Technology,Sonata Software Limited
+SOTL,Unknown,Savita Oil Technologies Limited
+SOUTHBANK,Financial Services,The South Indian Bank Limited
+SOUTHWEST,Unknown,South West Pinnacle Exploration Limited
+SPAL,Unknown,S. P. Apparels Limited
+SPANDANA,Unknown,Spandana Sphoorty Financial Limited
+SPARC,Healthcare,Sun Pharma Advanced Research Company Limited
+SPCENET,Unknown,Spacenet Enterprises India Limited
+SPECIALITY,Unknown,Speciality Restaurants Limited
+SPECTRUM,Unknown,Spectrum Electrical Industries Limited
+SPECTSTM,Unknown,Spectrum Talent Management Limited
+SPELS,Unknown,SPEL Semiconductor Limited
+SPENCERS,Unknown,Spencer's Retail Limited
+SPIC,Unknown,Southern Petrochemicals Industries Corporation  Limited
+SPLIL,Unknown,SPL Industries Limited
+SPLPETRO,Chemicals,Supreme Petrochem Limited
+SPMLINFRA,Unknown,SPML Infra Limited
+SPORTKING,Unknown,Sportking India Limited
+SRD,Unknown,Shankar Lal Rampal Dye-Chem Limited
+SRF,Chemicals,SRF Limited
+SRGHFL,Unknown,SRG Housing Finance Limited
+SRHHYPOLTD,Unknown,Sree Rayalaseema Hi-Strength Hypo Limited
+SRIT,Unknown,SRIT India Limited
+SRM,Unknown,SRM Contractors Limited
+SRTL,Unknown,Shree Ram Twistex Limited
+SSDL,Unknown,Saraswati Saree Depot Limited
+SSRETAIL,Unknown,SS Retail Limited
+SSWL,Unknown,Steel Strips Wheels Limited
+STALLION,Unknown,Stallion India Fluorochemicals Limited
+STANLEY,Unknown,Stanley Lifestyles Limited
+STAR,Healthcare,Strides Pharma Science Limited
+STARCEMENT,Unknown,Star Cement Limited
+STARHEALTH,Financial Services,Star Health and Allied Insurance Company Limited
+STARPAPER,Unknown,Star Paper Mills Limited
+STARTECK,Unknown,Starteck Finance Limited
+STCINDIA,Unknown,The State Trading Corporation of India Limited
+STEAMHOUSE,Unknown,Steamhouse India Limited
+STEELCAS,Unknown,Steelcast Limited
+STEELCITY,Unknown,Steel City Securities Limited
+STEELXIND,Unknown,STEEL EXCHANGE INDIA LIMITED
+STEL,Unknown,Stel Holdings Limited
+STERTOOLS,Unknown,Sterling Tools Limited
+STLNETWORK,Unknown,STL Networks Limited
+STOVEKRAFT,Unknown,Stove Kraft Limited
+STUDDS,Unknown,Studds Accessories Limited
+STYL,Unknown,Seshaasai Technologies Limited
+STYLAMIND,Consumer Durables,Stylam Industries Limited
+STYLEBAAZA,Unknown,Baazar Style Retail Limited
+STYRENIX,Unknown,Styrenix Performance Materials Limited
+SUBEXLTD,Unknown,Subex Limited
+SUBROS,Capital Goods,Subros Limited
+SUDARCOLOR,Unknown,Sudarshan Colorants India Limited
+SUDARSCHEM,Chemicals,Sudarshan Chemical Industries Limited
+SUDARSHAN,Unknown,Sudarshan Pharma Industries Limited
+SUDEEPPHRM,Chemicals,Sudeep Pharma Limited
+SUKHJITS,Unknown,Sukhjit Starch & Chemicals Limited
+SULA,Unknown,Sula Vineyards Limited
+SUMEDHA,Unknown,Sumedha Fiscal Services Limited
+SUMEETINDS,Unknown,Sumeet Industries Limited
+SUMICHEM,Chemicals,Sumitomo Chemical India Limited
+SUMIT,Unknown,Sumit Woods Limited
+SUMMITSEC,Unknown,Summit Securities Limited
+SUNCLAY,Unknown,Sundaram Clayton Limited
+SUNDARAM,Unknown,Sundaram Multi Pap Limited
+SUNDARMFIN,Financial Services,Sundaram Finance Limited
+SUNDRMBRAK,Unknown,Sundaram Brake Linings Limited
+SUNDRMFAST,Automobile and Auto Components,Sundram Fasteners Limited
+SUNDROP,Unknown,Sundrop Brands Limited
+SUNFLAG,Capital Goods,Sunflag Iron And Steel Company Limited
+SUNLOC,Unknown,Sunil Healthcare Limited
+SUNPHARMA,Healthcare,Sun Pharmaceutical Industries Limited
+SUNRAKSHAK,Unknown,Sunrakshakk Industries India Limited
+SUNSHIEL,Unknown,Sunshield Chemicals Limited
+SUNSHINE,Unknown,Sunshine Pictures Limited
+SUNTECK,Realty,Sunteck Realty Limited
+SUNTV,Media Entertainment & Publication,Sun TV Network Limited
+SUPERHOUSE,Unknown,Superhouse Limited
+SUPERSPIN,Unknown,Super Spinning Mills Limited
+SUPRAJIT,Unknown,Suprajit Engineering Limited
+SUPREME,Unknown,Supreme Holdings & Hospitality (India) Limited
+SUPREMEIND,Capital Goods,Supreme Industries Limited
+SUPREMEINF,Unknown,Supreme Infrastructure India Limited
+SUPRIYA,Healthcare,Supriya Lifescience Limited
+SUPTANERY,Unknown,Super Tannery Limited
+SURAJEST,Unknown,Suraj Estate Developers Limited
+SURAJLTD,Unknown,Suraj Limited
+SURAKSHA,Unknown,Suraksha Diagnostic Limited
+SURANASOL,Unknown,Surana Solar Limited
+SURANAT&P,Unknown,Surana Telecom and Power Limited
+SURYALA,Unknown,Suryalata Spinning Mills Limited
+SURYALAXMI,Unknown,Suryalakshmi Cotton Mills Limited
+SURYAROSNI,Capital Goods,Surya Roshni Limited
+SURYODAY,Unknown,Suryoday Small Finance Bank Limited
+SUTLEJTEX,Unknown,Sutlej Textiles and Industries Limited
+SUVEN,Healthcare,Suven Life Sciences Limited
+SUVIDHAA,Unknown,Suvidhaa Infoserve Limited
+SUYOG,Unknown,Suyog Telematics Limited
+SUZLON,Capital Goods,Suzlon Energy Limited
+SVGLOBAL,Unknown,S V Global Mill Limited
+SVLL,Unknown,Shree Vasu Logistics Limited
+SVPGLOB,Unknown,SVP GLOBAL TEXTILES LIMITED
+SWANCORP,Chemicals,SWAN CORP LIMITED
+SWARA,Unknown,Swara Baby Products Limited
+SWARAJ,Unknown,Swaraj Suiting Limited
+SWARAJENG,Unknown,Swaraj Engines Limited
+SWASTIKAIN,Unknown,Swastika Infra Limited
+SWELECTES,Unknown,Swelect Energy Systems Limited
+SWIGGY,Consumer Services,Swiggy Limited
+SWISSMLTRY,Unknown,Swiss Military Consumer Goods Limited
+SWSOLAR,Construction,Sterling and Wilson Renewable Energy Limited
+SYMBIOTEC,Unknown,Symbiotec Pharmalab Limited
+SYMPHONY,Unknown,Symphony Limited
+SYNCOMF,Unknown,Syncom Formulations (India) Limited
+SYNGENE,Healthcare,Syngene International Limited
+SYRMA,Capital Goods,Syrma SGS Technology Limited
+SYSTMTXC,Unknown,Systematix Corporate Services Limited
+TAALTECH,Unknown,Taal Tech Limited
+TAINWALCHM,Unknown,Tainwala Chemical and Plastic (I) Limited
+TAJGVK,Unknown,Taj GVK Hotels & Resorts Limited
+TALBROAUTO,Unknown,Talbros Automotive Components Limited
+TAMBOLIIN,Unknown,Tamboli Industries Limited
+TANAA,Unknown,Taneja Aerospace & Aviation Limited
+TANLA,Information Technology,Tanla Platforms Limited
+TARACHAND,Unknown,Tara Chand InfraLogistic Solutions Limited
+TARC,Realty,TARC Limited
+TARIL,Capital Goods,Transformers And Rectifiers (India) Limited
+TARMAT,Unknown,Tarmat Limited
+TARSONS,Unknown,Tarsons Products Limited
+TASTYBITE,Unknown,Tasty Bite Eatables Limited
+TATACAP,Financial Services,Tata Capital Limited
+TATACHEM,Chemicals,Tata Chemicals Limited
+TATACOMM,Telecommunication,Tata Communications Limited
+TATACONSUM,Fast Moving Consumer Goods,TATA CONSUMER PRODUCTS LIMITED
+TATAELXSI,Information Technology,Tata Elxsi Limited
+TATAINVEST,Financial Services,Tata Investment Corporation Limited
+TATAPOWER,Power,Tata Power Company Limited
+TATASTEEL,Metals & Mining,Tata Steel Limited
+TATATECH,Information Technology,Tata Technologies Limited
+TATVA,Unknown,Tatva Chintan Pharma Chem Limited
+TBOTEK,Consumer Services,TBO Tek Limited
+TCC,Unknown,TCC Concept Limited
+TCI,Unknown,Transport Corporation of India Limited
+TCIEXP,Unknown,TCI Express Limited
+TCIFINANCE,Unknown,TCI Finance Limited
+TCPLPACK,Unknown,TCPL Packaging Limited
+TCS,Information Technology,Tata Consultancy Services Limited
+TDPOWERSYS,Capital Goods,TD Power Systems Limited
+TEAMGTY,Unknown,Team India Guaranty Limited
+TEAMLEASE,Unknown,Teamlease Services Limited
+TECHM,Information Technology,Tech Mahindra Limited
+TECHNOCRAF,Unknown,Technocraft Ventures Limited
+TECHNOE,Construction,Techno Electric & Engineering Company Limited
+TECHNVISN,Unknown,TechNVision Ventures Limited
+TECILCHEM,Unknown,TECIL Chemicals and Hydro Power Limited
+TEGA,Capital Goods,Tega Industries Limited
+TEJASNET,Telecommunication,Tejas Networks Limited
+TEMBO,Unknown,Tembo Global Industries Limited
+TEMPSENS,Unknown,Tempsens Instruments (India) Limited
+TENNIND,Automobile and Auto Components,Tenneco Clean Air India Limited
+TEXINFRA,Unknown,Texmaco Infrastructure & Holdings Limited
+TEXMOPIPES,Unknown,Texmo Pipes and Products Limited
+TEXRAIL,Capital Goods,Texmaco Rail & Engineering Limited
+TFCILTD,Unknown,Tourism Finance Corporation of India Limited
+TFL,Unknown,Transwarranty Finance Limited
+TGBHOTELS,Unknown,TGB Banquets And Hotels Limited
+TGVSL,Unknown,TGV Sraac Limited
+THACKER,Unknown,Thacker & Company Limited
+THAKDEV,Unknown,Thakkers Developers Limited
+THANGAMAYL,Consumer Durables,Thangamayil Jewellery Limited
+THEINVEST,Unknown,The Investment Trust Of India Limited
+THEJO,Unknown,Thejo Engineering Limited
+THELEELA,Consumer Services,Leela Palaces Hotels & Resorts Limited
+THEMISMED,Unknown,Themis Medicare Limited
+THERMAX,Capital Goods,Thermax Limited
+THOMASCOOK,Consumer Services,Thomas Cook  (India)  Limited
+THYROCARE,Healthcare,Thyrocare Technologies Limited
+TI,Fast Moving Consumer Goods,Tilaknagar Industries Limited
+TICL,Unknown,Twamev Construction and Infrastructure Limited
+TIGERLOGS,Unknown,Tiger Logistics (India) Limited
+TIIL,Unknown,Technocraft Industries (India) Limited
+TIINDIA,Automobile and Auto Components,Tube Investments of India Limited
+TIL,Unknown,TIL Limited
+TIMETECHNO,Capital Goods,Time Technoplast Limited
+TIMEX,Consumer Durables,Timex Group India Limited
+TIMKEN,Capital Goods,Timken India Limited
+TINNARUBR,Unknown,Tinna Rubber and Infrastructure Limited
+TIPSFILMS,Unknown,Tips Films Limited
+TIPSMUSIC,Media Entertainment & Publication,Tips Music Limited
+TIRUMALCHM,Unknown,Thirumalai Chemicals Limited
+TIRUPATIFL,Unknown,Tirupati Forge Limited
+TITAGARH,Capital Goods,TITAGARH RAIL SYSTEMS LIMITED
+TITAN,Consumer Durables,Titan Company Limited
+TMB,Financial Services,Tamilnad Mercantile Bank Limited
+TMCINDIA,Unknown,TMC Transformers (India) Limited
+TMCV,Capital Goods,Tata Motors Limited
+TMPV,Automobile and Auto Components,Tata Motors Passenger Vehicles Limited
+TNPETRO,Unknown,Tamilnadu PetroProducts Limited
+TNPL,Unknown,Tamil Nadu Newsprint & Papers Limited
+TOLINS,Unknown,Tolins Tyres Limited
+TONBO,Unknown,Tonbo Imaging India Limited
+TORNTPHARM,Healthcare,Torrent Pharmaceuticals Limited
+TORNTPOWER,Power,Torrent Power Limited
+TOUCHWOOD,Unknown,Touchwood Entertainment Limited
+TOYAMSL,Unknown,Toyam Sports Limited
+TPHQ,Unknown,Teamo Productions HQ Limited
+TPLPLASTEH,Unknown,TPL Plastech Limited
+TRACXN,Unknown,Tracxn Technologies Limited
+TRANSCOR,Unknown,Transcorp International Limited
+TRANSPEK,Unknown,Transpek Industry Limited
+TRANSRAILL,Capital Goods,Transrail Lighting Limited
+TRAVELFOOD,Unknown,Travel Food Services Limited
+TRAVELPLUS,Unknown,Travelstack Tech Limited
+TREEHOUSE,Unknown,Tree House Education & Accessories Limited
+TREJHARA,Unknown,TREJHARA SOLUTIONS LIMITED
+TREL,Unknown,Transindia Real Estate Limited
+TRENT,Consumer Services,Trent Limited
+TRF,Unknown,TRF Limited
+TRIDENT,Textiles,Trident Limited
+TRIGYN,Unknown,Trigyn Technologies Limited
+TRITONV,Unknown,Triton Valves Limited
+TRITURBINE,Capital Goods,Triveni Turbine Limited
+TRIVENI,Unknown,Triveni Engineering & Industries Limited
+TRIVENIPT,Unknown,Triveni Power Transmission Limited
+TRUALT,Unknown,TruAlt Bioenergy Limited
+TSFINV,Unknown,TSF INVESTMENTS LIMITED
+TTKHLTCARE,Unknown,TTK Healthcare Limited
+TTKPRESTIG,Consumer Durables,TTK Prestige Limited
+TTL,Unknown,T T Limited
+TTML,Telecommunication,Tata Teleservices (Maharashtra) Limited
+TURTLEMINT,Unknown,Turtlemint Fintech Solutions Limited
+TUTIALKA,Unknown,Tuticorin Alkali Chemicals & Fertilizers Limited
+TVSELECT,Unknown,TVS Electronics Limited
+TVSHLTD,Unknown,TVS Holdings Limited
+TVSMOTOR,Automobile and Auto Components,TVS Motor Company Limited
+TVSSCS,Services,TVS Supply Chain Solutions Limited
+TVSSRICHAK,Unknown,TVS Srichakra Limited
+TVTODAY,Unknown,TV Today Network Limited
+UBL,Fast Moving Consumer Goods,United Breweries Limited
+UCOBANK,Financial Services,UCO Bank
+UDS,Unknown,Updater Services Limited
+UEL,Unknown,Ujaas Energy Limited
+UFBL,Unknown,United Foodbrands Limited
+UFLEX,Unknown,UFLEX Limited
+UFO,Unknown,UFO Moviez India Limited
+UGROCAP,Unknown,Ugro Capital Limited
+UJJIVANSFB,Financial Services,Ujjivan Small Finance Bank Limited
+ULTRACEMCO,Construction Materials,UltraTech Cement Limited
+ULTRAMAR,Unknown,Ultramarine & Pigments Limited
+UMAEXPORTS,Unknown,Uma Exports Limited
+UMESLTD,Unknown,Usha Martin Education & Solutions Limited
+UNICHEMLAB,Unknown,Unichem Laboratories Limited
+UNIDT,Unknown,United Drilling Tools Limited
+UNIECOM,Unknown,Unicommerce Esolutions Limited
+UNIENTER,Unknown,Uniphos Enterprises Limited
+UNIINFO,Unknown,Uniinfo Telecom Services Limited
+UNIMECH,Capital Goods,Unimech Aerospace and Manufacturing Limited
+UNIONBANK,Financial Services,Union Bank of India
+UNIPARTS,Unknown,Uniparts India Limited
+UNITDSPR,Fast Moving Consumer Goods,United Spirits Limited
+UNITECH,Unknown,Unitech Limited
+UNITEDPOLY,Unknown,United Polyfab Gujarat Limited
+UNITEDTEA,Unknown,The United Nilgiri Tea Estates Company Limited
+UNIVASTU,Unknown,Univastu India Limited
+UNIVCABLES,Unknown,Universal Cables Limited
+UNOMINDA,Automobile and Auto Components,UNO Minda Limited
+UPHOT,Unknown,U P Hotels Limited
+UPL,Chemicals,UPL Limited
+URAVIDEF,Unknown,Uravi Defence and Technology Limited
+URBANCO,Consumer Services,Urban Company Limited
+URJA,Unknown,Urja Global Limited
+USHAMART,Capital Goods,Usha Martin Limited
+USK,Unknown,Udayshivakumar Infra Limited
+UTIAMC,Financial Services,UTI Asset Management Company Limited
+UTKARSHBNK,Unknown,Utkarsh Small Finance Bank Limited
+UTLSOLAR,Capital Goods,Fujiyama Power Systems Limited
+UTTAMSUGAR,Unknown,Uttam Sugar Mills Limited
+V2RETAIL,Consumer Services,V2 Retail Limited
+VADILALIND,Unknown,Vadilal Industries Limited
+VADILENT,Unknown,Vadilal Enterprises Limited
+VAIBHAVGBL,Consumer Durables,Vaibhav Global Limited
+VAISHALI,Unknown,Vaishali Pharma Limited
+VAKRANGEE,Unknown,Vakrangee Limited
+VALIANTORG,Unknown,Valiant Organics Limited
+VAML,Metals & Mining,Vedanta Aluminium Metal Limited
+VARDHACRLC,Unknown,Vardhman Acrylics Limited
+VARDMNPOLY,Unknown,Vardhman Polytex Limited
+VARMORA,Unknown,Varmora Granito Limited
+VARROC,Unknown,Varroc Engineering Limited
+VASCONEQ,Unknown,Vascon Engineers Limited
+VASUPRADA,Unknown,Shri Vasuprada Plantations Limited
+VASWANI,Unknown,Vaswani Industries Limited
+VBL,Fast Moving Consumer Goods,Varun Beverages Limited
+VCL,Unknown,Vaxtex Cotfab Limited
+VEDAVAAG,Unknown,VEDAVAAG Systems Limited
+VEDL,Metals & Mining,Vedanta Limited
+VEDPOWER,Power,Vedanta Power Limited
+VEEDOL,Unknown,Veedol Corporation Limited
+VEEFIN,Unknown,Veefin Solutions Limited
+VEEGALAND,Unknown,Veegaland Developers Limited
+VELJAN,Unknown,Veljan Denison Limited
+VENKEYS,Unknown,Venky's (India) Limited
+VENTIVE,Unknown,Ventive Hospitality Limited
+VENUSPIPES,Unknown,Venus Pipes & Tubes Limited
+VENUSREM,Unknown,Venus Remedies Limited
+VERTOZ,Unknown,Vertoz Limited
+VESUVIUS,Capital Goods,Vesuvius India Limited
+VETO,Unknown,Veto Switchgears And Cables Limited
+VGCL,Unknown,Vibrant Global Capital Limited
+VGL,Unknown,VARVEE GLOBAL LIMITED
+VGUARD,Consumer Durables,V-Guard Industries Limited
+VHL,Unknown,Vardhman Holdings Limited
+VIDHIING,Unknown,Vidhi Specialty Food Ingredients Limited
+VIDYAWIRES,Unknown,Vidya Wires Limited
+VIJAYA,Healthcare,Vijaya Diagnostic Centre Limited
+VIJSOLX,Unknown,Vijay Solvex Limited
+VIKASECO,Unknown,Vikas EcoTech Limited
+VIKASLIFE,Unknown,Vikas Lifecare Limited
+VIKRAMSOLR,Capital Goods,Vikram Solar Limited
+VIKRAN,Unknown,Vikran Engineering Limited
+VIMTALABS,Unknown,Vimta Labs Limited
+VINATIORGA,Unknown,Vinati Organics Limited
+VINCOFE,Unknown,Vintage Coffee And Beverages Limited
+VINDHYATEL,Unknown,Vindhya Telelinks Limited
+VINEETLAB,Unknown,Vineet Laboratories Limited
+VINNY,Unknown,Vinny Overseas Limited
+VINYLINDIA,Unknown,Vinyl Chemicals (India) Limited
+VIPCLOTHNG,Unknown,VIP Clothing Limited
+VIPIND,Consumer Durables,VIP Industries Limited
+VIPULLTD,Unknown,Vipul Limited
+VIRINCHI,Unknown,Virinchi Limited
+VIRTUALG,Unknown,Virtual Global Education Limited
+VISACHROME,Unknown,VISA Chrome Limited
+VISHAL,Unknown,Vishal Fabrics Limited
+VISHNU,Unknown,Vishnu Chemicals Limited
+VISHWARAJ,Unknown,Vishwaraj Sugar Industries Limited
+VISL,Metals & Mining,Vedanta Iron and Steel Limited
+VITAL,Unknown,Vital Chemtech Limited
+VIVIANA,Unknown,Viviana Power Tech Limited
+VIVIDHA,Unknown,Visagar Polytex Limited
+VIVOBIOT,Unknown,Vivo Bio Tech Limited
+VIYASH,Healthcare,Viyash Scientific Limited
+VLEGOV,Unknown,VL E-Governance & IT Solutions Limited
+VLSFINANCE,Unknown,VLS Finance Limited
+VMART,Consumer Services,V-Mart Retail Limited
+VMM,Consumer Services,Vishal Mega Mart Limited
+VMSTMT,Unknown,VMS TMT Limited
+VNL,Unknown,Vishal Nirmiti Limited
+VOEPL,Unknown,Virtuoso Optoelectronics Limited
+VOGL,Oil Gas & Consumable Fuels,Vedanta Oil and Gas Limited
+VOITHPAPR,Unknown,Voith Paper Fabrics India Limited
+VOLTAMP,Capital Goods,Voltamp Transformers Limited
+VOLTAS,Consumer Durables,Voltas Limited
+VPRPL,Unknown,Vishnu Prakash R Punglia Limited
+VRAJ,Unknown,Vraj Iron and Steel Limited
+VRLLOG,Unknown,VRL Logistics Limited
+VSSL,Unknown,Vardhman Special Steels Limited
+VSTIND,Unknown,VST Industries Limited
+VSTL,Unknown,Vibhor Steel Tubes Limited
+VSTTILLERS,Unknown,V.S.T Tillers Tractors Limited
+VTL,Textiles,Vardhman Textiles Limited
+WAAREEENER,Capital Goods,Waaree Energies Limited
+WAAREEINDO,Unknown,Indosolar Limited
+WAAREERTL,Capital Goods,Waaree Renewable Technologies Limited
+WABAG,Utilities,VA Tech Wabag Limited
+WAKEFIT,Consumer Durables,Wakefit Innovations Limited
+WALCHANNAG,Unknown,Walchandnagar Industries Limited
+WANBURY,Unknown,Wanbury Limited
+WATERBASE,Unknown,Waterbase Limited
+WCIL,Unknown,Western Carriers (India) Limited
+WEALTH,Unknown,Wealth First Portfolio Managers Limited
+WEBELSOLAR,Capital Goods,Websol Energy System Limited
+WEIZMANIND,Unknown,Weizmann Limited
+WEL,Unknown,Wonder Electricals Limited
+WELCORP,Capital Goods,Welspun Corp Limited
+WELENT,Construction,Welspun Enterprises Limited
+WELINV,Unknown,Welspun Investments and Commercials Limited
+WELSPLSOL,Unknown,Welspun Specialty Solutions Limited
+WELSPUNLIV,Textiles,Welspun Living Limited
+WENDT,Unknown,Wendt (India) Limited
+WESTLIFE,Consumer Services,WESTLIFE FOODWORLD LIMITED
+WEWIN,Unknown,WE WIN LIMITED
+WEWORK,Services,WeWork India Management Limited
+WHBRADY,Unknown,WH Brady & Company Limited
+WHEELS,Unknown,Wheels India Limited
+WHIRLPOOL,Consumer Durables,Whirlpool of India Limited
+WINDLAS,Unknown,Windlas Biotech Limited
+WINDMACHIN,Unknown,Windsor Machines Limited
+WIPL,Unknown,The Western India Plywoods Limited
+WIPRO,Information Technology,Wipro Limited
+WOCKPHARMA,Healthcare,Wockhardt Limited
+WONDERLA,Unknown,Wonderla Holidays Limited
+WORTHPERI,Unknown,Worth Peripherals Limited
+WPIL,Unknown,WPIL Limited
+WSI,Unknown,W S Industries (I) Limited
+WSTCSTPAPR,Unknown,West Coast Paper Mills Limited
+XCHANGING,Unknown,Xchanging Solutions Limited
+XELPMOC,Unknown,Xelpmoc Design And Tech Limited
+XPROINDIA,Unknown,Xpro India Limited
+XTGLOBAL,Unknown,Xtglobal Infotech Limited
+XTRANET,Unknown,Xtranet Technologies Limited
+YASHO,Unknown,Yasho Industries Limited
+YATHARTH,Healthcare,Yatharth Hospital & Trauma Care Services Limited
+YATRA,Unknown,Yatra Online Limited
+YESBANK,Financial Services,Yes Bank Limited
+YOGI,Unknown,Yogi Limited
+YUKEN,Unknown,Yuken India Limited
+ZAGGLE,Information Technology,Zaggle Prepaid Ocean Services Limited
+ZEEL,Media Entertainment & Publication,Zee Entertainment Enterprises Limited
+ZEELEARN,Unknown,Zee Learn Limited
+ZENITHEXPO,Unknown,Zenith Exports Limited
+ZENITHSTL,Unknown,Zenith Steel Pipes & Industries Limited
+ZENSARTECH,Information Technology,Zensar Technologies Limited
+ZENTEC,Capital Goods,Zen Technologies Limited
+ZETWERK,Unknown,Zetwerk Manufacturing Businesses Limited
+ZFCVINDIA,Automobile and Auto Components,ZF Commercial Vehicle Control Systems India Limited
+ZFSTEERING,Unknown,ZF Steering Gear (India) Limited
+ZIMLAB,Unknown,Zim Laboratories Limited
+ZODIAC,Unknown,Zodiac Energy Limited
+ZODIACLOTH,Unknown,Zodiac Clothing Company Limited
+ZOTA,Unknown,Zota Health Care LImited
+ZSARACOM,Unknown,Saraswati Commercial India Limited
+ZUARI,Unknown,Zuari Agro Chemicals Limited
+ZUARIIND,Unknown,ZUARI INDUSTRIES LIMITED
+ZYDUSLIFE,Healthcare,Zydus Lifesciences Limited
+ZYDUSWELL,Fast Moving Consumer Goods,Zydus Wellness Limited

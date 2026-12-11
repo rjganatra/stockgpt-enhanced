@@ -1,10 +1,10 @@
 strategy_name,horizon_label,total_signals,closed_trades,open_trades,win_rate_pct,avg_return_pct,median_return_pct,best_return_pct,worst_return_pct,avg_holding_days,low_sample_warning
-Low risk quality,60D,16165,14318,1847,53.28,5.44,1.42,686.57,-91.48,60.0,False
-"Strong band entry, 30D hold",60D,10117,9393,724,51.7,3.79,0.72,160.63,-88.52,60.0,False
-Low risk quality,30D,16173,14708,1465,55.18,3.7,1.45,765.27,-53.58,30.0,False
-"Strong band entry, 30D hold",30D,10120,9607,513,52.3,2.83,0.9,130.54,-86.7,30.0,False
-Low risk quality,15D,16180,15483,697,53.09,1.99,0.63,105.57,-55.45,15.0,False
-"Strong band entry, 30D hold",15D,10123,9836,287,52.22,1.87,0.53,99.55,-83.28,15.0,False
-52W low + oversold RSI,condition_exit,15693,13708,1985,67.27,1.67,3.97,58.31,-90.06,27.6,False
-"Strong band entry, 30D hold",7D,10127,9992,135,50.49,0.85,0.08,65.73,-81.41,7.0,False
-"High conviction, ride the band",condition_exit,10129,10070,59,39.31,0.65,-0.56,109.56,-51.31,3.7,False
+Low risk quality,60D,16203,14319,1884,53.22,5.45,1.4,686.57,-91.48,60.0,False
+"Strong band entry, 30D hold",60D,10116,9390,726,51.61,3.74,0.69,160.63,-88.52,60.0,False
+Low risk quality,30D,16211,14728,1483,55.25,3.71,1.47,765.27,-53.58,30.0,False
+"Strong band entry, 30D hold",30D,10119,9597,522,52.28,2.82,0.88,130.54,-86.7,30.0,False
+Low risk quality,15D,16218,15481,737,53.14,2.0,0.64,105.57,-55.45,15.0,False
+"Strong band entry, 30D hold",15D,10122,9818,304,52.21,1.87,0.53,99.55,-83.28,15.0,False
+52W low + oversold RSI,condition_exit,15766,13723,2043,67.28,1.67,3.97,58.31,-90.06,27.6,False
+"Strong band entry, 30D hold",7D,10125,9995,130,50.65,0.88,0.09,65.73,-81.41,7.0,False
+"High conviction, ride the band",condition_exit,10127,10071,56,39.3,0.64,-0.56,109.56,-51.31,3.7,False
