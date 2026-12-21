@@ -30,6 +30,7 @@ ABDL,Fast Moving Consumer Goods,Allied Blenders and Distillers Limited
 ABFRL,Consumer Services,Aditya Birla Fashion and Retail Limited
 ABINFRA,Unknown,A B Infrabuild Limited
 ABLBL,Consumer Services,Aditya Birla Lifestyle Brands Limited
+ABMINTLLTD,Unknown,ABM International Limited
 ABMKNO,Unknown,ABM Knowledgeware Limited
 ABREL,Realty,Aditya Birla Real Estate Limited
 ABSLAMC,Financial Services,Aditya Birla Sun Life AMC Limited
@@ -68,7 +69,6 @@ AEPL,Unknown,Artemis Electricals and Projects Limited
 AEQUS,Capital Goods,Aequs Limited
 AEROENTER,Unknown,Aeroflex Enterprises Limited
 AEROFLEX,Capital Goods,Aeroflex Industries Limited
-AERONEU,Unknown,Aeroflex Neu Limited
 AEROPLANE,Unknown,Amir Chand Jagdish Kumar (Exports) Limited
 AETHER,Chemicals,Aether Industries Limited
 AFCONS,Construction,Afcons Infrastructure Limited
@@ -126,6 +126,7 @@ AMBER,Consumer Durables,Amber Enterprises India Limited
 AMBICAAGAR,Unknown,Ambica Agarbathies & Aroma industries Limited
 AMBIKCO,Unknown,Ambika Cotton Mills Limited
 AMBUJACEM,Construction Materials,Ambuja Cements Limited
+AMDIND,Unknown,AMD Industries Limited
 AMJLAND,Unknown,Amj Land Holdings Limited
 AMNPLST,Unknown,Amines & Plasticizers Limited
 AMRUTANJAN,Unknown,Amrutanjan Health Care Limited
@@ -136,6 +137,7 @@ ANDHRSUGAR,Unknown,The Andhra Sugars Limited
 ANDREWYU,Unknown,Andrew Yule & Company Limited
 ANGELONE,Financial Services,Angel One Limited
 ANIKINDS,Unknown,Anik Industries Limited
+ANMOL,Unknown,Anmol India Limited
 ANNAPURNA,Unknown,Annapurna Swadisht Limited
 ANNU,Unknown,Annu Projects Limited
 ANSALBU,Unknown,Ansal Buildwell Limited
@@ -429,6 +431,7 @@ CENTURYPLY,Unknown,Century Plyboards (India) Limited
 CERA,Consumer Durables,Cera Sanitaryware Limited
 CESC,Power,CESC Limited
 CEWATER,Unknown,Concord Enviro Systems Limited
+CFEL,Unknown,Confidence Futuristic Energetech Limited
 CGCL,Financial Services,Capri Global Capital Limited
 CGPOWER,Capital Goods,CG Power and Industrial Solutions Limited
 CGVAK,Unknown,CG Vak Software & Exports Limited
@@ -535,6 +538,7 @@ DDEVPLSTIK,Unknown,Ddev Plastiks Industries Limited
 DECCANCE,Unknown,Deccan Cements Limited
 DECNGOLD,Unknown,Deccan Gold Mines Limited
 DEEDEV,Unknown,DEE Development Engineers Limited
+DEEP,Unknown,Deep Polymers Limited
 DEEPA,Unknown,Deepa Jewellers Limited
 DEEPAKFERT,Chemicals,Deepak Fertilizers and Petrochemicals Corporation Limited
 DEEPAKNTR,Chemicals,Deepak Nitrite Limited
@@ -809,11 +813,13 @@ GPIL,Capital Goods,Godawari Power And Ispat limited
 GPPL,Services,Gujarat Pipavav Port Limited
 GPTHEALTH,Unknown,GPT Healthcare Limited
 GPTINFRA,Unknown,GPT Infraprojects Limited
+GRADIENTE,Unknown,Gradiente Infotainment Limited
 GRANDOAK,Unknown,Grand Oak Canyons Distillery Limited
 GRANULES,Healthcare,Granules India Limited
 GRAPHITE,Capital Goods,Graphite India Limited
 GRASIM,Construction Materials,Grasim Industries Limited
 GRAUWEIL,Unknown,Grauer & Weil India Limited
+GRAVISSHO,Unknown,Graviss Hospitality Limited
 GRAVITA,Metals & Mining,Gravita India Limited
 GREAVESCOT,Capital Goods,Greaves Cotton Limited
 GREENLAM,Unknown,Greenlam Industries Limited
@@ -1216,10 +1222,12 @@ KSE,Unknown,KSE Limited
 KSHINTL,Unknown,KSH International Limited
 KSL,Unknown,Kalyani Steels Limited
 KSOLVES,Unknown,Ksolves India Limited
+KSR,Unknown,KSR Footwear Limited
 KTKBANK,Financial Services,The Karnataka Bank Limited
 KUANTUM,Unknown,Kuantum Papers Limited
 KUSUMGAR,Unknown,Kusumgar Limited
 KWIL,Fast Moving Consumer Goods,Kwality Wall's (India) Limited
+LADDERUP,Unknown,Ladderup Finance Limited
 LAGNAM,Unknown,Lagnam Spintex Limited
 LAHOTIOV,Unknown,Lahoti Overseas Limited
 LAKSHMIMIL,Unknown,Lakshmi Mills Company Limited
@@ -1356,6 +1364,7 @@ MCLOUD,Unknown,Magellanic Cloud Limited
 MCX,Financial Services,Multi Commodity Exchange of India Limited
 MEDANTA,Healthcare,Global Health Limited
 MEDIASSIST,Unknown,Medi Assist Healthcare Services Limited
+MEDICAMEQ,Unknown,Medicamen Biotech Limited
 MEDICAPQ,Unknown,Medi Caps Limited
 MEDICO,Unknown,Medico Remedies Limited
 MEDPLUS,Consumer Services,Medplus Health Services Limited
@@ -1433,6 +1442,7 @@ MUFIN,Unknown,Mufin Green Finance Limited
 MUFTI,Unknown,Credo Brands Marketing Limited
 MUKANDLTD,Unknown,Mukand Limited
 MUKESHB,Unknown,Mukesh Babu Financial Services Limited
+MUKKA,Unknown,Mukka Proteins Limited
 MUKTAARTS,Unknown,Mukta Arts Limited
 MUNJALAU,Unknown,Munjal Auto Industries Limited
 MUNJALSHOW,Unknown,Munjal Showa Limited
@@ -1721,6 +1731,7 @@ QUICKHEAL,Unknown,Quick Heal Technologies Limited
 RACE,Unknown,Race Eco Chain Limited
 RACLGEAR,Unknown,RACL Geartech Limited
 RADAAN,Unknown,Radaan Mediaworks India Limited
+RADHIKAJWE,Unknown,Radhika Jeweltech Limited
 RADIANTCMS,Unknown,Radiant Cash Management Services Limited
 RADICO,Fast Moving Consumer Goods,Radico Khaitan Limited
 RADIOCITY,Unknown,Music Broadcast Limited
@@ -1933,6 +1944,7 @@ SHARDAMOTR,Unknown,Sharda Motor Industries Limited
 SHARDUL,Unknown,Shardul Securities Limited
 SHAREINDIA,Financial Services,Share India Securities Limited
 SHBAJRG,Unknown,Shri Bajrang Alliance Limited
+SHEKHAWATI,Unknown,Shekhawati Industries Limited
 SHEMAROO,Unknown,Shemaroo Entertainment Limited
 SHERVANI,Unknown,Shervani Industrial Syndicate Limited
 SHILCTECH,Capital Goods,Shilchar Technologies Limited
@@ -1976,6 +1988,7 @@ SIGMA,Unknown,Sigma Solve Limited
 SIGNATURE,Realty,Signatureglobal (India) Limited
 SIGNPOST,Unknown,Signpost India Limited
 SIKA,Unknown,Sika Interplant Systems Limited
+SIKKO,Unknown,Sikko Industries Limited
 SIL,Unknown,Standard Industries Limited
 SILGO,Unknown,Silgo Retail Limited
 SILINV,Unknown,SIL Investments Limited
@@ -2172,7 +2185,6 @@ TECHM,Information Technology,Tech Mahindra Limited
 TECHNOCRAF,Unknown,Technocraft Ventures Limited
 TECHNOE,Construction,Techno Electric & Engineering Company Limited
 TECHNVISN,Unknown,TechNVision Ventures Limited
-TECILCHEM,Unknown,TECIL Chemicals and Hydro Power Limited
 TEGA,Capital Goods,Tega Industries Limited
 TEJASNET,Telecommunication,Tejas Networks Limited
 TEMBO,Unknown,Tembo Global Industries Limited
@@ -2346,7 +2358,6 @@ VINCOFE,Unknown,Vintage Coffee And Beverages Limited
 VINDHYATEL,Unknown,Vindhya Telelinks Limited
 VINEETLAB,Unknown,Vineet Laboratories Limited
 VINNY,Unknown,Vinny Overseas Limited
-VINYLINDIA,Unknown,Vinyl Chemicals (India) Limited
 VIPCLOTHNG,Unknown,VIP Clothing Limited
 VIPIND,Consumer Durables,VIP Industries Limited
 VIPULLTD,Unknown,Vipul Limited
