@@ -1,5 +1,4 @@
 scan_date,final_score,technical_score,sector_adjusted_fundamental_score,relative_strength_score,risk_penalty
-2023-12-22,22.29,25.0,42.0,10.0,8.0
 2023-12-26,19.97,25.0,42.0,0.0,8.0
 2023-12-27,51.28,80.0,42.0,38.0,0.0
 2023-12-28,59.74,72.0,42.0,80.0,0.0
