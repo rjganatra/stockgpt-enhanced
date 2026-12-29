@@ -1,5 +1,4 @@
 scan_date,final_score,technical_score,sector_adjusted_fundamental_score,relative_strength_score,risk_penalty
-2023-12-29,28.48,65.0,31.0,45.0,17.0
 2024-01-01,22.51,60.0,31.0,38.0,20.0
 2024-01-02,26.39,65.0,31.0,38.0,17.0
 2024-01-03,24.13,65.0,31.0,28.0,17.0
@@ -751,4 +750,4 @@ scan_date,final_score,technical_score,sector_adjusted_fundamental_score,relative
 2026-12-24,27.26,47.0,69.0,0.0,13.0
 2026-12-25,27.27,47.0,69.0,0.0,13.0
 2026-12-28,26.62,47.0,69.0,10.0,16.0
-2026-12-29,27.17,47.0,69.0,0.0,13.0
+2026-12-29,28.37,42.0,69.0,10.0,13.0
