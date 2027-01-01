@@ -568,7 +568,7 @@ DHANBANK,Unknown,Dhanlaxmi Bank Limited
 DHANUKA,Unknown,Dhanuka Agritech Limited
 DHARMAJ,Unknown,Dharmaj Crop Guard Limited
 DHATRE,Unknown,Dhatre Udyog Limited
-DHOOTTRANS,Unknown,Dhoot Transmission Limited
+DHOOTTRANS,Automobile and Auto Components,Dhoot Transmission Limited
 DHRUV,Unknown,Dhruv Consultancy Services Limited
 DHUNINV,Unknown,Dhunseri Investments Limited
 DIACABS,Capital Goods,Diamond Power Infrastructure Limited
@@ -885,10 +885,9 @@ HDFCAMC,Financial Services,HDFC Asset Management Company Limited
 HDFCBANK,Financial Services,HDFC Bank Limited
 HDFCLIFE,Financial Services,HDFC Life Insurance Company Limited
 HDFIRE,Unknown,HD Fire Protect Limited
-HEADSUP,Unknown,Heads UP Ventures Limited
 HEALTHX,Unknown,Health X Platform Limited
 HECPROJECT,Unknown,HEC Infra Projects Limited
-HEGAM,Capital Goods,HEG Advanced Materials Limited
+HEGAM,Unknown,HEG Advanced Materials Limited
 HEGRAPHITE,Unknown,HEG Limited
 HEIDELBERG,Unknown,HeidelbergCement India Limited
 HEMIPROP,Unknown,Hemisphere Properties India Limited
@@ -982,7 +981,7 @@ INDBANK,Unknown,Indbank Merchant Banking Services Limited
 INDGN,Healthcare,Indegene Limited
 INDHOTEL,Consumer Services,The Indian Hotels Company Limited
 INDIACEM,Construction Materials,The India Cements Limited
-INDIAGLYCO,Fast Moving Consumer Goods,India Glycols Limited
+INDIAGLYCO,Unknown,India Glycols Limited
 INDIAMART,Consumer Services,Indiamart Intermesh Limited
 INDIANB,Financial Services,Indian Bank
 INDIANCARD,Unknown,Indian Card Clothing Company Limited
@@ -1396,7 +1395,7 @@ MICEL,Unknown,MIC Electronics Limited
 MIDHANI,Capital Goods,Mishra Dhatu Nigam Limited
 MIIL,Unknown,Meghna Infracon Infrastructure Limited
 MILEGEARS,Unknown,Milestone Gears Limited
-MILKYMIST,Unknown,Milky Mist Dairy Food Limited
+MILKYMIST,Fast Moving Consumer Goods,Milky Mist Dairy Food Limited
 MINALIND,Unknown,Minal Industries Limited
 MINDACORP,Automobile and Auto Components,Minda Corporation Limited
 MINDTECK,Unknown,Mindteck (India) Limited
@@ -1856,7 +1855,6 @@ SAGCEM,Unknown,Sagar Cements Limited
 SAGILITY,Information Technology,SAGILITY LIMITED
 SAHLIBHFI,Unknown,Shalibhadra Finance Limited
 SAHYADRI,Unknown,Sahyadri Industries Limited
-SAICAPI,Unknown,Sai Capital Limited
 SAIL,Metals & Mining,Steel Authority of India Limited
 SAILIFE,Healthcare,Sai Life Sciences Limited
 SAIPARENT,Unknown,Sai Parenterals Limited
@@ -2235,6 +2233,7 @@ TIRUMALCHM,Unknown,Thirumalai Chemicals Limited
 TIRUPATIFL,Unknown,Tirupati Forge Limited
 TITAGARH,Capital Goods,TITAGARH RAIL SYSTEMS LIMITED
 TITAN,Consumer Durables,Titan Company Limited
+TITANSEC,Unknown,Titan Securities Limited
 TMB,Financial Services,Tamilnad Mercantile Bank Limited
 TMCINDIA,Unknown,TMC Transformers (India) Limited
 TMCV,Capital Goods,Tata Motors Limited
@@ -2358,6 +2357,7 @@ VGCL,Unknown,Vibrant Global Capital Limited
 VGL,Unknown,VARVEE GLOBAL LIMITED
 VGUARD,Consumer Durables,V-Guard Industries Limited
 VHL,Unknown,Vardhman Holdings Limited
+VHLTD,Unknown,Viceroy Hotels Limited
 VIDHIING,Unknown,Vidhi Specialty Food Ingredients Limited
 VIDYAWIRES,Unknown,Vidya Wires Limited
 VIJAYA,Healthcare,Vijaya Diagnostic Centre Limited
